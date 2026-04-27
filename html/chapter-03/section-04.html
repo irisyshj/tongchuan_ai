@@ -1,0 +1,834 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>3.4 沉浸式翻译插件 - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/chapter-03/section-04.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="34-沉浸式翻译浏览器插件"><a class="header" href="#34-沉浸式翻译浏览器插件">3.4 沉浸式翻译浏览器插件</a></h1>
+<p>沉浸式翻译是一款<strong>强大的浏览器翻译插件</strong>,虽然它本身不是同传软件,但能给 Zoom/Teams/Meet 网页版的会议字幕做实时双语翻译,是会议软件的“挂件“神器。</p>
+<h2 id="快速概览"><a class="header" href="#快速概览">快速概览</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>信息</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>官方网址</strong></td><td>https://immersivetranslate.com/</td></tr>
+<tr><td><strong>支持平台</strong></td><td>Chrome / Edge / Safari / Firefox / iOS / Android</td></tr>
+<tr><td><strong>价格</strong></td><td>免费版 + Pro 版 ¥10-30/月</td></tr>
+<tr><td><strong>支持语言</strong></td><td>100+ 语言对</td></tr>
+<tr><td><strong>延迟</strong></td><td>取决于翻译引擎,通常 &lt; 2 秒</td></tr>
+<tr><td><strong>难度</strong></td><td>⭐(极易上手)</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="为什么所有人都应该装"><a class="header" href="#为什么所有人都应该装">为什么“所有人都应该装“</a></h2>
+<h3 id="优势"><a class="header" href="#优势">优势</a></h3>
+<h4 id="1-几乎万能"><a class="header" href="#1-几乎万能">1. 几乎万能</a></h4>
+<p>可以给以下场景加翻译:</p>
+<ul>
+<li><strong>网页</strong>: 任何外文网页双语显示</li>
+<li><strong>PDF</strong>: 在线 PDF 翻译</li>
+<li><strong>视频</strong>: YouTube/Bilibili 双语字幕</li>
+<li><strong>会议</strong>: Zoom/Teams/Meet 网页版字幕翻译</li>
+<li><strong>电子书</strong>: EPUB 双语阅读</li>
+<li><strong>图片</strong>: 图片中的文字翻译</li>
+</ul>
+<h4 id="2-翻译引擎丰富"><a class="header" href="#2-翻译引擎丰富">2. 翻译引擎丰富</a></h4>
+<p>支持 20+ 翻译引擎,可以自由切换:</p>
+<ul>
+<li><strong>免费引擎</strong>: 微软翻译、Google 翻译、有道</li>
+<li><strong>付费引擎</strong>: DeepL、Claude、GPT-4</li>
+<li><strong>国产 LLM</strong>: DeepSeek、智谱、Moonshot</li>
+</ul>
+<h4 id="3-免费版功能强"><a class="header" href="#3-免费版功能强">3. 免费版功能强</a></h4>
+<p>免费版已经够用:</p>
+<ul>
+<li>大量翻译额度</li>
+<li>主流引擎可用</li>
+<li>双语显示</li>
+<li>多种显示样式</li>
+</ul>
+<h4 id="4-极易上手"><a class="header" href="#4-极易上手">4. 极易上手</a></h4>
+<ul>
+<li>一键安装</li>
+<li>不用配置</li>
+<li>即点即用</li>
+</ul>
+<h4 id="5-持续更新"><a class="header" href="#5-持续更新">5. 持续更新</a></h4>
+<ul>
+<li>每周更新</li>
+<li>新功能不断</li>
+<li>bug 修复快</li>
+<li>社区活跃</li>
+</ul>
+<h3 id="局限"><a class="header" href="#局限">局限</a></h3>
+<h4 id="1-不是-asr-软件"><a class="header" href="#1-不是-asr-软件">1. 不是 ASR 软件</a></h4>
+<p>沉浸式翻译<strong>不做语音识别</strong>,它是<strong>翻译插件</strong>:</p>
+<ul>
+<li>需要会议软件本身先生成英文字幕</li>
+<li>然后翻译这些字幕</li>
+</ul>
+<h4 id="2-依赖会议软件功能"><a class="header" href="#2-依赖会议软件功能">2. 依赖会议软件功能</a></h4>
+<p>如果会议软件本身不支持字幕,沉浸式翻译就没法发挥。</p>
+<h4 id="3-部分高级功能要付费"><a class="header" href="#3-部分高级功能要付费">3. 部分高级功能要付费</a></h4>
+<ul>
+<li>视频实时同传(Pro)</li>
+<li>高级翻译引擎(Pro)</li>
+<li>高级 AI 模型(Pro)</li>
+</ul>
+<h4 id="4-最佳体验需-pro"><a class="header" href="#4-最佳体验需-pro">4. 最佳体验需 Pro</a></h4>
+<p>免费版有翻译额度限制,频繁使用建议升级 Pro。</p>
+<h2 id="下载与安装"><a class="header" href="#下载与安装">下载与安装</a></h2>
+<h3 id="chrome--edge-安装最常用"><a class="header" href="#chrome--edge-安装最常用">Chrome / Edge 安装(最常用)</a></h3>
+<h4 id="步骤-1-访问官网"><a class="header" href="#步骤-1-访问官网">步骤 1: 访问官网</a></h4>
+<pre><code>https://immersivetranslate.com/
+</code></pre>
+<h4 id="步骤-2-选择浏览器"><a class="header" href="#步骤-2-选择浏览器">步骤 2: 选择浏览器</a></h4>
+<p>页面会自动检测你的浏览器,显示 “免费安装“按钮。</p>
+<h4 id="步骤-3-跳转到-chrome-应用商店"><a class="header" href="#步骤-3-跳转到-chrome-应用商店">步骤 3: 跳转到 Chrome 应用商店</a></h4>
+<ol>
+<li>点击“免费安装“</li>
+<li>跳转到 Chrome Web Store</li>
+<li>显示沉浸式翻译插件页面</li>
+</ol>
+<h4 id="步骤-4-添加到浏览器"><a class="header" href="#步骤-4-添加到浏览器">步骤 4: 添加到浏览器</a></h4>
+<ol>
+<li>点击 <strong>“添加至 Chrome”</strong></li>
+<li>弹出确认对话框</li>
+<li>点击 <strong>“添加扩展程序”</strong></li>
+<li>等待几秒,安装完成</li>
+</ol>
+<h4 id="步骤-5-固定到工具栏"><a class="header" href="#步骤-5-固定到工具栏">步骤 5: 固定到工具栏</a></h4>
+<ol>
+<li>浏览器右上角点击 <strong>拼图图标</strong>(扩展程序)</li>
+<li>找到“沉浸式翻译“</li>
+<li>点击 <strong>图钉图标</strong> 固定</li>
+<li>现在工具栏会出现一条<strong>蓝色小鱼图标</strong> 🐟</li>
+</ol>
+<h3 id="safari-安装"><a class="header" href="#safari-安装">Safari 安装</a></h3>
+<h4 id="步骤-1-app-store"><a class="header" href="#步骤-1-app-store">步骤 1: App Store</a></h4>
+<p>打开 Mac App Store</p>
+<h4 id="步骤-2-搜索"><a class="header" href="#步骤-2-搜索">步骤 2: 搜索</a></h4>
+<p>搜索 “沉浸式翻译” 或 “Immersive Translate”</p>
+<h4 id="步骤-3-下载并启用"><a class="header" href="#步骤-3-下载并启用">步骤 3: 下载并启用</a></h4>
+<ol>
+<li>下载并安装</li>
+<li>打开 Safari → 偏好设置 → 扩展</li>
+<li>启用 “沉浸式翻译”</li>
+<li>工具栏会出现图标</li>
+</ol>
+<h3 id="firefox-安装"><a class="header" href="#firefox-安装">Firefox 安装</a></h3>
+<p>访问 Firefox 附加组件商店,搜索 “Immersive Translate” 安装。</p>
+<h3 id="移动端安装"><a class="header" href="#移动端安装">移动端安装</a></h3>
+<h4 id="ios"><a class="header" href="#ios">iOS</a></h4>
+<p>App Store 搜索 “沉浸式翻译” 下载。</p>
+<h4 id="android"><a class="header" href="#android">Android</a></h4>
+<p>Google Play 或官网下载 APK。</p>
+<h2 id="首次配置"><a class="header" href="#首次配置">首次配置</a></h2>
+<h3 id="步骤-1-注册账号"><a class="header" href="#步骤-1-注册账号">步骤 1: 注册账号</a></h3>
+<p>虽然不强制注册,但注册后可获得:</p>
+<ul>
+<li>更多免费翻译额度</li>
+<li>多设备同步配置</li>
+<li>高级功能解锁</li>
+</ul>
+<h4 id="注册流程"><a class="header" href="#注册流程">注册流程</a></h4>
+<ol>
+<li>点击插件图标(蓝色小鱼)</li>
+<li>弹出主面板</li>
+<li>点击“登录/注册“</li>
+<li>选择注册方式:
+<ul>
+<li>邮箱注册</li>
+<li>微信扫码</li>
+<li>GitHub 登录</li>
+</ul>
+</li>
+</ol>
+<h3 id="步骤-2-选择翻译引擎"><a class="header" href="#步骤-2-选择翻译引擎">步骤 2: 选择翻译引擎</a></h3>
+<p>这是最关键的配置。</p>
+<h4 id="进入设置"><a class="header" href="#进入设置">进入设置</a></h4>
+<ol>
+<li>点击插件图标</li>
+<li>点击右上角<strong>齿轮图标</strong></li>
+<li>进入设置页面</li>
+</ol>
+<h4 id="翻译引擎选择"><a class="header" href="#翻译引擎选择">翻译引擎选择</a></h4>
+<p>设置 → 基础设置 → 翻译服务</p>
+<h5 id="免费引擎"><a class="header" href="#免费引擎">免费引擎</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>引擎</th><th>质量</th><th>速度</th><th>备注</th></tr>
+</thead>
+<tbody>
+<tr><td>微软翻译</td><td>中</td><td>快</td><td>默认,免费无限</td></tr>
+<tr><td>Google 翻译</td><td>中</td><td>快</td><td>需 VPN</td></tr>
+<tr><td>有道翻译</td><td>中</td><td>快</td><td>中文优化</td></tr>
+<tr><td>火山翻译</td><td>中高</td><td>快</td><td>字节出品</td></tr>
+</tbody>
+</table>
+</div>
+<h5 id="付费引擎推荐"><a class="header" href="#付费引擎推荐">付费引擎(推荐)</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>引擎</th><th>质量</th><th>价格</th><th>推荐度</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>DeepL</strong></td><td>极高</td><td>中</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td><strong>Claude</strong></td><td>极高</td><td>中</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td><strong>GPT-4</strong></td><td>高</td><td>高</td><td>⭐⭐⭐⭐</td></tr>
+<tr><td><strong>DeepSeek</strong></td><td>高</td><td>极低</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td><strong>智谱 GLM</strong></td><td>高</td><td>低</td><td>⭐⭐⭐⭐</td></tr>
+</tbody>
+</table>
+</div>
+<h5 id="我的推荐"><a class="header" href="#我的推荐">我的推荐</a></h5>
+<ul>
+<li><strong>零预算</strong>: 微软翻译(默认)</li>
+<li><strong>低预算</strong>: DeepSeek API(几块钱/月)</li>
+<li><strong>质量优先</strong>: Claude API</li>
+<li><strong>稳定可靠</strong>: DeepL Pro(订阅)</li>
+</ul>
+<h3 id="步骤-3-配置-api-key如使用付费引擎"><a class="header" href="#步骤-3-配置-api-key如使用付费引擎">步骤 3: 配置 API Key(如使用付费引擎)</a></h3>
+<p>以 Claude 为例:</p>
+<h4 id="步骤"><a class="header" href="#步骤">步骤</a></h4>
+<ol>
+<li>设置 → 翻译服务 → Claude</li>
+<li>输入 API Key:
+<pre><code>sk-ant-xxxxxxxx
+</code></pre>
+</li>
+<li>选择模型:
+<ul>
+<li>claude-haiku-4-5(快,便宜)</li>
+<li>claude-sonnet-4-6(平衡)</li>
+<li>claude-opus-4-7(最强,最贵)</li>
+</ul>
+</li>
+<li>测试连接</li>
+</ol>
+<h4 id="deepseek-配置示例"><a class="header" href="#deepseek-配置示例">DeepSeek 配置示例</a></h4>
+<pre><code>1. 注册 https://platform.deepseek.com/
+2. 充值 ¥10
+3. 创建 API Key
+4. 沉浸式翻译设置:
+   - 翻译服务: DeepSeek
+   - API Key: sk-xxx
+   - Base URL: https://api.deepseek.com/v1
+   - 模型: deepseek-chat
+</code></pre>
+<h3 id="步骤-4-设置目标语言"><a class="header" href="#步骤-4-设置目标语言">步骤 4: 设置目标语言</a></h3>
+<p>设置 → 基础设置:</p>
+<ul>
+<li><strong>目标语言</strong>: 中文(简体)</li>
+<li><strong>来源语言</strong>: 自动识别(或锁定 English)</li>
+</ul>
+<h3 id="步骤-5-显示样式"><a class="header" href="#步骤-5-显示样式">步骤 5: 显示样式</a></h3>
+<p>设置 → 显示设置:</p>
+<h4 id="网页翻译样式"><a class="header" href="#网页翻译样式">网页翻译样式</a></h4>
+<ul>
+<li><strong>双语并排</strong>: 原文+译文并排显示</li>
+<li><strong>双语上下</strong>: 原文上,译文下</li>
+<li><strong>替换原文</strong>: 直接替换为译文</li>
+<li><strong>悬停显示</strong>: 鼠标悬停才显示译文</li>
+</ul>
+<p><strong>推荐</strong>: 双语上下(最易阅读)</p>
+<h4 id="字幕翻译样式"><a class="header" href="#字幕翻译样式">字幕翻译样式</a></h4>
+<ul>
+<li><strong>字幕位置</strong>: 底部</li>
+<li><strong>字号</strong>: 18-24 pt</li>
+<li><strong>背景</strong>: 半透明黑色</li>
+<li><strong>字体颜色</strong>: 白色 + 黄色</li>
+</ul>
+<h2 id="主要使用场景"><a class="header" href="#主要使用场景">主要使用场景</a></h2>
+<h3 id="场景-1-网页翻译"><a class="header" href="#场景-1-网页翻译">场景 1: 网页翻译</a></h3>
+<p>最基础的功能。</p>
+<h4 id="操作"><a class="header" href="#操作">操作</a></h4>
+<ol>
+<li>打开任何外文网页</li>
+<li>点击工具栏蓝色小鱼图标</li>
+<li>点击 “翻译当前页面”</li>
+<li>网页所有内容显示双语</li>
+</ol>
+<h4 id="快捷键"><a class="header" href="#快捷键">快捷键</a></h4>
+<ul>
+<li><code>Alt + A</code>: 翻译/还原页面</li>
+<li><code>Alt + W</code>: 翻译当前段落</li>
+<li><code>Alt + Q</code>: 翻译输入的内容</li>
+</ul>
+<h3 id="场景-2-youtube-双语字幕"><a class="header" href="#场景-2-youtube-双语字幕">场景 2: YouTube 双语字幕</a></h3>
+<h4 id="自动启用"><a class="header" href="#自动启用">自动启用</a></h4>
+<ol>
+<li>打开 YouTube 视频</li>
+<li>沉浸式翻译会自动检测</li>
+<li>字幕区域显示双语字幕</li>
+</ol>
+<h4 id="手动启用"><a class="header" href="#手动启用">手动启用</a></h4>
+<ol>
+<li>视频播放时点击插件图标</li>
+<li>选择“翻译此页“</li>
+<li>字幕变为双语</li>
+</ol>
+<h4 id="字幕设置"><a class="header" href="#字幕设置">字幕设置</a></h4>
+<ul>
+<li>调整字号</li>
+<li>改变位置</li>
+<li>选择翻译引擎</li>
+</ul>
+<h3 id="场景-3-zoom-网页会议字幕翻译同传重点"><a class="header" href="#场景-3-zoom-网页会议字幕翻译同传重点">场景 3: Zoom 网页会议字幕翻译(同传重点)</a></h3>
+<p>这是同传场景的关键用法。</p>
+<h4 id="前置条件"><a class="header" href="#前置条件">前置条件</a></h4>
+<ol>
+<li>使用 <strong>Zoom 网页版</strong>(不是桌面客户端)</li>
+<li>会议组织者<strong>已开启 Zoom 字幕功能</strong></li>
+<li>沉浸式翻译已安装</li>
+</ol>
+<h4 id="操作步骤"><a class="header" href="#操作步骤">操作步骤</a></h4>
+<ol>
+<li>加入 Zoom 网页会议</li>
+<li>Zoom 工具栏点击“显示字幕“ / “Show Captions”</li>
+<li>选择字幕语言为 English</li>
+<li>点击沉浸式翻译图标</li>
+<li>启用“实时翻译“</li>
+<li>Zoom 字幕自动变成双语</li>
+</ol>
+<h4 id="显示效果"><a class="header" href="#显示效果">显示效果</a></h4>
+<pre><code>[Speaker]: Today we'll discuss machine learning.
+今天我们将讨论机器学习。
+</code></pre>
+<h3 id="场景-4-microsoft-teams-字幕翻译"><a class="header" href="#场景-4-microsoft-teams-字幕翻译">场景 4: Microsoft Teams 字幕翻译</a></h3>
+<p>类似 Zoom,但需要:</p>
+<ol>
+<li>使用 Teams 网页版</li>
+<li>Teams 启用 Live Captions</li>
+<li>沉浸式翻译启用实时翻译</li>
+</ol>
+<h3 id="场景-5-google-meet-字幕翻译"><a class="header" href="#场景-5-google-meet-字幕翻译">场景 5: Google Meet 字幕翻译</a></h3>
+<h4 id="操作-1"><a class="header" href="#操作-1">操作</a></h4>
+<ol>
+<li>加入 Google Meet</li>
+<li>Meet 启用字幕功能</li>
+<li>沉浸式翻译自动检测并翻译</li>
+</ol>
+<h3 id="场景-6-pdf-翻译"><a class="header" href="#场景-6-pdf-翻译">场景 6: PDF 翻译</a></h3>
+<h4 id="操作-2"><a class="header" href="#操作-2">操作</a></h4>
+<ol>
+<li>在浏览器中打开 PDF</li>
+<li>点击插件图标</li>
+<li>选择“翻译 PDF“</li>
+<li>双语对照显示</li>
+</ol>
+<h4 id="高级功能"><a class="header" href="#高级功能">高级功能</a></h4>
+<ul>
+<li>保留排版</li>
+<li>导出双语 PDF(Pro 版)</li>
+<li>多页面同步翻译</li>
+</ul>
+<h3 id="场景-7-视频字幕"><a class="header" href="#场景-7-视频字幕">场景 7: 视频字幕</a></h3>
+<p>支持的视频平台:</p>
+<ul>
+<li>YouTube</li>
+<li>Bilibili</li>
+<li>Netflix</li>
+<li>Disney+</li>
+<li>Coursera</li>
+<li>Udemy</li>
+<li>TED.com</li>
+<li>哔哩哔哩</li>
+<li>优酷</li>
+<li>等多个平台</li>
+</ul>
+<h2 id="高级功能-1"><a class="header" href="#高级功能-1">高级功能</a></h2>
+<h3 id="1-自定义术语表"><a class="header" href="#1-自定义术语表">1. 自定义术语表</a></h3>
+<p>为特定术语设置统一翻译。</p>
+<h4 id="配置步骤"><a class="header" href="#配置步骤">配置步骤</a></h4>
+<ol>
+<li>设置 → 术语表</li>
+<li>点击“添加术语“</li>
+<li>输入:
+<ul>
+<li>原文(英文)</li>
+<li>译文(中文)</li>
+</ul>
+</li>
+<li>保存</li>
+</ol>
+<h4 id="示例"><a class="header" href="#示例">示例</a></h4>
+<pre><code>LLM → 大语言模型
+GPT → GPT(保持)
+Sam Altman → 山姆·奥特曼
+</code></pre>
+<h4 id="效果"><a class="header" href="#效果">效果</a></h4>
+<p>无论翻译引擎是什么,这些术语都会按你设置的翻译。</p>
+<h3 id="2-翻译引擎切换"><a class="header" href="#2-翻译引擎切换">2. 翻译引擎切换</a></h3>
+<p>可以根据场景切换不同引擎。</p>
+<h4 id="配置多引擎"><a class="header" href="#配置多引擎">配置多引擎</a></h4>
+<ol>
+<li>设置 → 多引擎模式</li>
+<li>启用“快捷切换“</li>
+<li>设置常用 3-5 个引擎</li>
+</ol>
+<h4 id="实时切换"><a class="header" href="#实时切换">实时切换</a></h4>
+<ul>
+<li>工具栏点击插件图标</li>
+<li>下拉选择当前引擎</li>
+<li>即时切换</li>
+</ul>
+<h3 id="3-翻译记忆"><a class="header" href="#3-翻译记忆">3. 翻译记忆</a></h3>
+<p>Pro 版功能。</p>
+<ul>
+<li>记录所有翻译历史</li>
+<li>相似内容快速翻译</li>
+<li>跨设备同步</li>
+</ul>
+<h3 id="4-ai-解释功能"><a class="header" href="#4-ai-解释功能">4. AI 解释功能</a></h3>
+<p>不仅翻译,还能解释。</p>
+<h4 id="适用场景"><a class="header" href="#适用场景">适用场景</a></h4>
+<ul>
+<li>理解复杂句子</li>
+<li>学习专业术语</li>
+<li>文化背景说明</li>
+</ul>
+<h4 id="操作-3"><a class="header" href="#操作-3">操作</a></h4>
+<ol>
+<li>选中文本</li>
+<li>点击 AI 解释</li>
+<li>获取详细说明</li>
+</ol>
+<h3 id="5-自定义-promptpro-版"><a class="header" href="#5-自定义-promptpro-版">5. 自定义 Prompt(Pro 版)</a></h3>
+<p>为不同场景设计不同翻译风格。</p>
+<h4 id="示例-prompt"><a class="header" href="#示例-prompt">示例 Prompt</a></h4>
+<p><strong>学术风格</strong>:</p>
+<pre><code>请将以下英文翻译成中文,使用学术规范的表达方式,
+保留专业术语,确保翻译准确严谨。
+</code></pre>
+<p><strong>口语风格</strong>:</p>
+<pre><code>请将以下英文翻译成中文,使用日常口语化的表达方式,
+让中文听起来自然流畅。
+</code></pre>
+<h3 id="6-开发者-api"><a class="header" href="#6-开发者-api">6. 开发者 API</a></h3>
+<p>Pro 版可以用沉浸式翻译的 API:</p>
+<ul>
+<li>集成到自己的工具</li>
+<li>自动化翻译流程</li>
+<li>批量处理</li>
+</ul>
+<h2 id="价格对比"><a class="header" href="#价格对比">价格对比</a></h2>
+<h3 id="免费版"><a class="header" href="#免费版">免费版</a></h3>
+<ul>
+<li>主流翻译引擎(微软、有道等)</li>
+<li>大量翻译额度</li>
+<li>基础功能</li>
+</ul>
+<p><strong>适合</strong>: 个人偶尔使用</p>
+<h3 id="pro-月度"><a class="header" href="#pro-月度">Pro 月度</a></h3>
+<ul>
+<li>¥10-30/月(具体见官网)</li>
+<li>所有付费引擎</li>
+<li>高级功能</li>
+<li>翻译记忆</li>
+</ul>
+<p><strong>适合</strong>: 个人重度使用</p>
+<h3 id="pro-年度"><a class="header" href="#pro-年度">Pro 年度</a></h3>
+<ul>
+<li>比月度便宜</li>
+<li>通常 ¥99-299/年</li>
+</ul>
+<p><strong>适合</strong>: 长期使用</p>
+<h3 id="终身买断"><a class="header" href="#终身买断">终身买断</a></h3>
+<p>部分时段官方会推出终身买断方案。</p>
+<h2 id="实战配置示例"><a class="header" href="#实战配置示例">实战配置示例</a></h2>
+<h3 id="配置-1-零预算个人版"><a class="header" href="#配置-1-零预算个人版">配置 1: 零预算个人版</a></h3>
+<pre><code>翻译引擎: 微软翻译(默认)
+显示: 双语上下
+快捷键: 默认
+术语表: 自建小型
+</code></pre>
+<p>成本: 0 元</p>
+<h3 id="配置-2-学习场景配置"><a class="header" href="#配置-2-学习场景配置">配置 2: 学习场景配置</a></h3>
+<pre><code>翻译引擎: DeepL(质量优先)
+显示: 双语上下 + 悬停原文
+术语表: 学科术语库
+特殊: 启用 AI 解释
+</code></pre>
+<p>成本: 中(DeepL 订阅 ¥600/年)</p>
+<h3 id="配置-3-同传辅助配置"><a class="header" href="#配置-3-同传辅助配置">配置 3: 同传辅助配置</a></h3>
+<pre><code>翻译引擎: Claude API(实时性能)
+显示: 字幕悬浮模式
+快捷键: 配置自定义热键
+术语表: 当前会议术语
+</code></pre>
+<p>成本: 取决于 API 用量</p>
+<h3 id="配置-4-高级用户配置"><a class="header" href="#配置-4-高级用户配置">配置 4: 高级用户配置</a></h3>
+<pre><code>翻译引擎: 多引擎模式
+- 主引擎: Claude
+- 备引擎: DeepL
+- 应急: 微软翻译
+术语表: 多个领域库
+开发者 API: 已配置
+</code></pre>
+<p>成本: ¥50-200/月</p>
+<h2 id="常见问题"><a class="header" href="#常见问题">常见问题</a></h2>
+<h3 id="问题-1-翻译额度用完"><a class="header" href="#问题-1-翻译额度用完">问题 1: 翻译额度用完</a></h3>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>切换到免费引擎(微软翻译额度多)</li>
+<li>升级 Pro 版</li>
+<li>配置自己的 API(用量自己控制)</li>
+</ol>
+<h3 id="问题-2-翻译不准确"><a class="header" href="#问题-2-翻译不准确">问题 2: 翻译不准确</a></h3>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>切换更强的引擎(DeepL/Claude)</li>
+<li>添加术语表</li>
+<li>自定义 Prompt(Pro)</li>
+</ol>
+<h3 id="问题-3-zoom-网页版字幕没翻译"><a class="header" href="#问题-3-zoom-网页版字幕没翻译">问题 3: Zoom 网页版字幕没翻译</a></h3>
+<p><strong>原因</strong>: Zoom 字幕未启用 / 沉浸式翻译未识别</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>确认 Zoom 已开启字幕</li>
+<li>刷新页面后重新启用插件</li>
+<li>检查会议是否在网页版(不是桌面客户端)</li>
+</ol>
+<h3 id="问题-4-api-key-无效"><a class="header" href="#问题-4-api-key-无效">问题 4: API Key 无效</a></h3>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>检查 Key 是否正确复制</li>
+<li>确认账户余额</li>
+<li>检查 API 服务是否可达</li>
+<li>测试 API 是否支持当前 Base URL</li>
+</ol>
+<h3 id="问题-5-翻译延迟高"><a class="header" href="#问题-5-翻译延迟高">问题 5: 翻译延迟高</a></h3>
+<p><strong>原因</strong>: API 服务延迟 / 网络问题</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>切换更快的引擎</li>
+<li>检查网络</li>
+<li>减少同时翻译的内容量</li>
+</ol>
+<h3 id="问题-6-浏览器卡顿"><a class="header" href="#问题-6-浏览器卡顿">问题 6: 浏览器卡顿</a></h3>
+<p><strong>原因</strong>: 翻译插件占用资源</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>关闭其他扩展</li>
+<li>减少翻译范围</li>
+<li>升级浏览器</li>
+</ol>
+<h2 id="与其他工具配合"><a class="header" href="#与其他工具配合">与其他工具配合</a></h2>
+<h3 id="1-沉浸式翻译--讯飞同传"><a class="header" href="#1-沉浸式翻译--讯飞同传">1. 沉浸式翻译 + 讯飞同传</a></h3>
+<p><strong>最佳组合</strong>:</p>
+<ul>
+<li>讯飞同传: 语音识别(ASR)+ 中英翻译</li>
+<li>沉浸式翻译: 网页/会议字幕兜底</li>
+</ul>
+<p><strong>适用场景</strong>: 全场景覆盖</p>
+<h3 id="2-沉浸式翻译--macwhisperbuzz"><a class="header" href="#2-沉浸式翻译--macwhisperbuzz">2. 沉浸式翻译 + MacWhisper/Buzz</a></h3>
+<p><strong>组合方式</strong>:</p>
+<ul>
+<li>MacWhisper/Buzz: 本地英文转写</li>
+<li>沉浸式翻译: 翻译转写结果(导出后)</li>
+</ul>
+<p><strong>适用场景</strong>: 隐私场合</p>
+<h3 id="3-沉浸式翻译--jotmeakkadu"><a class="header" href="#3-沉浸式翻译--jotmeakkadu">3. 沉浸式翻译 + JotMe/Akkadu</a></h3>
+<p><strong>组合方式</strong>:</p>
+<ul>
+<li>JotMe/Akkadu: 主同传工具</li>
+<li>沉浸式翻译: 浏览器辅助</li>
+</ul>
+<p><strong>适用场景</strong>: 国际方案</p>
+<h2 id="我的使用心得"><a class="header" href="#我的使用心得">我的使用心得</a></h2>
+<h3 id="最大优点"><a class="header" href="#最大优点">最大优点</a></h3>
+<ul>
+<li><strong>真的万能</strong>: 网页、视频、PDF、会议都能用</li>
+<li><strong>极易上手</strong>: 5 分钟即可开始用</li>
+<li><strong>翻译质量高</strong>: 配合 Claude API 几乎完美</li>
+<li><strong>持续更新</strong>: 新功能不断</li>
+</ul>
+<h3 id="最大痛点"><a class="header" href="#最大痛点">最大痛点</a></h3>
+<ul>
+<li><strong>不做 ASR</strong>: 不能替代同传软件</li>
+<li><strong>依赖会议字幕</strong>: Zoom 不开字幕就没用</li>
+<li><strong>API 配置麻烦</strong>: 配置高质量翻译需要技术知识</li>
+</ul>
+<h3 id="我的标准配置"><a class="header" href="#我的标准配置">我的标准配置</a></h3>
+<pre><code>浏览器: Chrome
+插件: 沉浸式翻译 Pro 年度
+主翻译: Claude haiku-4-5(快)
+备翻译: DeepL(高质量)
+应急: 微软翻译(免费)
+术语表: 5-10 个领域库
+快捷键: Alt+A 翻译, Alt+S 设置
+</code></pre>
+<h3 id="实战建议"><a class="header" href="#实战建议">实战建议</a></h3>
+<ol>
+<li><strong>先用免费版熟悉操作</strong></li>
+<li><strong>判断是否值得升级 Pro</strong></li>
+<li><strong>重度用户配置自己的 API</strong></li>
+<li><strong>定期清理翻译记忆</strong></li>
+<li><strong>使用术语表保持术语一致</strong></li>
+</ol>
+<h2 id="本节小结"><a class="header" href="#本节小结">本节小结</a></h2>
+<ul>
+<li>✅ 沉浸式翻译是<strong>所有人都应该装</strong>的浏览器插件</li>
+<li>✅ 不是同传软件,但能补全网页/会议场景</li>
+<li>✅ 免费版功能强大,Pro 版进阶</li>
+<li>✅ 配合 Claude/DeepSeek API 实现高质量翻译</li>
+<li>✅ 配合讯飞/MacWhisper 形成完整工具链</li>
+<li>⚠️ 不能替代 ASR 软件,只翻译现有文本</li>
+</ul>
+<h2 id="第三章结束"><a class="header" href="#第三章结束">第三章结束</a></h2>
+<p>恭喜!完成第三章后,你已经掌握了:</p>
+<ol>
+<li>✅ 讯飞同传(中英场景主力)</li>
+<li>✅ MacWhisper / Buzz(本地备份)</li>
+<li>✅ 沉浸式翻译(浏览器辅助)</li>
+</ol>
+<p>这三个工具组合<strong>已经覆盖 90% 的同传场景</strong>。</p>
+<p><strong>下一步</strong>:</p>
+<ul>
+<li>想了解更多中文方案 → <a href="../chapter-04/README.html">第四章 - 中文备选</a></li>
+<li>想了解国际方案 → <a href="../chapter-05/README.html">第五章 - 国际方案</a></li>
+<li>想直接学实战 → <a href="../chapter-08/README.html">第八章 - 实战案例</a></li>
+</ul>
+<hr>
+<blockquote>
+<p>💬 <strong>配置咨询</strong>:加微信 15600871059,加入【专业译员工具社群】,享每月软硬件评测、AI 同传企业培训、AI 工具选型咨询、共享术语表与配置文件、会员互测口音识别效果等福利。可获得沉浸式翻译的高级配置和 API 选择建议。</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapter-03/section-03.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapter-04/index.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapter-03/section-03.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapter-04/index.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

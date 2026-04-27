@@ -1,0 +1,744 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>3.1 讯飞同传桌面客户端 - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/chapter-03/section-01.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="31-讯飞同传桌面客户端"><a class="header" href="#31-讯飞同传桌面客户端">3.1 讯飞同传桌面客户端</a></h1>
+<p>讯飞同传是国内顶级的同声传译软件,基于科大讯飞的语音识别技术。<strong>对于中英互译场景,这几乎是必装的主力工具。</strong></p>
+<h2 id="快速概览"><a class="header" href="#快速概览">快速概览</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>信息</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>官方网址</strong></td><td>https://tongchuan.iflyrec.com/</td></tr>
+<tr><td><strong>下载页</strong></td><td>https://tongchuan.iflyrec.com/download.html</td></tr>
+<tr><td><strong>支持平台</strong></td><td>Windows 7+ / macOS 10.13+ / 浏览器</td></tr>
+<tr><td><strong>价格</strong></td><td>免费 20 分钟/日 + 按时长付费(¥30-60/小时)</td></tr>
+<tr><td><strong>支持语言</strong></td><td>60+ 语言,中英最强</td></tr>
+<tr><td><strong>延迟</strong></td><td>1-2 秒</td></tr>
+<tr><td><strong>难度</strong></td><td>⭐⭐(易上手)</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="为什么选讯飞同传"><a class="header" href="#为什么选讯飞同传">为什么选讯飞同传</a></h2>
+<h3 id="优势"><a class="header" href="#优势">优势</a></h3>
+<ol>
+<li>
+<p><strong>中文识别业内顶级</strong></p>
+<ul>
+<li>普通话、各地口音都能处理</li>
+<li>数字、人名、机构名识别准</li>
+<li>内置星火大模型加持</li>
+</ul>
+</li>
+<li>
+<p><strong>中英互译质量高</strong></p>
+<ul>
+<li>翻译符合中文表达习惯</li>
+<li>专业术语准确度高</li>
+<li>支持自定义热词</li>
+</ul>
+</li>
+<li>
+<p><strong>国内网络稳定</strong></p>
+<ul>
+<li>服务器在国内</li>
+<li>不受国际网络影响</li>
+<li>7×24 服务可用性高</li>
+</ul>
+</li>
+<li>
+<p><strong>使用门槛低</strong></p>
+<ul>
+<li>中文界面</li>
+<li>注册即用</li>
+<li>无需复杂配置</li>
+</ul>
+</li>
+<li>
+<p><strong>功能全面</strong></p>
+<ul>
+<li>实时转写</li>
+<li>双语字幕</li>
+<li>会议记录</li>
+<li>字幕投屏</li>
+<li>离线单机版+在线客户端</li>
+</ul>
+</li>
+</ol>
+<h3 id="局限"><a class="header" href="#局限">局限</a></h3>
+<ol>
+<li>
+<p><strong>免费额度有限</strong></p>
+<ul>
+<li>每日仅 20 分钟免费</li>
+<li>重度使用需付费</li>
+</ul>
+</li>
+<li>
+<p><strong>重口音英语略弱</strong></p>
+<ul>
+<li>印度英语、东欧英语识别一般</li>
+<li>不如 Whisper Large 模型</li>
+</ul>
+</li>
+<li>
+<p><strong>隐私问题</strong></p>
+<ul>
+<li>数据上云处理</li>
+<li>不适合涉密场合</li>
+</ul>
+</li>
+<li>
+<p><strong>国际语言对支持不如国际方案</strong></p>
+<ul>
+<li>主要优化中英方向</li>
+<li>其他语言对效果一般</li>
+</ul>
+</li>
+</ol>
+<h2 id="下载与安装"><a class="header" href="#下载与安装">下载与安装</a></h2>
+<h3 id="步骤-1-访问官网"><a class="header" href="#步骤-1-访问官网">步骤 1: 访问官网</a></h3>
+<p>打开浏览器,访问下载页面:</p>
+<pre><code>https://tongchuan.iflyrec.com/download.html
+</code></pre>
+<h3 id="步骤-2-选择对应版本"><a class="header" href="#步骤-2-选择对应版本">步骤 2: 选择对应版本</a></h3>
+<p>页面上有以下选择:</p>
+<ul>
+<li><strong>Windows 客户端</strong> (推荐 Windows 用户)</li>
+<li><strong>macOS 客户端</strong> (推荐 Mac 用户)</li>
+<li><strong>微信小程序</strong> (临时使用)</li>
+<li><strong>新手教程</strong> (建议先看一遍)</li>
+<li><strong>浏览器 AI 插件</strong> (Chrome/Edge 用户)</li>
+</ul>
+<h4 id="windows-版本选择"><a class="header" href="#windows-版本选择">Windows 版本选择</a></h4>
+<p>进入 Microsoft Store 也可以下载:</p>
+<ul>
+<li>搜索 “讯飞同传”</li>
+<li>标注每日 20 分钟免费,超出 ¥0.8/分钟</li>
+</ul>
+<h3 id="步骤-3-下载安装包"><a class="header" href="#步骤-3-下载安装包">步骤 3: 下载安装包</a></h3>
+<h4 id="windows"><a class="header" href="#windows">Windows</a></h4>
+<ol>
+<li>点击“立即下载讯飞同传客户端“</li>
+<li>下载 <code>.exe</code> 安装包(约 100 MB)</li>
+<li>双击运行</li>
+</ol>
+<h4 id="macos"><a class="header" href="#macos">macOS</a></h4>
+<ol>
+<li>点击 Mac 版本</li>
+<li>下载 <code>.dmg</code> 安装包</li>
+<li>双击挂载,把图标拖到 Applications</li>
+</ol>
+<h3 id="步骤-4-安装"><a class="header" href="#步骤-4-安装">步骤 4: 安装</a></h3>
+<h4 id="windows-安装步骤"><a class="header" href="#windows-安装步骤">Windows 安装步骤</a></h4>
+<ol>
+<li>双击 <code>.exe</code> 文件</li>
+<li>如果出现 UAC 提示,点击“是“</li>
+<li>选择安装路径(默认即可)</li>
+<li>选择“我同意用户协议“</li>
+<li>点击“立即安装“</li>
+<li>等待安装完成(约 1-2 分钟)</li>
+<li>点击“启动讯飞同传“</li>
+</ol>
+<h4 id="macos-安装步骤"><a class="header" href="#macos-安装步骤">macOS 安装步骤</a></h4>
+<ol>
+<li>双击 <code>.dmg</code> 文件</li>
+<li>把“讯飞同传“图标拖到“应用程序“</li>
+<li>在“应用程序“中找到讯飞同传</li>
+<li>第一次打开时,如果提示“无法验证开发者“:
+<ul>
+<li>系统设置 → 隐私与安全性</li>
+<li>点击“仍要打开“</li>
+</ul>
+</li>
+</ol>
+<h2 id="注册账号"><a class="header" href="#注册账号">注册账号</a></h2>
+<h3 id="步骤-1-启动客户端"><a class="header" href="#步骤-1-启动客户端">步骤 1: 启动客户端</a></h3>
+<p>第一次打开讯飞同传,会显示登录界面。</p>
+<h3 id="步骤-2-注册"><a class="header" href="#步骤-2-注册">步骤 2: 注册</a></h3>
+<p>有以下注册方式:</p>
+<ul>
+<li><strong>手机号注册</strong>(最常用)</li>
+<li><strong>微信扫码登录</strong></li>
+<li><strong>企业微信登录</strong></li>
+</ul>
+<h4 id="手机号注册流程"><a class="header" href="#手机号注册流程">手机号注册流程</a></h4>
+<ol>
+<li>点击“立即注册“或“手机号登录“</li>
+<li>输入手机号</li>
+<li>接收短信验证码</li>
+<li>设置密码</li>
+<li>完成注册</li>
+</ol>
+<h3 id="步骤-3-实名认证可选"><a class="header" href="#步骤-3-实名认证可选">步骤 3: 实名认证(可选)</a></h3>
+<p>部分功能需要实名认证:</p>
+<ul>
+<li>进入“个人中心“</li>
+<li>上传身份证</li>
+<li>等待审核(通常几分钟)</li>
+</ul>
+<p>实名认证后可获得:</p>
+<ul>
+<li>更多免费时长</li>
+<li>企业级功能</li>
+<li>客服优先支持</li>
+</ul>
+<h3 id="步骤-4-查看免费额度"><a class="header" href="#步骤-4-查看免费额度">步骤 4: 查看免费额度</a></h3>
+<p>注册成功后:</p>
+<ul>
+<li>通常会赠送 <strong>60 分钟左右免费时长</strong></li>
+<li>每日额外赠送 <strong>20 分钟免费</strong>(根据账号情况)</li>
+</ul>
+<p>进入“个人中心“ → “我的资产“查看余额。</p>
+<h2 id="首次使用"><a class="header" href="#首次使用">首次使用</a></h2>
+<h3 id="步骤-1-选择功能"><a class="header" href="#步骤-1-选择功能">步骤 1: 选择功能</a></h3>
+<p>讯飞同传主界面有多个功能:</p>
+<ul>
+<li><strong>快速会议</strong>(主推,适合新手)</li>
+<li><strong>同传</strong>(完整功能)</li>
+<li><strong>实时字幕/实时翻译</strong></li>
+<li><strong>直播字幕上屏</strong></li>
+<li><strong>会议记录分享</strong></li>
+</ul>
+<p><strong>新手优先选</strong>: 快速会议</p>
+<h3 id="步骤-2-配置音频源"><a class="header" href="#步骤-2-配置音频源">步骤 2: 配置音频源</a></h3>
+<p>这是<strong>最关键</strong>的一步。</p>
+<ol>
+<li>在“快速会议“界面,点击“音频设置“</li>
+<li>选择“内录“或“立体声混音“或对应的虚拟声卡</li>
+<li>测试音量是否正常(看到音量条跳动)</li>
+</ol>
+<p><strong>Mac 用户</strong>: 选择 BlackHole 2ch<br><strong>Windows 用户</strong>: 选择“立体声混音“或 “CABLE Output”</p>
+<p>如果没看到这些选项,<strong>回顾<a href="../chapter-01/README.html">第一章</a>的虚拟声卡配置</strong>。</p>
+<h3 id="步骤-3-设置语言对"><a class="header" href="#步骤-3-设置语言对">步骤 3: 设置语言对</a></h3>
+<p>根据需求选择:</p>
+<ul>
+<li><strong>英→中</strong>: 听英文,显示中文(最常用)</li>
+<li><strong>中→英</strong>: 听中文,显示英文</li>
+<li><strong>英中互译</strong>: 双向自动识别</li>
+<li><strong>其他语言对</strong>: 60+ 语言可选</li>
+</ul>
+<h3 id="步骤-4-字幕显示设置"><a class="header" href="#步骤-4-字幕显示设置">步骤 4: 字幕显示设置</a></h3>
+<p>点击“投屏设置“或“字幕设置“:</p>
+<h4 id="推荐配置"><a class="header" href="#推荐配置">推荐配置</a></h4>
+<ul>
+<li><strong>字号</strong>: 28 pt 以上(默认偏小)</li>
+<li><strong>位置</strong>: 屏幕下方 1/4 处</li>
+<li><strong>背景</strong>: 半透明黑色(对比度高)</li>
+<li><strong>字体颜色</strong>: 白色或亮黄</li>
+<li><strong>显示模式</strong>: 双语并排或上下排列</li>
+</ul>
+<h3 id="步骤-5-开始翻译"><a class="header" href="#步骤-5-开始翻译">步骤 5: 开始翻译</a></h3>
+<ol>
+<li>点击“开始会议“或“开始同传“按钮</li>
+<li>在另一个窗口播放英文视频或讲话</li>
+<li>字幕会出现在悬浮窗口或主界面</li>
+<li>实时显示原文+译文</li>
+</ol>
+<h3 id="步骤-6-结束会议"><a class="header" href="#步骤-6-结束会议">步骤 6: 结束会议</a></h3>
+<ol>
+<li>点击“结束会议“</li>
+<li>选择保存会议记录</li>
+<li>可以导出 Word/TXT/SRT 格式</li>
+</ol>
+<h2 id="进阶功能"><a class="header" href="#进阶功能">进阶功能</a></h2>
+<h3 id="1-添加热词术语表"><a class="header" href="#1-添加热词术语表">1. 添加热词(术语表)</a></h3>
+<p>提升术语识别准确率的关键功能。</p>
+<p><strong>操作步骤</strong>:</p>
+<ol>
+<li>主界面 → “效果优化” 或 “热词管理”</li>
+<li>点击“添加热词“</li>
+<li>输入术语(支持中英文)</li>
+<li>设置权重(默认即可)</li>
+<li>保存</li>
+</ol>
+<p><strong>热词建议</strong>:</p>
+<ul>
+<li>讲座专业术语(如“机器学习“、“深度学习”)</li>
+<li>讲者姓名(如“Sam Altman“、“OpenAI”)</li>
+<li>公司/机构名</li>
+<li>项目代号</li>
+<li>缩写(如“GPT“、“LLM”)</li>
+</ul>
+<p><strong>重要</strong>: 讲座前 30 分钟把术语全部录入,识别率会大幅提升。</p>
+<h3 id="2-字幕投屏给观众看"><a class="header" href="#2-字幕投屏给观众看">2. 字幕投屏(给观众看)</a></h3>
+<p>适用于讲座、活动给所有人看字幕。</p>
+<p><strong>操作步骤</strong>:</p>
+<ol>
+<li>主界面 → “投屏字幕“或“直播字幕上屏”</li>
+<li>选择投屏方式:
+<ul>
+<li>浏览器投屏(扫码看字幕)</li>
+<li>大屏投屏(连接外部显示器)</li>
+<li>直播平台推流(B站、视频号等)</li>
+</ul>
+</li>
+<li>配置字幕样式</li>
+<li>开始投屏</li>
+</ol>
+<h3 id="3-会议记录与导出"><a class="header" href="#3-会议记录与导出">3. 会议记录与导出</a></h3>
+<p>讯飞同传的会议记录功能很强大。</p>
+<p><strong>操作步骤</strong>:</p>
+<ol>
+<li>结束会议后,自动生成会议记录</li>
+<li>可在“我的会议“中查看</li>
+<li>支持以下导出格式:
+<ul>
+<li><strong>Word 文档</strong>(双语对照)</li>
+<li><strong>TXT 文本</strong></li>
+<li><strong>SRT 字幕</strong>(用于视频字幕)</li>
+<li><strong>JSON</strong>(用于二次开发)</li>
+</ul>
+</li>
+</ol>
+<h3 id="4-多人会议模式"><a class="header" href="#4-多人会议模式">4. 多人会议模式</a></h3>
+<p>支持多人同时参与同传会议。</p>
+<p><strong>操作步骤</strong>:</p>
+<ol>
+<li>主界面 → “多人会议”</li>
+<li>创建会议,获取会议号</li>
+<li>分享会议号给参会者</li>
+<li>参会者用会议号加入</li>
+<li>所有人可以看到同步字幕</li>
+</ol>
+<h3 id="5-浏览器插件"><a class="header" href="#5-浏览器插件">5. 浏览器插件</a></h3>
+<p>讯飞同传也提供浏览器插件版本。</p>
+<p><strong>安装步骤</strong>:</p>
+<ol>
+<li>访问 https://tongchuan.iflyrec.com/</li>
+<li>找到“浏览器 AI 插件“</li>
+<li>点击安装(支持 Chrome/Edge)</li>
+<li>在浏览器中可直接使用</li>
+</ol>
+<p><strong>适用场景</strong>:</p>
+<ul>
+<li>看英文网页时自动加字幕</li>
+<li>YouTube 视频翻译</li>
+<li>在线会议字幕</li>
+</ul>
+<h2 id="计费详解"><a class="header" href="#计费详解">计费详解</a></h2>
+<p>讯飞同传的计费比较复杂,详细说明:</p>
+<h3 id="免费额度"><a class="header" href="#免费额度">免费额度</a></h3>
+<ul>
+<li><strong>新用户注册</strong>: 赠送 60 分钟左右</li>
+<li><strong>每日免费</strong>: 20 分钟(部分账号)</li>
+<li><strong>签到</strong>: 偶尔有签到送时长活动</li>
+</ul>
+<h3 id="付费方式"><a class="header" href="#付费方式">付费方式</a></h3>
+<h4 id="1-按需付费适合偶尔使用"><a class="header" href="#1-按需付费适合偶尔使用">1. 按需付费(适合偶尔使用)</a></h4>
+<ul>
+<li>¥0.8/分钟(超出免费额度后)</li>
+<li>即用即扣</li>
+<li>不用不收费</li>
+</ul>
+<h4 id="2-包月套餐"><a class="header" href="#2-包月套餐">2. 包月套餐</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>套餐</th><th>时长</th><th>价格</th><th>单价</th></tr>
+</thead>
+<tbody>
+<tr><td>月卡</td><td>200 分钟</td><td>¥99</td><td>¥0.50/分钟</td></tr>
+<tr><td>月卡 Pro</td><td>500 分钟</td><td>¥199</td><td>¥0.40/分钟</td></tr>
+<tr><td>月卡专业版</td><td>1500 分钟</td><td>¥499</td><td>¥0.33/分钟</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="3-包年套餐"><a class="header" href="#3-包年套餐">3. 包年套餐</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>套餐</th><th>时长</th><th>价格</th><th>单价</th></tr>
+</thead>
+<tbody>
+<tr><td>年卡基础</td><td>2400 分钟/年</td><td>¥999</td><td>¥0.42/分钟</td></tr>
+<tr><td>年卡专业</td><td>6000 分钟/年</td><td>¥1999</td><td>¥0.33/分钟</td></tr>
+<tr><td>年卡企业</td><td>18000 分钟/年</td><td>¥4999</td><td>¥0.28/分钟</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="我的推荐"><a class="header" href="#我的推荐">我的推荐</a></h3>
+<ul>
+<li><strong>每月 &lt; 5 小时</strong>: 按需付费</li>
+<li><strong>每月 5-15 小时</strong>: 月卡 Pro</li>
+<li><strong>每月 15+ 小时</strong>: 年卡专业</li>
+</ul>
+<h2 id="实战技巧"><a class="header" href="#实战技巧">实战技巧</a></h2>
+<h3 id="技巧-1-建立标准操作流程"><a class="header" href="#技巧-1-建立标准操作流程">技巧 1: 建立标准操作流程</a></h3>
+<p>每次使用前固定流程:</p>
+<pre><code>1. 打开讯飞同传
+2. 点"快速会议"
+3. 选定音频源(立体声混音 / BlackHole)
+4. 选语言对(英→中)
+5. 字幕窗口拖到副屏
+6. 字号调到 28+
+7. 加载预设热词表
+8. 开始会议
+</code></pre>
+<p>把这套流程写成清单,贴在工位上。</p>
+<h3 id="技巧-2-双屏布置"><a class="header" href="#技巧-2-双屏布置">技巧 2: 双屏布置</a></h3>
+<p>讲座时建议:</p>
+<ul>
+<li><strong>主屏</strong>: 笔记/PPT/会议软件</li>
+<li><strong>副屏</strong>: 讯飞同传字幕窗口</li>
+</ul>
+<p>字幕窗口设置为“始终置顶“。</p>
+<h3 id="技巧-3-术语表预热"><a class="header" href="#技巧-3-术语表预热">技巧 3: 术语表预热</a></h3>
+<p>讲座前:</p>
+<ol>
+<li>收集讲座 PPT 或介绍材料</li>
+<li>提取所有专业术语、人名、机构名</li>
+<li>全部导入讯飞同传热词</li>
+<li>实战时识别率提升明显</li>
+</ol>
+<h3 id="技巧-4-流畅模式-vs-高质量模式"><a class="header" href="#技巧-4-流畅模式-vs-高质量模式">技巧 4: 流畅模式 vs 高质量模式</a></h3>
+<p>讯飞同传有两种模式:</p>
+<ul>
+<li><strong>流畅模式</strong>: 延迟低(1 秒),识别准确率略低</li>
+<li><strong>高质量模式</strong>: 延迟稍高(2-3 秒),准确率更高</li>
+</ul>
+<p><strong>实时同传选流畅模式</strong>,会后整理选高质量模式。</p>
+<h3 id="技巧-5-配合其他工具"><a class="header" href="#技巧-5-配合其他工具">技巧 5: 配合其他工具</a></h3>
+<p>讯飞同传不是万能的,与其他工具配合:</p>
+<ul>
+<li>重口音英语 → 配合 MacWhisper/Buzz</li>
+<li>网页字幕 → 配合沉浸式翻译</li>
+<li>长时间会议 → 配合本地备份</li>
+</ul>
+<h2 id="常见问题"><a class="header" href="#常见问题">常见问题</a></h2>
+<h3 id="问题-1-软件没有识别到声音"><a class="header" href="#问题-1-软件没有识别到声音">问题 1: 软件没有识别到声音</a></h3>
+<p><strong>原因</strong>: 音频源配置错误</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>检查是否完成了虚拟声卡配置(第一章)</li>
+<li>在讯飞同传“音频设置“中重新选择音频源</li>
+<li>测试音量条是否跳动</li>
+</ol>
+<h3 id="问题-2-翻译突然停止"><a class="header" href="#问题-2-翻译突然停止">问题 2: 翻译突然停止</a></h3>
+<p><strong>原因</strong>: 网络问题 / 免费额度用完</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>检查网络连接</li>
+<li>查看账户余额</li>
+<li>重启软件</li>
+</ol>
+<h3 id="问题-3-字幕延迟突然变高"><a class="header" href="#问题-3-字幕延迟突然变高">问题 3: 字幕延迟突然变高</a></h3>
+<p><strong>原因</strong>: 网络抖动 / CPU 占用高</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>检查网络速度</li>
+<li>关闭其他高 CPU 程序</li>
+<li>切换“流畅模式“</li>
+</ol>
+<h3 id="问题-4-中文字幕不通顺"><a class="header" href="#问题-4-中文字幕不通顺">问题 4: 中文字幕不通顺</a></h3>
+<p><strong>原因</strong>: 翻译模型限制</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>升级到“星火大模型“翻译(企业版)</li>
+<li>添加领域术语到热词</li>
+<li>配合 DeepL 等更强翻译做后处理</li>
+</ol>
+<h3 id="问题-5-重口音英语识别差"><a class="header" href="#问题-5-重口音英语识别差">问题 5: 重口音英语识别差</a></h3>
+<p><strong>原因</strong>: 讯飞对重口音不是最强</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>增加领域热词</li>
+<li>备份用 MacWhisper/Buzz 跑 Whisper Large v3</li>
+<li>主备双跑对比</li>
+</ol>
+<h3 id="问题-6-投屏字幕不显示"><a class="header" href="#问题-6-投屏字幕不显示">问题 6: 投屏字幕不显示</a></h3>
+<p><strong>原因</strong>: 网络/防火墙问题</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>检查投屏链接是否正确</li>
+<li>关闭防火墙再试</li>
+<li>联系讯飞客服</li>
+</ol>
+<h2 id="客服与支持"><a class="header" href="#客服与支持">客服与支持</a></h2>
+<p>讯飞同传的客服支持:</p>
+<ul>
+<li><strong>官方客服电话</strong>: 400-186-1818</li>
+<li><strong>官方邮箱</strong>: services@iflyrec.com</li>
+<li><strong>在线客服</strong>: 官网右下角悬浮窗</li>
+<li><strong>工作时间</strong>: 工作日 9:00-18:00</li>
+<li><strong>企业客户</strong>: 有专属客服经理</li>
+</ul>
+<p>遇到问题时,客服响应通常 30 分钟内。</p>
+<h2 id="我的使用心得"><a class="header" href="#我的使用心得">我的使用心得</a></h2>
+<p>作为讯飞同传的深度用户,分享几点真实感受:</p>
+<h3 id="最大优点"><a class="header" href="#最大优点">最大优点</a></h3>
+<ul>
+<li><strong>中文识别真的强</strong>: 各种口音、噪声都能扛</li>
+<li><strong>响应快</strong>: 国内网络下延迟稳定</li>
+<li><strong>客服好</strong>: 出问题真的有人管</li>
+</ul>
+<h3 id="最大痛点"><a class="header" href="#最大痛点">最大痛点</a></h3>
+<ul>
+<li><strong>重口音英语</strong>: 印度英语、东欧英语经常翻车</li>
+<li><strong>价格不便宜</strong>: 重度用户一年下来不少钱</li>
+<li><strong>学习曲线</strong>: 进阶功能(投屏、热词)需要时间摸索</li>
+</ul>
+<h3 id="最佳实践"><a class="header" href="#最佳实践">最佳实践</a></h3>
+<p>我自己的标准配置:</p>
+<ul>
+<li>讯飞同传(主力,中文场景)</li>
+<li>MacWhisper Pro(备份,英文重口音场景)</li>
+<li>沉浸式翻译(浏览器辅助)</li>
+</ul>
+<p>三个工具配合使用,几乎覆盖所有场景。</p>
+<h2 id="本节小结"><a class="header" href="#本节小结">本节小结</a></h2>
+<ul>
+<li>✅ 讯飞同传是中英场景的“必装“主力</li>
+<li>✅ 注册即可获得 60 分钟免费试用</li>
+<li>✅ 关键操作: 配置音频源 + 添加热词</li>
+<li>✅ 流畅模式适合实时,高质量模式适合会后整理</li>
+<li>⚠️ 重口音英语是弱点,需要备份方案</li>
+</ul>
+<h2 id="下一步"><a class="header" href="#下一步">下一步</a></h2>
+<ul>
+<li>Mac 用户继续阅读 <a href="./section-02.html">3.2 MacWhisper</a></li>
+<li>Windows 用户跳到 <a href="./section-03.html">3.3 Buzz</a></li>
+<li>完成后再看 <a href="./section-04.html">3.4 沉浸式翻译</a></li>
+</ul>
+<hr>
+<blockquote>
+<p>💬 <strong>使用心得分享</strong>: 欢迎加微信 15600871059(【专业译员工具社群】) 交流讯飞同传使用经验,共同提升使用效率!</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapter-03/index.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapter-03/section-02.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapter-03/index.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapter-03/section-02.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

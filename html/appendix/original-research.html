@@ -1,0 +1,1242 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>附录 F: 原始素材与完整调研报告(软件篇) - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/appendix/original-research.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="附录-f-原始素材与完整调研报告"><a class="header" href="#附录-f-原始素材与完整调研报告">附录 F: 原始素材与完整调研报告</a></h1>
+<p>本附录收录本书撰写过程中<strong>收集的原始素材和调研报告</strong>,作为研究参考。这些材料是本书内容的<strong>直接来源</strong>,完整保留以便读者:</p>
+<ul>
+<li>了解本书内容的原始依据</li>
+<li>进行二次研究和对比</li>
+<li>追溯引用来源</li>
+</ul>
+<h2 id="收录的原始素材"><a class="header" href="#收录的原始素材">收录的原始素材</a></h2>
+<h3 id="素材清单"><a class="header" href="#素材清单">素材清单</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>编号</th><th>标题</th><th>类型</th><th>来源</th></tr>
+</thead>
+<tbody>
+<tr><td>F.1</td><td>选型调研观点 1</td><td>选型调研</td><td>实地研究</td></tr>
+<tr><td>F.2</td><td>选型调研观点 2</td><td>选型调研</td><td>实地研究</td></tr>
+<tr><td>F.3</td><td>小白试用攻略 1</td><td>试用指南</td><td>经验整理</td></tr>
+<tr><td>F.4</td><td>小白试用攻略 2</td><td>试用指南</td><td>经验整理</td></tr>
+<tr><td>F.5</td><td>小白试用攻略 3</td><td>试用指南</td><td>经验整理</td></tr>
+<tr><td>F.6</td><td>同传辅助软件保姆级试用指南</td><td>完整指南</td><td>实战手册</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="f1-选型调研观点-1"><a class="header" href="#f1-选型调研观点-1">F.1 选型调研观点 1</a></h2>
+<p>下面是按“<strong>给自己做讲座同声翻译辅助</strong>“这个场景做的选型报告。结论先说:<strong>不要只靠一个软件</strong>。最稳的方案是“一个专业实时同传字幕软件做主通道 + 一个本地/免费字幕工具做备份 + 术语表预热”。</p>
+<h3 id="一首选建议"><a class="header" href="#一首选建议">一、首选建议</a></h3>
+<h4 id="最推荐组合"><a class="header" href="#最推荐组合">最推荐组合</a></h4>
+<p><strong>主力方案:KUDO AI 或 Wordly AI</strong></p>
+<p>适合正式讲座、付费活动、嘉宾口音重、不能翻车的场景。KUDO 主打会议/活动实时 AI 语音翻译与字幕,支持 60+ 语言,且官方公布 AI speech translator 平均延迟约 4.1 秒;Wordly 支持线下、Zoom、Teams、Google Meet、Webex、混合会议,提供实时翻译、字幕、转写和总结。</p>
+<p>参考: <a href="https://kudo.ai/solutions/kudo-ai-speech-translator/">KUDO 官网</a></p>
+<p><strong>个人电脑辅助方案:JotMe + Akkadu 二选一</strong></p>
+<p>如果你只是作为译员个人看字幕,不需要把字幕广播给全场,JotMe 和 Akkadu 更轻量。JotMe 有 Windows/Mac 桌面端,直接捕获电脑音频,不需要会议机器人,支持实时上下文翻译、转写、会议笔记,官方称支持 107 种语言;Akkadu 有 Windows/macOS 应用,支持任意会议、直播、视频的实时 AI 字幕,微软商店页面标注 90+ 语言、约 95% 高准确率、$5/小时。</p>
+<p>参考: <a href="https://www.jotme.io/">JotMe 官网</a></p>
+<p><strong>中文环境/国内活动:讯飞同传优先测试</strong></p>
+<p>如果讲座在国内、音频条件一般、涉及中文普通话识别、英中互译,讯飞同传值得优先测试。讯飞同传官方说明其提供多场景多语种实时转写翻译、同声传译、直播字幕上屏、会议记录分享;其 Windows 个人版微软商店页面显示每日免费 20 分钟,超出按 0.8 元/分钟收费。</p>
+<p>参考: <a href="https://tongchuan.iflyrec.com/">讯飞同传官网</a></p>
+<h3 id="二收费软件推荐至少-5-个"><a class="header" href="#二收费软件推荐至少-5-个">二、收费软件推荐(至少 5 个)</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>排名</th><th>软件</th><th>适合场景</th><th>优点</th><th>风险/限制</th><th>建议</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>KUDO AI Speech Translator</strong></td><td>正式会议、讲座、混合活动、企业活动</td><td>专业活动级;支持 AI 或人工译员;60+ 语言;有字幕和翻译音频;官方披露平均延迟 4.1 秒</td><td>价格偏企业级;需要提前配置</td><td><strong>正式讲座首选之一</strong></td></tr>
+<tr><td>2</td><td><strong>Wordly AI</strong></td><td>线下讲座、线上会议、Webinar、大会</td><td>支持 Zoom/Teams/Meet/Webex/线下;听众可用二维码/链接;提供字幕、翻译音频、转写、总结</td><td>价格通常按活动/小时;需测试中英术语</td><td><strong>大型活动非常合适</strong></td></tr>
+<tr><td>3</td><td><strong>Interprefy</strong></td><td>企业级、会议级、需要稳定支持</td><td>支持 AI speech translation、实时字幕、80+ 语言;还有 6000+ 人工译员资源</td><td>偏企业采购;个人使用成本高</td><td>预算充足时很稳</td></tr>
+<tr><td>4</td><td><strong>JotMe</strong></td><td>个人译员电脑辅助、Zoom/Teams/Meet</td><td>桌面端直接捕获系统音频;不需要 bot;上下文翻译;支持中英;G2 页面有用户评价称其实时翻译、转写和 AI 总结组合实用</td><td>真实低延迟和口音效果要现场测试;新兴产品</td><td><strong>个人使用性价比高</strong></td></tr>
+<tr><td>5</td><td><strong>Akkadu AI</strong></td><td>电脑悬浮字幕、任意软件/视频/会议</td><td>Windows/macOS;90+ 语言;按小时付费;适合“我自己看字幕“</td><td>公开评价数量不多;复杂口音需测试</td><td><strong>轻量桌面字幕强备选</strong></td></tr>
+<tr><td>6</td><td><strong>DeepL Voice for Meetings</strong></td><td>Teams/Zoom 中的商务会议翻译</td><td>DeepL 翻译质量口碑强;官方称可在 Microsoft Teams 和 Zoom Meetings 中提供实时字幕,支持 100+ 语言,包括中文、英文</td><td>语音产品仍在扩展,Voice-to-Voice 有些功能标注为 coming soon/early access;需确认可购买性</td><td><strong>翻译质量潜力大,但要先试用</strong></td></tr>
+<tr><td>7</td><td><strong>Zoom Translated Captions / Voice Translator</strong></td><td>讲座本身就在 Zoom</td><td>原生集成,使用方便;Zoom translated captions 可把会议语音实时翻译成另一种语言字幕;Voice Translator 当前支持英语、中文、法语、日语、西语,但 beta 仅面向部分付费美国账号</td><td>中英质量口碑不稳定;Voice Translator 可用范围受限</td><td><strong>作为 Zoom 内置备份,不建议唯一依赖</strong></td></tr>
+<tr><td>8</td><td><strong>讯飞同传 / 讯飞听见</strong></td><td>国内会议、中英双向、中文识别</td><td>国内中文语音识别强;有 PC 客户端、同传服务、直播字幕上屏;个人版有免费额度</td><td>英语重口音表现需现场验证;价格按分钟累积</td><td><strong>国内场景强烈建议试</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>KUDO、Wordly、Interprefy 更像“活动级解决方案“;JotMe、Akkadu、讯飞同传更像“个人译员电脑辅助工具“。KUDO 和 Wordly 的优势是稳定和活动支持,JotMe/Akkadu 的优势是部署快、成本低、适合你自己盯屏幕用。</p>
+<p>参考来源: <a href="https://kudo.ai/">KUDO</a></p>
+<h3 id="三免费或免费额度软件推荐至少-5-个"><a class="header" href="#三免费或免费额度软件推荐至少-5-个">三、免费或免费额度软件推荐(至少 5 个)</a></h3>
+<p>这些可以做备份,但不建议把免费工具作为正式同传讲座的唯一依赖。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>排名</th><th>软件</th><th>免费属性</th><th>适合场景</th><th>优点</th><th>限制</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>Windows 11 Live Captions / Copilot+ PC Live Translation</strong></td><td>系统功能</td><td>本机任意音频字幕</td><td>低门槛、系统级、可捕获电脑音频;Copilot+ PC 支持把多种语言翻译成英文字幕,且部分语言可翻译成简体中文</td><td>依赖硬件/系统版本;不等同专业中英双向同传</td></tr>
+<tr><td>2</td><td><strong>Buzz Captions</strong></td><td>开源/本地,部分平台免费</td><td>离线转写、备份字幕、会后复盘</td><td>基于 Whisper,可离线转写和翻译;GitHub 页面显示支持麦克风实时转写、演示窗口、CUDA/Apple Silicon 后端</td><td>官方文档也提示麦克风转写“资源密集,可能不是实时“</td></tr>
+<tr><td>3</td><td><strong>Speech-Translate</strong></td><td>开源免费</td><td>技术用户本地实时转写+翻译</td><td>GitHub 项目定位为用 Whisper 和免费翻译 API 做实时语音转写与翻译</td><td>配置门槛高;稳定性不如商业产品</td></tr>
+<tr><td>4</td><td><strong>WhisperLive</strong></td><td>开源免费</td><td>本地/服务器实时转写</td><td>近实时 Whisper 实现,支持麦克风和预录音频;SourceForge 镜像说明支持 Faster-Whisper、TensorRT、OpenVINO 等后端以降低延迟</td><td>主要是转写,不是完整会议同传产品;需技术部署</td></tr>
+<tr><td>5</td><td><strong>Google Translate / Google Meet captions</strong></td><td>免费或随账号</td><td>临时手机/浏览器备份</td><td>易用、覆盖语言多,适合临时验证词句</td><td>对长讲座、专业术语、实时字幕窗口管理不够专业</td></tr>
+<tr><td>6</td><td><strong>Microsoft Translator / Teams 基础字幕能力</strong></td><td>部分免费/随 Microsoft 生态</td><td>Microsoft 生态会议</td><td>Teams 可显示实时字幕;Teams Premium 才有更完整的实时翻译字幕能力</td><td>免费版能力有限;最好不要作为唯一方案</td></tr>
+<tr><td>7</td><td><strong>讯飞同传个人版免费额度</strong></td><td>每日免费 20 分钟</td><td>短时试用、中文环境测试</td><td>国内中文识别和中英场景友好</td><td>超出免费额度按分钟收费</td></tr>
+</tbody>
+</table>
+</div>
+<p>Windows Live Captions 的官方文档说明,Copilot+ PC 上 live captions 可把多种语言翻译成英文,支持来源语言包括中文普通话/简体中文等;Buzz 官方说明它在电脑本地用 Whisper 转写和翻译;Buzz 文档同时提示麦克风转写资源消耗较高、可能无法真正实时。</p>
+<p>参考: <a href="https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df">微软官方文档</a></p>
+<h3 id="四针对两个核心需求逐项判断"><a class="header" href="#四针对两个核心需求逐项判断">四、针对两个核心需求逐项判断</a></h3>
+<h4 id="需求-1-带口音发音模糊的英语--极低延迟英文文本--极低延迟中文翻译"><a class="header" href="#需求-1-带口音发音模糊的英语--极低延迟英文文本--极低延迟中文翻译">需求 1: 带口音、发音模糊的英语 → 极低延迟英文文本 + 极低延迟中文翻译</a></h4>
+<p><strong>最佳方向:优先选“活动级实时 AI 翻译平台“,其次选“桌面捕获式字幕软件“。</strong></p>
+<p>排序:</p>
+<ol>
+<li><strong>KUDO AI</strong>:正式场合最稳,延迟有公开指标,适合讲座/会议级使用。</li>
+<li><strong>Wordly AI</strong>:活动部署成熟,适合让听众也能看到字幕/听翻译。</li>
+<li><strong>JotMe</strong>:个人电脑使用非常方便,适合译员自己看实时英中字幕。</li>
+<li><strong>Akkadu</strong>:任意软件悬浮字幕,按小时付费,适合不想改会议平台的情况。</li>
+<li><strong>讯飞同传</strong>:国内/中文环境强,英中互译值得现场测试。</li>
+<li><strong>DeepL Voice</strong>:翻译质量潜力很高,但语音产品仍要确认所在地区和账号是否可用。</li>
+<li><strong>Zoom/Teams 内置字幕翻译</strong>:作为备份可以,作为主力要谨慎。</li>
+</ol>
+<p>口音鲁棒性方面,Whisper 系列的公开介绍强调其训练数据覆盖多语种、多任务,并带来对口音、背景噪声和专业术语的鲁棒性;Otter 官方也声称能处理多种英语口音,但 Otter 当前支持的转写语言范围并不适合“中英双向同传“主需求。</p>
+<p>参考: <a href="https://openai.com/index/whisper/">OpenAI Whisper</a></p>
+<h4 id="需求-2-识别中文语音快速生成翻译文本"><a class="header" href="#需求-2-识别中文语音快速生成翻译文本">需求 2: 识别中文语音,快速生成翻译文本</a></h4>
+<p><strong>如果是“中文语音 → 中文实时转写“</strong>:首选 <strong>讯飞听见/讯飞同传、Windows Live Captions、JotMe、Akkadu、Buzz/WhisperLive</strong>。中文转写要求低于跨语言翻译,国内中文识别工具会更稳。</p>
+<p><strong>如果是“中文语音 → 英文翻译文本/双语字幕“</strong>:首选 <strong>KUDO、Wordly、JotMe、Akkadu、DeepL Voice、讯飞同传</strong>。</p>
+<h3 id="五专业选型评分"><a class="header" href="#五专业选型评分">五、专业选型评分</a></h3>
+<p>满分 5 分,按场景加权:口音识别 30%,延迟 25%,英中翻译质量 20%,电脑端易用性 15%,稳定性/口碑 10%。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>软件</th><th>综合建议分</th><th>口音英语识别</th><th>低延迟</th><th>中英互译</th><th>电脑端易用</th><th>适合度</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>KUDO AI</strong></td><td>4.6</td><td>4.4</td><td>4.2</td><td>4.5</td><td>4.0</td><td>正式讲座主力</td></tr>
+<tr><td><strong>Wordly AI</strong></td><td>4.5</td><td>4.3</td><td>4.2</td><td>4.5</td><td>4.2</td><td>正式讲座主力</td></tr>
+<tr><td><strong>JotMe</strong></td><td>4.3</td><td>4.1</td><td>4.3</td><td>4.3</td><td>4.8</td><td>个人译员强推荐</td></tr>
+<tr><td><strong>Akkadu</strong></td><td>4.2</td><td>4.0</td><td>4.2</td><td>4.1</td><td>4.7</td><td>个人电脑悬浮字幕推荐</td></tr>
+<tr><td><strong>讯飞同传</strong></td><td>4.1</td><td>3.9</td><td>4.2</td><td>4.3</td><td>4.3</td><td>国内/中文环境推荐</td></tr>
+<tr><td><strong>Interprefy</strong></td><td>4.1</td><td>4.2</td><td>4.0</td><td>4.2</td><td>3.8</td><td>企业活动推荐</td></tr>
+<tr><td><strong>DeepL Voice</strong></td><td>4.0</td><td>4.0</td><td>3.8</td><td>4.6</td><td>3.8</td><td>翻译质量潜力强,需试用</td></tr>
+<tr><td><strong>Zoom/Teams 内置翻译字幕</strong></td><td>3.6</td><td>3.6</td><td>4.0</td><td>3.5</td><td>4.8</td><td>备份,不建议唯一依赖</td></tr>
+<tr><td><strong>Buzz / WhisperLive / Speech-Translate</strong></td><td>3.4</td><td>4.0</td><td>3.0</td><td>3.2</td><td>2.8</td><td>技术备份、会后复盘</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="六最终采购试用路径"><a class="header" href="#六最终采购试用路径">六、最终采购/试用路径</a></h3>
+<h4 id="预算充足讲座重要"><a class="header" href="#预算充足讲座重要">预算充足、讲座重要</a></h4>
+<p>用 <strong>KUDO AI 或 Wordly AI</strong> 做主力。提前把讲座主题、嘉宾姓名、公司名、专业术语、人名地名、缩写词做成 glossary/术语表。活动当天同时开 <strong>JotMe 或 Akkadu</strong> 在你的电脑上作为个人备份字幕。</p>
+<h4 id="个人译员只需要自己看字幕"><a class="header" href="#个人译员只需要自己看字幕">个人译员、只需要自己看字幕</a></h4>
+<p>优先试 <strong>JotMe → Akkadu → 讯飞同传</strong>。原因是这三类工具更像“个人桌面实时字幕助手“,不一定要改造整个会议流程。</p>
+<h4 id="零预算或备份方案"><a class="header" href="#零预算或备份方案">零预算或备份方案</a></h4>
+<p>准备 <strong>Windows Live Captions + Buzz 或 WhisperLive + Google Translate</strong>。这套适合备份,不适合高风险正式场合。</p>
+<h3 id="七现场使用建议"><a class="header" href="#七现场使用建议">七、现场使用建议</a></h3>
+<p>正式讲座前至少做一次 <strong>10 分钟真实音频压测</strong>:让软件听同一段“带口音英语 + 专业术语 + 快语速 + 背景噪声“的录音,比较三件事:第一行英文字幕出现时间、中文翻译出现时间、关键术语是否错译。只看宣传页没有意义。</p>
+<p>目标不是“完全替代同传“,而是得到一个<strong>低延迟提示屏</strong>。实际同传时,AI 字幕最有价值的是帮你抓住数字、人名、术语、长句结构;不要让它主导译文节奏。落地建议:</p>
+<ul>
+<li><strong>正式付费讲座</strong>:KUDO/Wordly 主力 + JotMe/Akkadu 个人备份。</li>
+<li><strong>个人低成本讲座</strong>:JotMe 或 Akkadu 主力 + Windows Live Captions/Buzz 备份。</li>
+<li><strong>国内中文/中英场景</strong>:讯飞同传一定要列入试用。</li>
+</ul>
+<hr>
+<h2 id="f2-选型调研观点-2"><a class="header" href="#f2-选型调研观点-2">F.2 选型调研观点 2</a></h2>
+<p>(2026 年最新的同传辅助工具信息)</p>
+<p>需求澄清:“识别中文的语音,快速生成翻译的中文文本”——按字面是“中→中“,这通常意味着<strong>中文语音转写为中文字幕</strong>(作为听辨辅助)。如果实际想要的是中文语音→英文文本(即双向同传辅助),下面推荐的工具基本都能覆盖,所以不影响选型。</p>
+<h3 id="一付费类备选10-款"><a class="header" href="#一付费类备选10-款">一、付费类备选(10 款)</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>软件</th><th>厂商/性质</th><th>关键优势</th><th>延迟</th><th>价格区间(参考)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>讯飞同传 / 讯飞听见同传</strong></td><td>科大讯飞(中国)</td><td>中英互译国内最稳,“AI字幕投屏、多语种会议记录…离线单机版+在线客户端双端协同”;星火大模型加持</td><td>1–2 秒</td><td>按时长计费,约 ¥30–60/小时</td></tr>
+<tr><td>2</td><td><strong>同声传译王 PC 版</strong></td><td>风平信息(中国)</td><td>“0.5秒超低延迟和30+语言覆盖…悬浮字幕窗口…可叠加在 Zoom、腾讯会议中”</td><td>~0.5 秒</td><td>包月/包年订阅</td></tr>
+<tr><td>3</td><td><strong>Transync AI(同言翻译)</strong></td><td>Transync(国际)</td><td>“端到端 AI 语音大模型,近零延迟双屏输出,支持 60 种语言”;支持 Zoom/Teams/Meet</td><td>&lt;1 秒</td><td>月付</td></tr>
+<tr><td>4</td><td><strong>Soniox</strong></td><td>Soniox(美)</td><td>对<strong>带口音英语</strong>最强,“高精度跨语言、口音、数字、人名、专业词;低延迟实时流”</td><td>极低</td><td>API 计费</td></tr>
+<tr><td>5</td><td><strong>Palabra.ai</strong></td><td>Palabra(国际)</td><td>“双向同传延迟低于一秒…在所有测试方案中翻译质量最高、延迟最低”;可塞入 Zoom/OBS</td><td>&lt;1 秒</td><td>订阅 + API</td></tr>
+<tr><td>6</td><td><strong>JotMe</strong></td><td>JotMe(国际)</td><td>“上下文感知,平均 3–4 秒延迟…200+语言;集成 Zoom、Meet、Teams、Webex”</td><td>3–4 秒</td><td>订阅,免费 20 分钟/月</td></tr>
+<tr><td>7</td><td><strong>Maestra Live</strong></td><td>Maestra AI(国际)</td><td>浏览器即开即用,“实时听写+翻译+ AI 语音朗读…自动检测语言、多说话人识别”,125+ 语言</td><td>1–2 秒</td><td>按分钟订阅</td></tr>
+<tr><td>8</td><td><strong>Wordly</strong></td><td>Wordly(美)</td><td>会议/活动场景标杆,“按小时计价…支持现场、Zoom、Teams、Meet、Webex 或混合会议”</td><td>1–2 秒</td><td>按小时</td></tr>
+<tr><td>9</td><td><strong>MacWhisper Pro</strong></td><td>Goodsnooze(独立开发)</td><td>“Whisper + Nvidia Parakeet…全程在本机处理,数据不离开设备;可自动录制 Zoom、Teams、Webex 会议”(仅 macOS)</td><td>取决于硬件,本地 1–3 秒</td><td>一次性买断</td></tr>
+<tr><td>10</td><td><strong>DeepL Voice</strong></td><td>DeepL(德)</td><td>翻译质量最自然,“擅长准备好的演讲和结构化内容,输出比许多替代品听起来更自然”</td><td>2–3 秒</td><td>订阅</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="二免费开源类备选10-款"><a class="header" href="#二免费开源类备选10-款">二、免费/开源类备选(10 款)</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>软件</th><th>性质</th><th>关键优势</th><th>局限</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>Buzz</strong>(基于 Whisper)</td><td>开源、跨平台</td><td>“Vulkan GPU 加速,5GB 显存即可大模型实时转写…支持 Whisper、whisper.cpp、Faster Whisper”,完全离线</td><td>实时性吃硬件;翻译需配 LLM</td></tr>
+<tr><td>2</td><td><strong>WhisperLive</strong>(Collabora)</td><td>开源</td><td>“近实时 Whisper 实现…支持麦克风/文件、可选启用翻译线程”</td><td>需自部署服务端</td></tr>
+<tr><td>3</td><td><strong>沉浸式翻译 Immersive Translate</strong></td><td>免费 + 付费</td><td>“实时翻译 Zoom、Google Meet、Microsoft Teams 跨语言在线会议…内置 ChatGPT、DeepL、Deepseek、Gemini 等 20+ AI 翻译引擎”</td><td>偏会议字幕,非真正双屏同传</td></tr>
+<tr><td>4</td><td><strong>Microsoft Live Captions</strong>(Win 11)</td><td>Windows 11 内置</td><td>“在 Copilot+ PC 上可即时翻译任意应用或视频平台,覆盖 40+ 语言”</td><td>普通 PC 仅英→英;最好为 Copilot+ 机型</td></tr>
+<tr><td>5</td><td><strong>Apple Live Captions</strong>(macOS/iOS)</td><td>系统内置</td><td>系统级捕获任何 App 的音频,零配置</td><td>中文支持有限,主要英文</td></tr>
+<tr><td>6</td><td><strong>Google Translate Web / 转写模式</strong></td><td>网页/手机</td><td>免费稳定,口音容忍度高,“转写“功能可持续翻译</td><td>桌面端需做“立体声混音“绕道</td></tr>
+<tr><td>7</td><td><strong>Speechlogger</strong></td><td>网页(免费)</td><td>“语音转语音、自动标点、自动保存、时间戳、朗读”,零安装</td><td>引擎是 Google,网络要稳</td></tr>
+<tr><td>8</td><td><strong>百度 AI 同传 / 度同传</strong></td><td>网页/移动端</td><td>中英实时同传 + 双语字幕,国内网络友好</td><td>个人版功能受限</td></tr>
+<tr><td>9</td><td><strong>网易见外工作台</strong></td><td>网页</td><td>“AI 智能语音转写听翻平台…会议同传…实时转写和同步翻译,支持文本编辑与导出”</td><td>免费额度有限</td></tr>
+<tr><td>10</td><td><strong>钉钉 AI 听记</strong></td><td>钉钉内置</td><td>国内会议常见,集成会议字幕,免费额度大</td><td>必须在钉钉会议内</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="三专业选型建议报告"><a class="header" href="#三专业选型建议报告">三、专业选型建议报告</a></h3>
+<h4 id="1-工作场景的核心约束按重要性"><a class="header" href="#1-工作场景的核心约束按重要性">1. 工作场景的核心约束(按重要性)</a></h4>
+<p>作为讲座的人类同传译员,需要的是<strong>辅助听辨与术语提示</strong>,不是替代你输出译文。所以选型权重应该是:</p>
+<ol>
+<li><strong>口音鲁棒性</strong>(最重要)——讲者英语带口音、发音模糊,识别错一个关键名词,整段都会被你“带歪“。</li>
+<li><strong>极低延迟</strong>——译员的“听—想—说“链条只能容忍 1–2 秒可视参考延迟,超过 3 秒文本就反而干扰你了。</li>
+<li><strong>系统音频捕获</strong>(非常关键)——耳机里听到的是会议台/Zoom/线缆引来的信号,软件必须能直接抓系统输出,而不是只能听麦克风。</li>
+<li><strong>双屏/双语对照显示</strong>——同时看到原文 + 译文,便于交叉校对术语。</li>
+<li><strong>离线/本地能力</strong>——保密讲座、网络抖动、海外场地,离线能力是保险。</li>
+<li><strong>长时稳定性</strong>——一场讲座 1.5–3 小时,云服务必须不掉线。</li>
+</ol>
+<h4 id="2-不同维度的最佳"><a class="header" href="#2-不同维度的最佳">2. 不同维度的“最佳“</a></h4>
+<ul>
+<li><strong>口音鲁棒性最佳</strong>:<strong>Soniox</strong>(专门为多口音设计) &gt; <strong>OpenAI Whisper(large-v3)</strong>(通过 MacWhisper / Buzz 调用) &gt; Google &gt; 讯飞。Whisper 对印度、东南亚、东欧、拉美口音的英语识别普遍优于其他主流引擎,这一点几乎是同传圈共识。</li>
+<li><strong>延迟最佳</strong>:<strong>Palabra.ai</strong> 与 <strong>Transync AI</strong>(双双声称 &lt; 1 秒);本地 Whisper 视显卡而定,RTX 3060 以上可压到 1–1.5 秒。</li>
+<li><strong>中英术语翻译质量最佳</strong>:<strong>讯飞同传</strong>(中文语境最贴合) &gt; <strong>DeepL</strong>(书面流畅) &gt; <strong>GPT-4o / Claude 接入沉浸式翻译</strong>(自定义术语表灵活)。</li>
+<li><strong>保密性最佳</strong>:<strong>MacWhisper / Buzz / WhisperLive</strong>(全本地,音频不出本机)。</li>
+<li><strong>系统音频抓取最方便</strong>:<strong>MacWhisper</strong>(macOS 原生)、<strong>讯飞同传桌面端</strong>(含虚拟声卡)、<strong>沉浸式翻译</strong>(直接挂载会议软件)。</li>
+<li><strong>零成本起步最佳</strong>:<strong>Buzz + 沉浸式翻译</strong> 的组合。</li>
+</ul>
+<h4 id="3-推荐方案按预算和环境分档"><a class="header" href="#3-推荐方案按预算和环境分档">3. 推荐方案(按预算和环境分档)</a></h4>
+<p><strong>方案 A —— 专业首选(推荐):讯飞同传桌面客户端 + MacWhisper Pro / Buzz 作为备份</strong></p>
+<p>讯飞同传作为主力:中文语境术语库强,国内会议网络稳定,延迟可控;同时它的 PC 客户端可以接虚拟声卡抓系统音频。把 MacWhisper(Mac)或 Buzz(Win/Linux)开成第二屏作为冷备份——一旦云服务抽风或网络抖动,本地 Whisper 立刻顶上。这是把“质量“和“可用性“分开下注的稳健打法。</p>
+<p><strong>方案 B —— 重口音英语 + 国际场景:Soniox(或 Palabra.ai)+ 沉浸式翻译挂会议软件</strong></p>
+<p>如果讲者是非英语母语者(印度、东南亚、东欧、阿拉伯英语等),<strong>Soniox 的优势会被放大</strong>。把 Soniox 作为 ASR 后端,沉浸式翻译挂在 Zoom/Teams 上吃字幕做翻译呈现。Palabra.ai 的优势是它就是一个端到端的双向同传管道,少很多接线工作。</p>
+<p><strong>方案 C —— 最低预算/最高保密性:Buzz + 沉浸式翻译(接 DeepL/Claude/GPT)</strong></p>
+<p>零费用起步,全本地。Buzz 跑 Whisper large-v3 抓英文文本,沉浸式翻译里接一个 LLM API 做 EN→ZH 翻译。代价是要花 2–3 小时配置(虚拟声卡 VB-CABLE / BlackHole、模型下载、热键),并且需要一台 GPU 不弱的电脑(≥ 8GB 显存)。</p>
+<p><strong>方案 D —— Mac 用户最省心</strong>:<strong>MacWhisper Pro</strong>(拿做 ASR + 系统级会议捕获)+ <strong>Apple Live Captions</strong>(备份)+ 浏览器开 <strong>DeepL</strong> 或 <strong>沉浸式翻译</strong> 做翻译。一次性买断,整套体验非常顺。</p>
+<h4 id="4-关于需求-2中文识别的建议"><a class="header" href="#4-关于需求-2中文识别的建议">4. 关于“需求 2“(中文识别)的建议</a></h4>
+<p>无论是想要“中→中转写“还是“中→英翻译“,上述方案都覆盖:</p>
+<ul>
+<li><strong>讯飞同传</strong> 中文识别准确率国内第一档,普通话识别远胜任何国际方案;</li>
+<li><strong>Whisper large-v3</strong> 的中文识别也很好,且离线;</li>
+<li>如果讲座有粤语、川普、东北话等口音,<strong>讯飞 &gt; Whisper &gt; 其他</strong>。</li>
+</ul>
+<h4 id="5-实操建议很多人忽略的关键点"><a class="header" href="#5-实操建议很多人忽略的关键点">5. 实操建议(很多人忽略的关键点)</a></h4>
+<ol>
+<li><strong>必装虚拟声卡</strong>:Windows 上安装 VB-CABLE 或者打开“立体声混音““将电脑输出的作为麦克风的输出”;Mac 上装 BlackHole 或 Loopback。这样翻译软件才能听到讲者的声音而不是周围的噪音。</li>
+<li><strong>建术语表</strong>:讯飞同传、Wordly、Palabra 都支持自定义术语表(glossary)。讲座前 30 分钟把领域专有名词、人名、机构名导进去,准确率会显著提升。</li>
+<li><strong>双屏布置</strong>:主屏看你的笔记/PPT,副屏(或手机)放原文+译文。文字呈现窗口要够大、底色对比强、字号 ≥ 24pt——这一点很多软件默认值偏小,长时间盯会非常累。</li>
+<li><strong>不要依赖一套</strong>:所有 AI 同传都会在关键处掉链子。最佳实践是<strong>主+备双跑</strong>,比如讯飞 + 本地 Whisper 同时开。</li>
+<li><strong>延迟测试</strong>:正式上场前用一段已知音频(比如讲者过往演讲视频)测当天的端到端延迟;网络环境会让标称延迟翻倍。</li>
+</ol>
+<h4 id="6-一句话结论"><a class="header" href="#6-一句话结论">6. 一句话结论</a></h4>
+<p><strong>如果只想买一个:买“讯飞同传桌面客户端“</strong>——中文场景术语+稳定+生态最适合中国译员日常使用。</p>
+<p><strong>如果想搭一套战斗系统:讯飞同传(主) + MacWhisper 或 Buzz(本地备份) + 沉浸式翻译(挂在会议软件上做字幕兜底)</strong>。这一套综合成本可控,覆盖了云服务抽风、网络断、保密讲座等所有边角情况。</p>
+<hr>
+<h2 id="f3-小白试用攻略-1"><a class="header" href="#f3-小白试用攻略-1">F.3 小白试用攻略 1</a></h2>
+<p>为 20 个工具都写“保姆级“介绍内容会比较长,适合做成可下载的参考文档让你随时翻看。先把它整理成一份 Markdown 指南文件,然后下面给你最关键的 3 件事先说清楚。</p>
+<p>不过在你打开文档真正动手之前,有 <strong>3 件事必须先讲清楚</strong>,否则一半软件你会卡在第一步:</p>
+<h3 id="第一件先装虚拟声卡否则翻译软件听不到讲者的声音"><a class="header" href="#第一件先装虚拟声卡否则翻译软件听不到讲者的声音">第一件:先装虚拟声卡,否则翻译软件听不到讲者的声音</a></h3>
+<p>翻译软件默认只能听麦克风,但讲者的声音是从你电脑的扬声器里出来的。要让软件听到这个声音,必须装“虚拟声卡“把“输出“变成“输入“。</p>
+<ul>
+<li>Windows:开“立体声混音“(系统自带,免费),或装 VB-CABLE</li>
+<li>Mac:装 BlackHole 2ch(免费)</li>
+</ul>
+<p>文档里有详细步骤,<strong>这一步不做,下面所有软件都白费</strong>。</p>
+<h3 id="第二件建议你按3-天试用法快速建立直觉"><a class="header" href="#第二件建议你按3-天试用法快速建立直觉">第二件:建议你按“3 天试用法“快速建立直觉</a></h3>
+<ul>
+<li>第 1 天先注册讯飞同传 + 沉浸式翻译,跑一段已知英文演讲做基线</li>
+<li>第 2 天装本地备份(Mac 装 MacWhisper、Win 装 Buzz)做对比</li>
+<li>第 3 天补一个国际方案(Transync AI 或 Maestra Live)做最后裁决</li>
+</ul>
+<p>不要一上来就把 20 个全装,反而会让你迷失在工具堆里。</p>
+<h3 id="第三件最稳的实战配置是双跑"><a class="header" href="#第三件最稳的实战配置是双跑">第三件:最稳的实战配置是“双跑“</a></h3>
+<p>正式讲座建议主力跑讯飞同传(云端、中文场景准),备份开 MacWhisper 或 Buzz(本地、离线、保密)。一套挂了立刻切,没人能 100% 信任单一云服务。</p>
+<hr>
+<h2 id="f4-小白试用攻略-2"><a class="header" href="#f4-小白试用攻略-2">F.4 小白试用攻略 2</a></h2>
+<p>根据你的三个偏好(口音、延迟、简单),给你圈定 3 个工具,<strong>这 3 个加在一起就够覆盖所有讲座场景</strong>,没必要再装别的。</p>
+<h3 id="你的最佳三件套"><a class="header" href="#你的最佳三件套">你的最佳三件套</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>软件</th><th>担任角色</th><th>为什么是它</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>讯飞同传</strong></td><td>主力(默认开它)</td><td>三项你在意的指标里“延迟“和“操作简单“它都赢;中文界面、点点鼠标就能用</td></tr>
+<tr><td>2</td><td><strong>MacWhisper / Buzz</strong></td><td>口音救命稻草 + 离线备份</td><td>“口音重也能识别“这一项 Whisper Large v3 是地表最强;讯飞搞不定的口音它能搞定;离线运行还能在网络抖动时兜底</td></tr>
+<tr><td>3</td><td><strong>沉浸式翻译插件</strong></td><td>线上会议挂件</td><td>装一个浏览器插件就能给 Zoom/Teams/Meet 网页版叠双语字幕;操作没法更简单了</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>为什么这 3 个就够,不需要更多</strong>:你是译员不是软件评测员,工具越多反而分心。讯飞负责日常 80% 的场景,Whisper 类负责讯飞翻车的 20%(重口音、网络断),沉浸式翻译只在线上会议时辅助一下。</p>
+<h3 id="按机器分别配置"><a class="header" href="#按机器分别配置">按机器分别配置</a></h3>
+<p><strong>Windows 机器装这三个</strong>:</p>
+<ol>
+<li>讯飞同传桌面版 + VB-CABLE 虚拟声卡</li>
+<li>Buzz + Faster Whisper 后端 + Large v3 Turbo 模型</li>
+<li>Chrome / Edge + 沉浸式翻译插件</li>
+</ol>
+<p><strong>Mac 机器装这三个</strong>:</p>
+<ol>
+<li>讯飞同传 Mac 版 + BlackHole 2ch 虚拟声卡</li>
+<li>MacWhisper Pro(一次性 €59 买断,比 Buzz 省心很多)</li>
+<li>Chrome / Safari + 沉浸式翻译插件</li>
+</ol>
+<h3 id="试用顺序建议两个周末搞定"><a class="header" href="#试用顺序建议两个周末搞定">试用顺序(建议两个周末搞定)</a></h3>
+<p><strong>第一个周末(4 小时):把讯飞同传 + 沉浸式翻译跑通</strong></p>
+<p>讯飞同传是主力,必须最先跑通。找一段 YouTube 上的 TED 演讲(讲者是英语母语),先用它看看默认效果。然后换一段印度英语或东欧英语的演讲(YouTube 搜 “Indian English lecture” 之类),看讯飞翻不翻车。<strong>这一步是基线</strong>——你要知道讯飞的能力边界在哪里。</p>
+<p>沉浸式翻译装好后,去 Zoom 找个网页测试会议,看双语字幕怎么叠。</p>
+<p><strong>第二个周末(4 小时):装 Whisper 类做对比</strong></p>
+<p>Mac 装 MacWhisper(先免费版试,满意再买 Pro);Windows 装 Buzz。<strong>用同一段印度英语 / 东欧英语视频再跑一遍</strong>。你会发现 Whisper Large v3 在重口音上明显赢讯飞——这就是你为什么需要它。</p>
+<h3 id="针对三个痛点的具体配置要点"><a class="header" href="#针对三个痛点的具体配置要点">针对三个痛点的具体配置要点</a></h3>
+<p><strong>1. 让“口音重的英语“识别更准</strong></p>
+<ul>
+<li>讯飞同传:进“效果优化“→ 加热词。把讲者的母语国名(如 India、Russia)以及讲座领域的关键术语全输进去。讯飞会优先这些词。</li>
+<li>MacWhisper / Buzz:选 <strong>Large v3 Turbo</strong> 模型,<strong>别选 Small / Base</strong>。模型越大对口音越宽容。</li>
+<li>不要选 “auto-detect language”,<strong>一定手动锁定 “English”</strong>,否则模型可能把奇怪口音误判为别的语言。</li>
+</ul>
+<p><strong>2. 让延迟降到最低</strong></p>
+<ul>
+<li>讯飞同传:在设置里关闭“翻译润色“或“高质量模式“,选“流畅模式“,延迟差大概 1 秒。</li>
+<li>Buzz / MacWhisper:选 Faster Whisper 后端(不是原版 Whisper),速度差 2-3 倍。</li>
+<li>关掉所有不用的同传软件 —— 同时跑两个 Whisper 模型会互相抢 GPU 资源拖慢延迟。</li>
+<li><strong>Mac M 系列 / Windows 有独显</strong>:用 Large v3 Turbo,本地延迟可压到 1-1.5 秒。</li>
+</ul>
+<p><strong>3. 让操作尽可能简单</strong></p>
+<ul>
+<li>把讯飞同传设成开机自启,做一个桌面快捷方式直接进“快速会议“。</li>
+<li>沉浸式翻译里设好默认翻译引擎(推荐 DeepL 或 Claude),以后不用每次选。</li>
+<li>字幕窗口的位置、字号、颜色,在每个软件里都<strong>一次性设好后保存为预设</strong>。讲座前 5 分钟你只要打开软件就是这个状态,不用再调。</li>
+</ul>
+<h3 id="不推荐你装的基于偏好"><a class="header" href="#不推荐你装的基于偏好">不推荐你装的(基于偏好)</a></h3>
+<ul>
+<li><strong>Soniox / Palabra.ai</strong>:虽然技术强,但都是 API 优先,没有现成桌面 App,“操作简单“这一条不达标。</li>
+<li><strong>WhisperLive / Whisper.cpp</strong>:要写命令行,跳过。</li>
+<li><strong>Wordly / KUDO</strong>:企业活动场景,按小时收费贵,单人译员场景过度。</li>
+<li><strong>DeepL Voice</strong>:翻译质量好但 ASR 是短板,对重口音不如 Whisper。</li>
+<li><strong>百度同传 / 网易见外</strong>:能力都被讯飞覆盖了,没必要重复装。</li>
+</ul>
+<p>预算预估:讯飞同传按时长充值(一年 ¥500-1000 应该够你重度使用) + MacWhisper Pro 一次性 €59 + 沉浸式翻译免费版基本够用 → <strong>第一年总投入约 ¥1500 以内</strong>。</p>
+<hr>
+<h2 id="f5-小白试用攻略-3"><a class="header" href="#f5-小白试用攻略-3">F.5 小白试用攻略 3</a></h2>
+<p>下面是一份<strong>零基础小白试用手册</strong>。建议不要一次全试,按这个顺序来:<strong>先试个人电脑工具 → 再试活动级平台 → 最后准备免费备份工具</strong>。</p>
+<h3 id="第-1-梯队你最该先试的-4-个"><a class="header" href="#第-1-梯队你最该先试的-4-个">第 1 梯队:你最该先试的 4 个</a></h3>
+<h4 id="1-jotme个人译员最容易上手"><a class="header" href="#1-jotme个人译员最容易上手">1. JotMe:个人译员最容易上手</a></h4>
+<p><strong>适合你:非常适合。</strong></p>
+<p>它的定位就是电脑端实时翻译/转写,不需要把机器人拉进会议,官方说明可直接从 Mac 和 Windows 捕获电脑音频,用于实时翻译、转写和会议总结。</p>
+<p>参考: <a href="https://www.jotme.io/">JotMe 官网</a></p>
+<p><strong>从哪里下载:</strong></p>
+<p>去 JotMe 官网,找 <strong>Download Desktop App</strong>。Mac 页面会自动下载 <code>.dmg</code>,官方安装步骤是:打开下载文件 → 拖到 Applications → 打开应用。</p>
+<p>参考: <a href="https://www.jotme.io/download-for-mac">JotMe Mac 下载</a></p>
+<p><strong>小白试用步骤:</strong></p>
+<ol>
+<li>打开 JotMe 官网</li>
+<li>点击下载桌面版,选择 Mac 或 Windows</li>
+<li>安装后注册账号</li>
+<li>打开 Zoom、Teams、YouTube 或任意英文演讲视频</li>
+<li>打开 JotMe</li>
+<li>选择输入音频来源:优先选 <strong>Computer Audio / System Audio / 电脑声音</strong></li>
+<li>设置语言:
+<ul>
+<li>说话语言:English</li>
+<li>翻译语言:Chinese / Simplified Chinese</li>
+</ul>
+</li>
+<li>播放一段带口音英文视频</li>
+<li>看它是否同时给你:
+<ul>
+<li>英文实时转写</li>
+<li>中文实时翻译</li>
+<li>会后文本记录</li>
+</ul>
+</li>
+</ol>
+<p><strong>判断:</strong> 如果你是“自己给自己看字幕辅助同传“,JotMe 是最先试的。</p>
+<h4 id="2-akkadu最像电脑悬浮-ai-字幕的工具"><a class="header" href="#2-akkadu最像电脑悬浮-ai-字幕的工具">2. Akkadu:最像“电脑悬浮 AI 字幕“的工具</a></h4>
+<p><strong>适合你:适合。</strong></p>
+<p>它适合会议、直播、视频、课程这类“电脑里正在播放声音,想实时看字幕和翻译“的场景。第三方工具页描述其使用方式是下载安装 Windows/macOS 应用,注册后获得免费 AI 字幕分钟数,选择语言并确保选中 Computer Sound。</p>
+<p>参考: <a href="https://www.toolify.ai/compare/akkadu-ai-subtitles-vs-agentmark">Toolify 评测</a></p>
+<p><strong>判断:</strong> Akkadu 非常适合做 <strong>JotMe 的替代或备份</strong>。如果喜欢“字幕悬浮在屏幕上“的形式,它可能比 JotMe 更顺手。</p>
+<h4 id="3-讯飞同传中文环境必试"><a class="header" href="#3-讯飞同传中文环境必试">3. 讯飞同传:中文环境必试</a></h4>
+<p><strong>适合你:非常适合国内中英场景。</strong></p>
+<p>讯飞同传官网说明它提供多场景多语种实时转写翻译、同声传译、直播字幕上屏和会议记录分享。其 Windows 版微软商店页面显示,个人版每日免费 20 分钟,超出部分按 0.8 元/分钟收费。</p>
+<p>参考: <a href="https://tongchuan.iflyrec.com/">讯飞同传官网</a> | <a href="https://apps.microsoft.com/detail/xpdcs234mjxzfw">Microsoft Store</a></p>
+<p><strong>从哪里下载:</strong></p>
+<ol>
+<li>讯飞同传官网的下载页,找 <strong>立即下载讯飞同传客户端</strong>。</li>
+<li>Windows 用户也可以从微软应用商店下载“讯飞同传“。</li>
+</ol>
+<p>参考: <a href="https://tongchuan.iflyrec.com/download.html">讯飞同传下载页</a></p>
+<p><strong>判断:</strong> 只要讲座发生在中文环境、听众或译员主要看中文,讯飞同传必须试。</p>
+<h4 id="4-windows-live-captions免费备份"><a class="header" href="#4-windows-live-captions免费备份">4. Windows Live Captions:免费备份</a></h4>
+<p><strong>适合你:适合做免费备份。</strong></p>
+<p>Windows Live Captions 是系统级功能,微软官方说明它可帮助用户更好理解音频;在 Copilot+ PC 上,实时字幕还支持翻译能力。</p>
+<p>参考: <a href="https://www.theverge.com/news/640028/microsoft-copilot-plus-pcs-ai-intel-amd-rollout">The Verge 评测</a></p>
+<p><strong>从哪里打开:</strong></p>
+<p>Windows 11 电脑上通常不用下载。</p>
+<p><strong>小白试用步骤:</strong></p>
+<ol>
+<li>按快捷键:<code>Win + Ctrl + L</code></li>
+<li>或进入:
+<ul>
+<li>设置</li>
+<li>辅助功能</li>
+<li>字幕 / Live captions</li>
+</ul>
+</li>
+<li>打开 Live Captions</li>
+<li>播放英文视频</li>
+<li>看屏幕顶部是否出现英文字幕</li>
+<li>如果是 Copilot+ PC,再查看是否有翻译选项</li>
+</ol>
+<h3 id="第二章-活动级平台"><a class="header" href="#第二章-活动级平台">第二章: 活动级平台</a></h3>
+<h4 id="5-kudo-ai正式活动首选之一"><a class="header" href="#5-kudo-ai正式活动首选之一">5. KUDO AI:正式活动首选之一</a></h4>
+<p><strong>适合你:如果讲座很重要,非常适合。</strong></p>
+<p>KUDO 官网说明它提供 AI 或人工实时语音翻译,可用于远程、混合、线下活动。KUDO 定价页显示有 Pay As You Go 选项,可用于一次性会议或活动,也有年度方案。</p>
+<p>参考: <a href="https://kudo.ai/">KUDO 官网</a> | <a href="https://kudo.ai/pricing-plans-and-features/">定价</a></p>
+<p><strong>联系销售模板:</strong></p>
+<blockquote>
+<p>我需要为一场英文讲座做实时英中字幕和翻译。讲者英语有口音,要求低延迟英文转写和中文翻译。预计时长 X 小时,听众人数 X 人,场景是线上/线下/混合。请提供 KUDO AI Speech Translator 的试用或 Pay As You Go 报价,并说明是否支持 English → Simplified Chinese 和 Chinese → English。</p>
+</blockquote>
+<h4 id="6-wordly-ai大型会议非常适合"><a class="header" href="#6-wordly-ai大型会议非常适合">6. Wordly AI:大型会议非常适合</a></h4>
+<p><strong>适合你:正式讲座、多人活动、听众也要看字幕时很适合。</strong></p>
+<p>Wordly 官网说明它提供实时 AI 翻译、字幕、转写和总结。</p>
+<p>参考: <a href="https://www.wordly.ai/">Wordly 官网</a> | <a href="https://www.wordly.ai/buy-it-now">购买页</a></p>
+<h4 id="7-interprefy企业级会议"><a class="header" href="#7-interprefy企业级会议">7. Interprefy:企业级会议</a></h4>
+<p><strong>适合你:如果活动很正式、预算高、需要平台支持,适合。</strong></p>
+<p>参考: <a href="https://www.interprefy.com/">Interprefy 官网</a> | <a href="https://www.interprefy.com/solutions/event-ai-speech-translator">AI Speech Translation</a></p>
+<h3 id="第三章-会议软件内置方案"><a class="header" href="#第三章-会议软件内置方案">第三章: 会议软件内置方案</a></h3>
+<h4 id="8-zoom-translated-captions"><a class="header" href="#8-zoom-translated-captions">8. Zoom Translated Captions</a></h4>
+<p><strong>适合你:适合做备份,不建议唯一依赖。</strong></p>
+<p>参考: <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0060844">Zoom 官方介绍</a> | <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0059081">启用步骤</a> | <a href="https://www.zoom.com/en/blog/translated-captions/">博客</a></p>
+<h4 id="9-microsoft-teams-翻译字幕"><a class="header" href="#9-microsoft-teams-翻译字幕">9. Microsoft Teams 翻译字幕</a></h4>
+<p>参考: <a href="https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260">Teams Live Captions</a> | <a href="https://support.microsoft.com/en-us/office/use-live-captions-in-a-live-event-in-microsoft-teams-1d6778d4-6c65-4189-ab13-e2d77beb9e2a">Live Events</a> | <a href="https://www.interprefy.com/resources/blog/live-translation-options-for-ms-teams-2025-interpretation-and-ai-captions">Interprefy 博客</a></p>
+<h3 id="第四章-deepl-voice"><a class="header" href="#第四章-deepl-voice">第四章: DeepL Voice</a></h3>
+<h4 id="10-deepl-voice-for-meetings"><a class="header" href="#10-deepl-voice-for-meetings">10. DeepL Voice for Meetings</a></h4>
+<p><strong>适合你:适合测试,但不要默认它马上能满足全部需求。</strong></p>
+<p>DeepL 官方说明 DeepL Voice for Meetings 支持 Microsoft Teams 和 Zoom Meetings 中的实时字幕,覆盖 100+ 语言,包括中文和英文;同时官方也标注 voice-to-voice support 是 coming soon。</p>
+<p>参考: <a href="https://www.deepl.com/en/products/voice">DeepL Voice</a> | <a href="https://www.deepl.com/en/products/voice/deepl-voice-for-meetings">Voice for Meetings</a> | <a href="https://marketplace.zoom.us/apps/1xnzDCSiQNmHP5khtgN28Q">Zoom Marketplace</a></p>
+<h3 id="第五章-免费开源备份工具"><a class="header" href="#第五章-免费开源备份工具">第五章: 免费/开源备份工具</a></h3>
+<h4 id="11-buzz-captions"><a class="header" href="#11-buzz-captions">11. Buzz Captions</a></h4>
+<p><strong>适合你:适合免费备份和会后复盘。</strong></p>
+<p>Buzz 官网说明它可以导入音视频并导出 TXT、SRT、VTT,也支持从电脑麦克风进行 live transcription and translation。GitHub 页面也显示它支持实时麦克风转写、演示窗口、降噪/语音分离、说话人识别、多种 Whisper 后端、Nvidia GPU 和 Apple Silicon。</p>
+<p>参考: <a href="https://buzzcaptions.com/">Buzz Captions 官网</a> | <a href="https://github.com/chidiwilliams/buzz">GitHub</a> | <a href="https://github.com/chidiwilliams/buzz/releases">Releases</a></p>
+<h4 id="12-speech-translate"><a class="header" href="#12-speech-translate">12. Speech-Translate</a></h4>
+<p>参考: <a href="https://github.com/Dadangdut33/Speech-Translate">GitHub</a></p>
+<h4 id="13-whisperlive"><a class="header" href="#13-whisperlive">13. WhisperLive</a></h4>
+<p>参考: <a href="https://github.com/collabora/WhisperLive">GitHub</a> | <a href="https://sourceforge.net/projects/whisper-cpp.mirror/">SourceForge</a></p>
+<h3 id="第六章-手机网页级工具"><a class="header" href="#第六章-手机网页级工具">第六章: 手机/网页级工具</a></h3>
+<h4 id="14-google-translate"><a class="header" href="#14-google-translate">14. Google Translate</a></h4>
+<p>参考: <a href="https://translate.google.com/">Google Translate</a> | <a href="https://translate.google.com/about/">关于页</a> | <a href="https://support.google.com/translate/answer/6142468">桌面端帮助</a></p>
+<h4 id="15-microsoft-translator"><a class="header" href="#15-microsoft-translator">15. Microsoft Translator</a></h4>
+<p>参考: <a href="https://www.microsoft.com/en-us/translator/">Microsoft Translator</a> | <a href="https://www.microsoft.com/en-us/translator/apps/">App 列表</a> | <a href="https://apps.apple.com/us/app/microsoft-translator/id1018949559">App Store</a></p>
+<h3 id="第七章-讯飞听见"><a class="header" href="#第七章-讯飞听见">第七章: 讯飞听见</a></h3>
+<p>参考: <a href="https://www.iflyrec.com/helpCenter_guide/helpCenter_guide.html">讯飞听见帮助中心</a></p>
+<h3 id="给读者的最终实操路线"><a class="header" href="#给读者的最终实操路线">给读者的最终实操路线</a></h3>
+<h4 id="第一天先试最容易的"><a class="header" href="#第一天先试最容易的">第一天:先试最容易的</a></h4>
+<p>按这个顺序:</p>
+<ol>
+<li><strong>JotMe</strong></li>
+<li><strong>Akkadu</strong></li>
+<li><strong>讯飞同传</strong></li>
+<li><strong>Windows Live Captions</strong></li>
+<li><strong>Buzz</strong></li>
+</ol>
+<p>每个工具只测试 10 分钟,不要一开始就深度配置。</p>
+<h4 id="第二天如果是正式讲座联系活动级平台"><a class="header" href="#第二天如果是正式讲座联系活动级平台">第二天:如果是正式讲座,联系活动级平台</a></h4>
+<p>联系: KUDO、Wordly、Interprefy、DeepL Voice。</p>
+<p>通用询价模板:</p>
+<blockquote>
+<p>我需要为一场讲座做实时同声翻译辅助。需求是:</p>
+<ol>
+<li>带口音、发音模糊的英语,低延迟生成英文文本,并低延迟翻译成简体中文;</li>
+<li>中文语音快速转写,并可翻译成英文或生成双语字幕;</li>
+<li>使用场景是线上/线下/混合,时长 X 小时,预计听众 X 人;</li>
+<li>希望测试 English → Simplified Chinese、Chinese → English;</li>
+<li>请提供试用、demo、价格、延迟说明、术语表支持和会后导出能力。</li>
+</ol>
+</blockquote>
+<h4 id="第三天做最终选择"><a class="header" href="#第三天做最终选择">第三天:做最终选择</a></h4>
+<p>建议做一个简单打分表:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>软件</th><th>英文转写延迟</th><th>中文翻译延迟</th><th>口音准确率</th><th>中文识别</th><th>操作难度</th><th>是否可作为主力</th></tr>
+</thead>
+<tbody>
+<tr><td>JotMe</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Akkadu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>讯飞同传</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Windows Live Captions</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Buzz</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>KUDO</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Wordly</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<p>评分标准:</p>
+<ul>
+<li>5 分:可以正式使用</li>
+<li>4 分:可以做主力,但要备份</li>
+<li>3 分:可做辅助</li>
+<li>2 分:只能会后参考</li>
+<li>1 分:不适合你的场景</li>
+</ul>
+<h3 id="最稳配置"><a class="header" href="#最稳配置">最稳配置</a></h3>
+<p>如果不想纠结,直接按这个来:</p>
+<h4 id="个人电脑同传辅助"><a class="header" href="#个人电脑同传辅助">个人电脑同传辅助</a></h4>
+<ul>
+<li><strong>主力:JotMe 或 Akkadu</strong></li>
+<li><strong>中文备份:讯飞同传</strong></li>
+<li><strong>免费兜底:Windows Live Captions</strong></li>
+<li><strong>会后复盘:Buzz 或讯飞听见</strong></li>
+</ul>
+<h4 id="正式付费讲座"><a class="header" href="#正式付费讲座">正式付费讲座</a></h4>
+<ul>
+<li><strong>主力平台:KUDO 或 Wordly</strong></li>
+<li><strong>个人译员屏幕:JotMe 或 Akkadu</strong></li>
+<li><strong>中文环境备份:讯飞同传</strong></li>
+<li><strong>系统兜底:Windows Live Captions</strong></li>
+</ul>
+<p>这是对零基础用户最稳、最不容易翻车的路线。</p>
+<hr>
+<h2 id="f6-同传辅助软件保姆级试用指南完整版"><a class="header" href="#f6-同传辅助软件保姆级试用指南完整版">F.6 同传辅助软件保姆级试用指南(完整版)</a></h2>
+<blockquote>
+<p>本指南面向<strong>零基础</strong>用户,按推荐优先级依次介绍 20 款同传辅助工具的下载、安装、首次试用步骤。建议从“第一梯队“开始尝试,足够覆盖 90% 的需求。</p>
+</blockquote>
+<h3 id="总览按优先级排序"><a class="header" href="#总览按优先级排序">总览(按优先级排序)</a></h3>
+<p><strong>第一梯队(必装主力)</strong></p>
+<ol>
+<li>讯飞同传桌面客户端 —— 中文场景首选</li>
+<li>MacWhisper(Mac)/ Buzz(Win/Linux)—— 本地离线备份</li>
+<li>沉浸式翻译浏览器插件 —— Zoom/Teams 字幕兜底</li>
+</ol>
+<p><strong>第二梯队(中文备选)</strong>
+4. 同声传译王 PC 版
+5. 钉钉 AI 听记
+6. 百度 AI 同传
+7. 网易见外工作台</p>
+<p><strong>第三梯队(国际方案 / 高质量翻译)</strong>
+8. Transync AI(同言翻译)
+9. Palabra.ai
+10. Soniox
+11. JotMe
+12. Maestra Live
+13. Wordly
+14. DeepL Voice</p>
+<p><strong>第四梯队(系统自带 / 应急免费)</strong>
+15. Windows 11 Live Captions
+16. macOS Live Captions
+17. Google Translate 转写模式
+18. Speechlogger 网页版</p>
+<p><strong>第五梯队(开发者向,零基础可跳过)</strong>
+19. WhisperLive
+20. Whisper.cpp</p>
+<h3 id="准备工作所有人都要做一次"><a class="header" href="#准备工作所有人都要做一次">准备工作(所有人都要做一次)</a></h3>
+<p>在试用任何同传软件之前,先做这件事,否则一半软件会“听不到电脑里播放的声音“。</p>
+<h4 id="为什么需要虚拟声卡"><a class="header" href="#为什么需要虚拟声卡">为什么需要“虚拟声卡“</a></h4>
+<p>翻译软件默认只能听到<strong>麦克风</strong>收到的声音。但你做同传时,讲者的声音通常是从<strong>电脑的扬声器/会议软件</strong>里出来的。要让翻译软件听到这个声音,需要把“电脑输出的声音“伪装成“麦克风的输入“,这就需要虚拟声卡。</p>
+<h4 id="windows开启立体声混音免费内置"><a class="header" href="#windows开启立体声混音免费内置">Windows:开启“立体声混音“(免费内置)</a></h4>
+<ol>
+<li>右键任务栏右下角喇叭图标 → “声音设置”</li>
+<li>拉到底部 → “更多声音设置”</li>
+<li>切到“录制“标签页</li>
+<li>在空白处右键 → 勾选“显示已禁用的设备“</li>
+<li>找到“立体声混音“,右键 → “启用”</li>
+<li>再次右键 → “设为默认设备”</li>
+</ol>
+<p>如果“立体声混音“不存在(很多 USB 声卡没有),改装 <strong>VB-CABLE Virtual Audio Device</strong>(免费):</p>
+<ul>
+<li>下载: https://vb-audio.com/Cable/</li>
+<li>解压后右键 <code>VBCABLE_Setup_x64.exe</code> → “以管理员身份运行” → 点 Install Driver → <strong>重启电脑</strong></li>
+</ul>
+<h4 id="macos装-blackhole免费虚拟声卡"><a class="header" href="#macos装-blackhole免费虚拟声卡">macOS:装 BlackHole(免费虚拟声卡)</a></h4>
+<ul>
+<li>下载: https://existential.audio/blackhole/</li>
+<li>选 <strong>BlackHole 2ch</strong>(双声道版本就够用)</li>
+<li>提交邮箱后会收到一个 <code>.pkg</code> 安装包,双击安装</li>
+</ul>
+<p>完成后在「系统设置 → 声音 → 输出」里会多出一个 “BlackHole 2ch” 选项。</p>
+<h4 id="测试虚拟声卡是否生效"><a class="header" href="#测试虚拟声卡是否生效">测试虚拟声卡是否生效</a></h4>
+<ol>
+<li>打开 YouTube 或本地视频,随便播放一段英语</li>
+<li>把系统输出(Win 的“播放设备“/Mac 的“输出“)切到“立体声混音“或“BlackHole 2ch“</li>
+<li>注意此时<strong>你自己听不到声音了</strong>(因为声音被引到虚拟声卡,没有引到喇叭)—— 这是正常的</li>
+<li>打开任意翻译软件,让它选这个虚拟设备做麦克风输入</li>
+<li>软件能识别出视频里的语音 → 成功</li>
+</ol>
+<blockquote>
+<p>【小贴士】想自己也能听到声音,要么用 Mac 上的 Loopback 软件(付费)做“多输出“,要么 Windows 里在喇叭属性里开“侦听此设备“。最简单办法是戴耳机听讲者的原声,另外用扬声器走虚拟声卡的复制流。</p>
+</blockquote>
+<h3 id="第一梯队必装主力"><a class="header" href="#第一梯队必装主力">第一梯队:必装主力</a></h3>
+<h4 id="1-讯飞同传桌面客户端"><a class="header" href="#1-讯飞同传桌面客户端">1. 讯飞同传桌面客户端</a></h4>
+<p><strong>适合人群</strong>:所有中文译员,尤其是中英互译为主的场景。</p>
+<p><strong>官方下载地址</strong>:<a href="https://tongchuan.iflyrec.com/download.html">https://tongchuan.iflyrec.com/download.html</a></p>
+<p><strong>支持平台</strong>:Windows 7+ / macOS 10.13+</p>
+<h5 id="操作步骤"><a class="header" href="#操作步骤">操作步骤</a></h5>
+<ol>
+<li>打开上面网址,点“下载客户端“ → 选你的系统</li>
+<li>Windows 安装 <code>.exe</code>,Mac 安装 <code>.dmg</code></li>
+<li>首次打开需要<strong>注册账号</strong> —— 用手机号收验证码即可,免费注册</li>
+<li>登录后默认会赠送一定<strong>免费时长</strong>(一般 60 分钟左右),用完再充值</li>
+<li>点“快速会议“ → 输入会议名 → 选“中→英“或“英→中“</li>
+<li><strong>关键</strong>:在“音频输入“里选“内录“或“立体声混音“(这就是为什么前面要装虚拟声卡)</li>
+<li>点“投屏设置“ → 选“字幕模式“ → 字号调到 28 以上</li>
+<li>点“开始会议“,对面播放语音,软件就出双语字幕</li>
+</ol>
+<h5 id="计费与试用"><a class="header" href="#计费与试用">计费与试用</a></h5>
+<ul>
+<li>注册送 60 分钟免费机翻时长</li>
+<li>之后按时长付费,约 ¥30–60/小时(套餐越大越便宜)</li>
+<li>直接注册账号即可试用,无需先充值</li>
+</ul>
+<h5 id="专业小贴士"><a class="header" href="#专业小贴士">专业小贴士</a></h5>
+<ul>
+<li>在“效果优化“里加<strong>热词</strong>:把讲座的术语、人名、机构名提前导入,识别率会显著提升</li>
+<li>字幕窗口可以拖到外接显示器上,主屏看你的笔记不打架</li>
+<li>如果觉得字幕跳得太频繁,关闭“自动断句“</li>
+</ul>
+<h4 id="2a-macwhispermac-用户专用"><a class="header" href="#2a-macwhispermac-用户专用">2A. MacWhisper(Mac 用户专用)</a></h4>
+<p><strong>适合人群</strong>:Mac 用户、注重隐私(音频不上云)、网络不稳的场景。</p>
+<p><strong>官方下载地址</strong>:</p>
+<ul>
+<li>网页版:<a href="https://goodsnooze.gumroad.com/l/macwhisper">https://goodsnooze.gumroad.com/l/macwhisper</a></li>
+<li>App Store:搜索 “Whisper Transcription”</li>
+</ul>
+<p><strong>支持平台</strong>:macOS 13+(Apple Silicon M1/M2/M3/M4 性能最佳)</p>
+<h5 id="操作步骤-1"><a class="header" href="#操作步骤-1">操作步骤</a></h5>
+<ol>
+<li>打开网页,价格分<strong>免费版</strong>和 <strong>Pro 版</strong>(一次性 €19 / €59,<strong>永久买断不订阅</strong>)</li>
+<li>先试免费版</li>
+<li>安装后第一次打开,会让你下载语音模型 —— 选 <strong>Large v3 Turbo</strong>(精度高,速度也够用)</li>
+<li>模型 1–3 GB,下载需要几分钟</li>
+<li>主界面点 “Live Transcription”(实时转写)</li>
+<li>点设置 → 音频输入选 “BlackHole 2ch”(如果你装了的话),或外接麦克风</li>
+<li>选语言:英语讲座选 “English”,中文识别选 “Chinese”</li>
+<li>点录制按钮,文字会实时出现</li>
+<li><strong>Pro 版</strong>可以打开 “Translation” 实时翻译成中文</li>
+</ol>
+<h5 id="计费与试用-1"><a class="header" href="#计费与试用-1">计费与试用</a></h5>
+<ul>
+<li>免费版能跑基础 Whisper Tiny/Base 模型,功能受限</li>
+<li>Pro 版一次性 €59 永久使用,不订阅</li>
+<li>App Store 价格略高,但买完同账号永久同步</li>
+</ul>
+<h5 id="专业小贴士-1"><a class="header" href="#专业小贴士-1">专业小贴士</a></h5>
+<ul>
+<li>第一次跑会比较慢(模型加载),第二次就快了</li>
+<li>显示窗口可以调字号、调透明度、置顶 —— 非常适合译员盯字幕</li>
+<li>完全离线,会议保密性极高</li>
+<li>如果你的 Mac 有 16GB+ 内存,可以开 Large v3(非 Turbo),精度最高</li>
+</ul>
+<h4 id="2b-buzzwindows--linux--mac-通用免费开源"><a class="header" href="#2b-buzzwindows--linux--mac-通用免费开源">2B. Buzz(Windows / Linux / Mac 通用,免费开源)</a></h4>
+<p><strong>适合人群</strong>:Windows 用户、零预算想用 Whisper、能接受一点小折腾。</p>
+<p><strong>官方下载地址</strong>:</p>
+<ul>
+<li>GitHub:<a href="https://github.com/chidiwilliams/buzz/releases">https://github.com/chidiwilliams/buzz/releases</a>(下载最新版的 <code>.exe</code> 或 <code>.dmg</code>)</li>
+<li>SourceForge(如果 GitHub 打不开):<a href="https://sourceforge.net/projects/buzz-captions/">https://sourceforge.net/projects/buzz-captions/</a></li>
+</ul>
+<p><strong>支持平台</strong>:Windows 10+ / macOS 10.15+ / Linux</p>
+<h5 id="操作步骤-2"><a class="header" href="#操作步骤-2">操作步骤</a></h5>
+<ol>
+<li>进 GitHub Releases 页面,找最新版本</li>
+<li>Windows 用户下载 <code>Buzz-x.x.x.exe</code>
+<ul>
+<li><strong>注意</strong>:Buzz 没有数字签名,Windows 会弹“未知发布者“警告</li>
+<li>点“更多信息“ → “仍要运行“即可</li>
+</ul>
+</li>
+<li>Mac 用户下载 <code>Buzz-x.x.x.dmg</code></li>
+<li>安装完打开,先去 设置 / Preferences → Models 下载 Whisper 模型
+<ul>
+<li>推荐选 <strong>Faster Whisper + large-v3 turbo</strong></li>
+</ul>
+</li>
+<li>模型下载完成后,主界面点 “Live Recording”</li>
+<li>选音频源(系统输入 / 麦克风 / 立体声混音)</li>
+<li>选模型 + 任务:
+<ul>
+<li><strong>Transcribe</strong> = 转写为原语言文字</li>
+<li><strong>Translate</strong> = 翻译成英文(注意:Whisper 原生只能“翻译成英文“,不能直接出中文)</li>
+</ul>
+</li>
+<li>点 Start,字幕开始出现</li>
+</ol>
+<h5 id="关键提醒要英中翻译怎么办"><a class="header" href="#关键提醒要英中翻译怎么办">关键提醒:要英→中翻译怎么办?</a></h5>
+<p>Whisper 原生不支持中文输出。Buzz 1.3+ 版本增加了 <strong>“Realtime translation with OpenAI compatible AI”</strong> 功能:</p>
+<ol>
+<li>设置里填写 OpenAI API Key(或 DeepSeek、智谱、Moonshot 等兼容 OpenAI 协议的国产 API)</li>
+<li>Buzz 会把转写结果送 LLM 翻译成中文</li>
+<li><strong>DeepSeek API 最便宜</strong>:每月几块钱足够个人重度使用,注册地址 <a href="https://platform.deepseek.com/">https://platform.deepseek.com/</a></li>
+</ol>
+<h5 id="计费与试用-2"><a class="header" href="#计费与试用-2">计费与试用</a></h5>
+<ul>
+<li>Buzz 完全免费开源</li>
+<li>如果用 OpenAI / DeepSeek 翻译 API,按 token 计费</li>
+</ul>
+<h5 id="专业小贴士-2"><a class="header" href="#专业小贴士-2">专业小贴士</a></h5>
+<ul>
+<li>实时转写吃显卡,<strong>至少 5GB 显存</strong>才能跑大模型</li>
+<li>没显卡用 CPU 也行,但延迟会到 5–10 秒</li>
+<li>“Faster Whisper” 后端比官方 Whisper 快 2–3 倍,<strong>必选</strong></li>
+<li>演示窗口(Presentation Window)模式下可以全屏字幕,适合译员盯屏</li>
+</ul>
+<h4 id="3-沉浸式翻译"><a class="header" href="#3-沉浸式翻译">3. 沉浸式翻译</a></h4>
+<p><strong>适合人群</strong>:所有人。它本身不是同传软件,但<strong>能给 Zoom/Teams/Meet/Webex 的会议字幕做实时双语翻译</strong>,是会议软件的“挂件“。</p>
+<p><strong>官方下载地址</strong>:<a href="https://immersivetranslate.com/">https://immersivetranslate.com/</a></p>
+<p><strong>支持平台</strong>:Chrome / Edge / Safari / Firefox 浏览器插件 + iOS/Android App</p>
+<h5 id="操作步骤-3"><a class="header" href="#操作步骤-3">操作步骤</a></h5>
+<ol>
+<li>打开网址 → 点“免费安装“,跳到 Chrome 应用商店</li>
+<li>装好后浏览器右上角出现一个<strong>鱼图标</strong></li>
+<li>点鱼图标 → 注册账号(用邮箱),免费版每月有较多翻译额度</li>
+<li>点鱼图标 → 设置 → 翻译服务
+<ul>
+<li>默认是<strong>微软翻译</strong>(免费),质量也凑合</li>
+<li>想质量好:换成 <strong>DeepL</strong>(免费有限额)或绑定自己的 <strong>OpenAI / Claude / DeepSeek API Key</strong></li>
+</ul>
+</li>
+<li>在 Zoom / Teams 网页版打开会议时,点鱼图标 → 启用“实时翻译“</li>
+<li>字幕以“原文 + 译文“双语形式叠加显示</li>
+</ol>
+<h5 id="计费与试用-3"><a class="header" href="#计费与试用-3">计费与试用</a></h5>
+<ul>
+<li>免费版每月有翻译额度</li>
+<li>Pro 版 ¥10–30/月不等</li>
+</ul>
+<h5 id="专业小贴士-3"><a class="header" href="#专业小贴士-3">专业小贴士</a></h5>
+<ul>
+<li>这个插件<strong>强项是字幕兜底,不是 ASR</strong> —— 它依赖会议软件本身先生成英文字幕,然后翻译。如果原始字幕不准,它也无能为力</li>
+<li>给 YouTube / Bilibili / Netflix 加双语字幕也是一把好手</li>
+<li>配 Claude / GPT-4 当翻译引擎,质量比 Google / 微软翻译高一档</li>
+<li><strong>配合讯飞同传使用最佳</strong>:讯飞做 ASR,沉浸式翻译挂在会议软件上做字幕兜底</li>
+</ul>
+<h3 id="第二梯队中文场景备选"><a class="header" href="#第二梯队中文场景备选">第二梯队:中文场景备选</a></h3>
+<h4 id="4-同声传译王-pc-版"><a class="header" href="#4-同声传译王-pc-版">4. 同声传译王 PC 版</a></h4>
+<p><strong>官方下载地址</strong>:<a href="https://www.tongshengchuanyiwang.com/">https://www.tongshengchuanyiwang.com/</a></p>
+<h5 id="操作步骤-4"><a class="header" href="#操作步骤-4">操作步骤</a></h5>
+<ol>
+<li>网站首页点“PC 版下载“</li>
+<li>注册账号 → 登录</li>
+<li>选“开始同传“,配置源语言/目标语言</li>
+<li>选音频源(麦克风 / 内录)</li>
+<li>字幕窗口可悬浮,叠加在 Zoom / 腾讯会议上面</li>
+</ol>
+<h5 id="计费"><a class="header" href="#计费">计费</a></h5>
+<p>按时长包月/包年;通常有几十分钟免费试用。</p>
+<h4 id="5-钉钉-ai-听记"><a class="header" href="#5-钉钉-ai-听记">5. 钉钉 AI 听记</a></h4>
+<p><strong>适合人群</strong>:钉钉用户(机构、学校、公司)。</p>
+<p><strong>下载</strong>:<a href="https://www.dingtalk.com/">https://www.dingtalk.com/</a> 下载钉钉 App 或桌面端</p>
+<h5 id="操作步骤-5"><a class="header" href="#操作步骤-5">操作步骤</a></h5>
+<ol>
+<li>发起钉钉视频会议</li>
+<li>工具栏找“智能记录“或“实时翻译“</li>
+<li>选语言对,开始即可</li>
+</ol>
+<h5 id="计费-1"><a class="header" href="#计费-1">计费</a></h5>
+<p>免费版有额度,企业版功能更全。</p>
+<h4 id="6-百度-ai-同传"><a class="header" href="#6-百度-ai-同传">6. 百度 AI 同传</a></h4>
+<p><strong>网页</strong>:<a href="https://fanyi.baidu.com/">https://fanyi.baidu.com/</a>
+<strong>App</strong>:百度翻译 App → 同声传译</p>
+<h5 id="操作步骤-6"><a class="header" href="#操作步骤-6">操作步骤</a></h5>
+<ol>
+<li>浏览器打开百度翻译网页</li>
+<li>找到“语音“或“同传“按钮</li>
+<li>授权麦克风</li>
+<li>选“中→英“或“英→中“,开始说话</li>
+</ol>
+<h5 id="计费-2"><a class="header" href="#计费-2">计费</a></h5>
+<p>免费用,有限制时长。</p>
+<h4 id="7-网易见外工作台"><a class="header" href="#7-网易见外工作台">7. 网易见外工作台</a></h4>
+<p><strong>网页地址</strong>:<a href="https://sight.youdao.com/">https://sight.youdao.com/</a></p>
+<h5 id="操作步骤-7"><a class="header" href="#操作步骤-7">操作步骤</a></h5>
+<ol>
+<li>注册有道账号</li>
+<li>进“会议同传“模块</li>
+<li>上传音视频文件或绑定会议</li>
+<li>实时显示双语字幕</li>
+</ol>
+<h5 id="计费-3"><a class="header" href="#计费-3">计费</a></h5>
+<p>免费有额度,超过按分钟付费。</p>
+<h3 id="第三梯队国际方案"><a class="header" href="#第三梯队国际方案">第三梯队:国际方案</a></h3>
+<blockquote>
+<p>注意:第三梯队大部分需要<strong>稳定的国际网络</strong>才能正常使用,中国大陆用户使用前请确认网络可访问。</p>
+</blockquote>
+<h4 id="8-transync-ai同言翻译"><a class="header" href="#8-transync-ai同言翻译">8. Transync AI(同言翻译)</a></h4>
+<p><strong>官方下载地址</strong>:<a href="https://www.transyncai.com/">https://www.transyncai.com/</a></p>
+<h5 id="操作步骤-8"><a class="header" href="#操作步骤-8">操作步骤</a></h5>
+<ol>
+<li>网站首页点 “Download” / “下载”</li>
+<li>选 Windows / Mac / iOS / Android 版本</li>
+<li>注册账号 → 用 Google 或邮箱登录</li>
+<li><strong>免费试用 40 分钟</strong></li>
+<li>主界面选 “Meeting Translation” → 选 Zoom / Teams / Meet</li>
+<li>配置语言对(左屏英文、右屏中文)</li>
+<li>开始会议时让它入会即可</li>
+</ol>
+<h5 id="计费-4"><a class="header" href="#计费-4">计费</a></h5>
+<p>免费 40 分钟;订阅 $19+/月。</p>
+<h4 id="9-palabraai"><a class="header" href="#9-palabraai">9. Palabra.ai</a></h4>
+<p><strong>官方网址</strong>:<a href="https://www.palabra.ai/">https://www.palabra.ai/</a></p>
+<h5 id="操作步骤-9"><a class="header" href="#操作步骤-9">操作步骤</a></h5>
+<ol>
+<li>打开网址,点 “Try Demo”,浏览器里直接试</li>
+<li>想正式用要注册账号</li>
+<li>进 Studio 在线工具,上传/接入音频源</li>
+<li>选“语音→语音“或“语音→字幕“</li>
+</ol>
+<h5 id="计费-5"><a class="header" href="#计费-5">计费</a></h5>
+<p>免费试用额度;正式按分钟付费。</p>
+<h5 id="注意"><a class="header" href="#注意">注意</a></h5>
+<p>偏开发者向,普通用户上手成本比讯飞高一点。</p>
+<h4 id="10-soniox"><a class="header" href="#10-soniox">10. Soniox</a></h4>
+<p><strong>官方网址</strong>:<a href="https://soniox.com/">https://soniox.com/</a></p>
+<h5 id="操作步骤-10"><a class="header" href="#操作步骤-10">操作步骤</a></h5>
+<ol>
+<li>网站点 “Try it free” → 注册账号</li>
+<li>进 Console → 有网页 demo 直接录制测试</li>
+<li>试用额度内不收费</li>
+</ol>
+<h5 id="计费-6"><a class="header" href="#计费-6">计费</a></h5>
+<p>免费试用额度;之后按使用量计费。</p>
+<h5 id="注意-1"><a class="header" href="#注意-1">注意</a></h5>
+<p>Soniox 没有现成的桌面 App,强项是 ASR 引擎。普通用户体验它的方式是网页 demo。<strong>如果你讲者口音很重,强烈建议拿一段录音去 Soniox 网页 demo 测一下</strong>,对比讯飞、Whisper 谁更准。</p>
+<h4 id="11-jotme"><a class="header" href="#11-jotme">11. JotMe</a></h4>
+<p><strong>官方网址</strong>:<a href="https://www.jotme.io/">https://www.jotme.io/</a></p>
+<h5 id="操作步骤-11"><a class="header" href="#操作步骤-11">操作步骤</a></h5>
+<ol>
+<li>注册账号(<strong>免费 20 分钟/月</strong>)</li>
+<li>桌面端 App 或 浏览器扩展二选一</li>
+<li>JotMe Bot 可以直接入会 Zoom / Meet / Teams / Webex</li>
+<li>提供会后总结、翻译记录导出</li>
+</ol>
+<h5 id="计费-7"><a class="header" href="#计费-7">计费</a></h5>
+<p>免费 20 分钟/月;订阅 $19+/月。</p>
+<h4 id="12-maestra-live"><a class="header" href="#12-maestra-live">12. Maestra Live</a></h4>
+<p><strong>官方网址</strong>:<a href="https://live.maestra.ai/">https://live.maestra.ai/</a></p>
+<h5 id="操作步骤-12"><a class="header" href="#操作步骤-12">操作步骤</a></h5>
+<ol>
+<li>浏览器打开 → 直接点 “Start”,<strong>无需安装</strong></li>
+<li>授权麦克风</li>
+<li>选 Source language + Target language</li>
+<li>想保存录音和翻译记录,注册免费账号</li>
+</ol>
+<h5 id="计费-8"><a class="header" href="#计费-8">计费</a></h5>
+<p>基础试用免费;Pro 版按分钟订阅。</p>
+<h4 id="13-wordly"><a class="header" href="#13-wordly">13. Wordly</a></h4>
+<p><strong>官方网址</strong>:<a href="https://www.wordly.ai/">https://www.wordly.ai/</a></p>
+<h5 id="操作步骤-13"><a class="header" href="#操作步骤-13">操作步骤</a></h5>
+<ol>
+<li>注册 → 创建 Session → 拿到一个二维码或链接</li>
+<li>演讲者用浏览器打开链接,让它听音频</li>
+<li>听众扫码 / 打开链接,选自己的语言看字幕</li>
+</ol>
+<h5 id="计费-9"><a class="header" href="#计费-9">计费</a></h5>
+<p>偏企业活动,按小时付费 $39+/小时起。<strong>普通个人用户不太合适</strong>。</p>
+<h4 id="14-deepl-voice"><a class="header" href="#14-deepl-voice">14. DeepL Voice</a></h4>
+<p><strong>官方网址</strong>:<a href="https://www.deepl.com/voice">https://www.deepl.com/voice</a></p>
+<h5 id="操作步骤-14"><a class="header" href="#操作步骤-14">操作步骤</a></h5>
+<ol>
+<li>注册 DeepL 账号</li>
+<li>桌面端 App(Win/Mac)或 Teams 集成</li>
+<li>在 Teams 里加 DeepL Voice 应用</li>
+<li>会议里实时双语字幕</li>
+</ol>
+<h5 id="计费-10"><a class="header" href="#计费-10">计费</a></h5>
+<p>DeepL Pro 订阅,€7.5+/月起;Voice 功能在 Advanced/Ultimate 版本。</p>
+<h3 id="第四梯队系统自带--应急免费"><a class="header" href="#第四梯队系统自带--应急免费">第四梯队:系统自带 / 应急免费</a></h3>
+<h4 id="15-windows-11-live-captions"><a class="header" href="#15-windows-11-live-captions">15. Windows 11 Live Captions</a></h4>
+<p><strong>前提</strong>:Windows 11 22H2 及以上版本。</p>
+<h5 id="操作步骤-15"><a class="header" href="#操作步骤-15">操作步骤</a></h5>
+<ol>
+<li>按快捷键 <code>Ctrl + Win + L</code> 启动;或 设置 → 辅助功能 → 实时字幕 → 开启</li>
+<li>第一次会下载语音模型(几百 MB)</li>
+<li>字幕条会出现在屏幕顶端</li>
+<li><strong>Copilot+ PC</strong>(搭载 NPU 的新款)才支持 40+ 语言互译;普通 PC 只能英→英转写</li>
+</ol>
+<h5 id="计费-11"><a class="header" href="#计费-11">计费</a></h5>
+<p>完全免费,系统自带。</p>
+<h4 id="16-macos-live-captions"><a class="header" href="#16-macos-live-captions">16. macOS Live Captions</a></h4>
+<p><strong>前提</strong>:macOS Ventura 13+ + Apple Silicon Mac(M1/M2/M3/M4)。</p>
+<h5 id="操作步骤-16"><a class="header" href="#操作步骤-16">操作步骤</a></h5>
+<ol>
+<li>系统设置 → 辅助功能 → 实时字幕 → 开启</li>
+<li>字幕条会出现在屏幕上,支持系统所有 App 的音频</li>
+<li><strong>目前主要支持英文</strong>,中文支持有限</li>
+</ol>
+<h5 id="计费-12"><a class="header" href="#计费-12">计费</a></h5>
+<p>完全免费。</p>
+<h4 id="17-google-translate-转写模式"><a class="header" href="#17-google-translate-转写模式">17. Google Translate 转写模式</a></h4>
+<p><strong>网页</strong>:<a href="https://translate.google.com">https://translate.google.com</a>
+<strong>App</strong>:Google Translate App → “对话“模式</p>
+<h5 id="操作步骤-17"><a class="header" href="#操作步骤-17">操作步骤</a></h5>
+<ol>
+<li>打开网址,授权麦克风</li>
+<li>左边选英语,右边选中文</li>
+<li>点麦克风开始说话,文本实时出现</li>
+<li>PC 端要听系统声音,需要前面教过的“立体声混音 / BlackHole“绕道</li>
+</ol>
+<h5 id="计费-13"><a class="header" href="#计费-13">计费</a></h5>
+<p>完全免费。</p>
+<h5 id="注意-2"><a class="header" href="#注意-2">注意</a></h5>
+<p>中国大陆需要稳定的国际网络。</p>
+<h4 id="18-speechlogger"><a class="header" href="#18-speechlogger">18. Speechlogger</a></h4>
+<p><strong>网页</strong>:<a href="https://speechlogger.appspot.com/">https://speechlogger.appspot.com/</a></p>
+<h5 id="操作步骤-18"><a class="header" href="#操作步骤-18">操作步骤</a></h5>
+<ol>
+<li><strong>必须用 Chrome 打开</strong>(其他浏览器有兼容问题)</li>
+<li>授权麦克风</li>
+<li>选语言后开始</li>
+<li>自动保存历史记录、可导出</li>
+</ol>
+<h5 id="计费-14"><a class="header" href="#计费-14">计费</a></h5>
+<p>完全免费。</p>
+<h5 id="注意-3"><a class="header" href="#注意-3">注意</a></h5>
+<p>底层用的是 Google Web Speech API,中国大陆需要梯子才能稳定使用。</p>
+<h3 id="第五梯队开发者向零基础可跳过"><a class="header" href="#第五梯队开发者向零基础可跳过">第五梯队:开发者向(零基础可跳过)</a></h3>
+<h4 id="19-whisperlive"><a class="header" href="#19-whisperlive">19. WhisperLive</a></h4>
+<p><strong>网址</strong>:<a href="https://github.com/collabora/WhisperLive">https://github.com/collabora/WhisperLive</a></p>
+<p>需要 Python 3.12 + 命令行能力 + GPU。把项目 clone 下来,跑 <code>python3 run_server.py</code>,配 TensorRT/Faster Whisper 后端。<strong>不会写代码就跳过</strong>。</p>
+<h4 id="20-whispercpp"><a class="header" href="#20-whispercpp">20. Whisper.cpp</a></h4>
+<p><strong>网址</strong>:<a href="https://github.com/ggml-org/whisper.cpp">https://github.com/ggml-org/whisper.cpp</a></p>
+<p>终端跑命令的 Whisper。<strong>不会用命令行就跳过</strong>。Buzz 已经把它包装好了,普通用户用 Buzz 就行。</p>
+<h3 id="试用顺序建议"><a class="header" href="#试用顺序建议">试用顺序建议</a></h3>
+<p>如果时间有限,照下面顺序来:</p>
+<h4 id="第-1-天建立基线"><a class="header" href="#第-1-天建立基线">第 1 天:建立基线</a></h4>
+<ol>
+<li>注册 <strong>讯飞同传</strong> 账号,跑一段已知的英文演讲视频,试中英对照效果</li>
+<li>同时打开 <strong>沉浸式翻译</strong> 看 YouTube 演讲,对比效果</li>
+</ol>
+<h4 id="第-2-天装本地备份"><a class="header" href="#第-2-天装本地备份">第 2 天:装本地备份</a></h4>
+<ol start="3">
+<li>Mac 用户装 <strong>MacWhisper 免费版</strong>,Win 用户装 <strong>Buzz</strong></li>
+<li>用同样的视频测试,把三家的识别结果做对比,记下你最满意的一个</li>
+</ol>
+<h4 id="第-3-天补充国际方案"><a class="header" href="#第-3-天补充国际方案">第 3 天:补充国际方案</a></h4>
+<ol start="5">
+<li>试 <strong>Transync AI 免费 40 分钟</strong> 或 <strong>Maestra Live</strong></li>
+<li>决定主力组合</li>
+</ol>
+<h4 id="之后按需扩展"><a class="header" href="#之后按需扩展">之后按需扩展</a></h4>
+<ul>
+<li>如果讲者口音很重 → 重点测 <strong>Soniox 网页 demo</strong> 和 <strong>Whisper Large v3</strong></li>
+<li>如果场景在 Zoom/Teams → 重点配 <strong>沉浸式翻译 + 讯飞同传</strong></li>
+</ul>
+<h3 id="重要的实战提醒"><a class="header" href="#重要的实战提醒">重要的实战提醒</a></h3>
+<ol>
+<li><strong>正式上场前一定要彩排一次</strong>:用同样的设备、同样的网络、同样的会议软件,跑一段讲者过往的视频,测端到端延迟和准确率。</li>
+<li><strong>永远开两套</strong>:主用讯飞同传,备用 Buzz / MacWhisper 离线版。某一套挂了立刻切。</li>
+<li><strong>关掉自动更新</strong>:演讲前一周禁用所有这些软件的自动升级,避免开场前突然弹更新框。</li>
+<li><strong>耳机要单边戴</strong>:留一只耳朵听原声,另一只耳朵听自己输出的译文(监听);眼睛瞄字幕。</li>
+<li><strong>术语表先做好</strong>:讯飞同传、Wordly、Palabra 都支持自定义术语表。讲座前 30 分钟把领域专有名词、人名、机构名导进去,识别率提升一个档次。</li>
+<li><strong>字号要够大</strong>:默认字号都偏小,长时间盯会非常累。统一调到 28pt 以上。</li>
+<li><strong>关闭翻译软件的“声音播报“</strong>:不然译文会被它念出来,干扰你的输出。</li>
+</ol>
+<h3 id="故障排查速查"><a class="header" href="#故障排查速查">故障排查速查</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>现象</th><th>可能原因</th><th>解决</th></tr>
+</thead>
+<tbody>
+<tr><td>翻译软件没识别到任何声音</td><td>没装/没启用虚拟声卡</td><td>回看“准备工作“章节</td></tr>
+<tr><td>识别出的全是英文中夹杂奇怪符号</td><td>模型选错了语言</td><td>切换到正确的源语言</td></tr>
+<tr><td>延迟超过 5 秒</td><td>Whisper 模型太大或显卡太弱</td><td>改用 Faster Whisper + medium 模型</td></tr>
+<tr><td>中文翻译生硬不通顺</td><td>翻译引擎太弱(如 Google)</td><td>换 DeepL 或 GPT-4 / Claude</td></tr>
+<tr><td>讯飞客户端登录失败</td><td>国内网络偶发问题</td><td>换 4G 热点试试</td></tr>
+<tr><td>Buzz 模型下载失败</td><td>网络问题</td><td>在 Releases 页手动下载 .bin 文件放进 Models 目录</td></tr>
+<tr><td>MacWhisper 转写结果重复</td><td>静音时段被错误重复</td><td>在设置里调高 VAD 阈值</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="一键收藏的官方下载链接清单"><a class="header" href="#一键收藏的官方下载链接清单">一键收藏的官方下载链接清单</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>软件</th><th>官方下载地址</th></tr>
+</thead>
+<tbody>
+<tr><td>讯飞同传</td><td><a href="https://tongchuan.iflyrec.com/download.html">https://tongchuan.iflyrec.com/download.html</a></td></tr>
+<tr><td>MacWhisper</td><td><a href="https://goodsnooze.gumroad.com/l/macwhisper">https://goodsnooze.gumroad.com/l/macwhisper</a></td></tr>
+<tr><td>Buzz</td><td><a href="https://github.com/chidiwilliams/buzz/releases">https://github.com/chidiwilliams/buzz/releases</a></td></tr>
+<tr><td>沉浸式翻译</td><td><a href="https://immersivetranslate.com/">https://immersivetranslate.com/</a></td></tr>
+<tr><td>同声传译王</td><td><a href="https://www.tongshengchuanyiwang.com/">https://www.tongshengchuanyiwang.com/</a></td></tr>
+<tr><td>钉钉</td><td><a href="https://www.dingtalk.com/">https://www.dingtalk.com/</a></td></tr>
+<tr><td>百度翻译</td><td><a href="https://fanyi.baidu.com/">https://fanyi.baidu.com/</a></td></tr>
+<tr><td>网易见外</td><td><a href="https://sight.youdao.com/">https://sight.youdao.com/</a></td></tr>
+<tr><td>Transync AI</td><td><a href="https://www.transyncai.com/">https://www.transyncai.com/</a></td></tr>
+<tr><td>Palabra.ai</td><td><a href="https://www.palabra.ai/">https://www.palabra.ai/</a></td></tr>
+<tr><td>Soniox</td><td><a href="https://soniox.com/">https://soniox.com/</a></td></tr>
+<tr><td>JotMe</td><td><a href="https://www.jotme.io/">https://www.jotme.io/</a></td></tr>
+<tr><td>Maestra Live</td><td><a href="https://live.maestra.ai/">https://live.maestra.ai/</a></td></tr>
+<tr><td>Wordly</td><td><a href="https://www.wordly.ai/">https://www.wordly.ai/</a></td></tr>
+<tr><td>DeepL</td><td><a href="https://www.deepl.com/voice">https://www.deepl.com/voice</a></td></tr>
+<tr><td>Google Translate</td><td><a href="https://translate.google.com/">https://translate.google.com/</a></td></tr>
+<tr><td>Speechlogger</td><td><a href="https://speechlogger.appspot.com/">https://speechlogger.appspot.com/</a></td></tr>
+<tr><td>WhisperLive</td><td><a href="https://github.com/collabora/WhisperLive">https://github.com/collabora/WhisperLive</a></td></tr>
+<tr><td>Whisper.cpp</td><td><a href="https://github.com/ggml-org/whisper.cpp">https://github.com/ggml-org/whisper.cpp</a></td></tr>
+<tr><td>VB-CABLE(Windows 虚拟声卡)</td><td><a href="https://vb-audio.com/Cable/">https://vb-audio.com/Cable/</a></td></tr>
+<tr><td>BlackHole(Mac 虚拟声卡)</td><td><a href="https://existential.audio/blackhole/">https://existential.audio/blackhole/</a></td></tr>
+</tbody>
+</table>
+</div>
+<blockquote>
+<p>试用过程中遇到任何卡点(装虚拟声卡装不上、客户端登不上、模型下载失败等),把具体错误信息发给作者,可以一对一帮你诊断。</p>
+</blockquote>
+<hr>
+<h2 id="附录使用说明"><a class="header" href="#附录使用说明">附录使用说明</a></h2>
+<h3 id="这些素材的价值"><a class="header" href="#这些素材的价值">这些素材的价值</a></h3>
+<p>收录这些原始素材的目的:</p>
+<ol>
+<li><strong>追溯本书内容来源</strong>: 让读者了解每个推荐的依据</li>
+<li><strong>保留完整调研</strong>: 不在本书章节中删减的细节也能查到</li>
+<li><strong>二次研究参考</strong>: 读者可以基于这些素材进一步研究</li>
+<li><strong>对比验证</strong>: 验证本书内容的准确性</li>
+</ol>
+<h3 id="素材的局限性"><a class="header" href="#素材的局限性">素材的局限性</a></h3>
+<p>⚠️ <strong>重要提示</strong>:</p>
+<ul>
+<li>这些素材<strong>反映创作时的状况</strong></li>
+<li>软件功能、价格、可用性可能随时间变化</li>
+<li>部分链接可能失效</li>
+<li>建议结合本书正文章节阅读</li>
+</ul>
+<h3 id="持续更新"><a class="header" href="#持续更新">持续更新</a></h3>
+<p>如果你发现:</p>
+<ul>
+<li>链接失效</li>
+<li>信息过时</li>
+<li>有更新的内容</li>
+</ul>
+<p>请加微信 15600871059(【专业译员工具社群】),共同维护这份资料的准确性。</p>
+<hr>
+<blockquote>
+<p>💬 加微信 15600871059,加入【专业译员工具社群】,获取最新版本的素材整理。</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../appendix/contact.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../appendix/original-research-hardware.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../appendix/contact.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../appendix/original-research-hardware.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

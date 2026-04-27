@@ -1,0 +1,637 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>13.5 录音设备试用流程 - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/chapter-13/section-05.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="135-录音设备试用流程"><a class="header" href="#135-录音设备试用流程">13.5 录音设备试用流程</a></h1>
+<p>本节给出 AI 录音笔的<strong>完整试用流程</strong>,以讯飞 SR702 为主,其他设备类似。</p>
+<h2 id="试用前准备"><a class="header" href="#试用前准备">试用前准备</a></h2>
+<h3 id="准备测试材料"><a class="header" href="#准备测试材料">准备测试材料</a></h3>
+<p>参考 <a href="../chapter-01/section-05.html">第一章 1.5 节</a>:</p>
+<ul>
+<li>标准英文 3 分钟</li>
+<li>重口音英文 3 分钟</li>
+<li>中文普通话 2 分钟</li>
+<li>专业领域 3 分钟</li>
+</ul>
+<h3 id="准备测试场地"><a class="header" href="#准备测试场地">准备测试场地</a></h3>
+<ul>
+<li><strong>近距离测试</strong>: 1 米(桌面)</li>
+<li><strong>中距离测试</strong>: 5 米</li>
+<li><strong>远距离测试</strong>: 10-15 米</li>
+</ul>
+<p>最好找个能模拟真实场景的房间。</p>
+<h2 id="讯飞-sr702-详细试用流程"><a class="header" href="#讯飞-sr702-详细试用流程">讯飞 SR702 详细试用流程</a></h2>
+<h3 id="step-1-开箱约-15-分钟"><a class="header" href="#step-1-开箱约-15-分钟">Step 1: 开箱(约 15 分钟)</a></h3>
+<h4 id="验货"><a class="header" href="#验货">验货</a></h4>
+<ol>
+<li>
+<p>拆包确认配件:</p>
+<ul>
+<li>录音笔本体</li>
+<li>Type-C 充电线</li>
+<li>保护套</li>
+<li>SIM 卡针(用于换卡)</li>
+<li>说明书</li>
+</ul>
+</li>
+<li>
+<p>检查外观无破损</p>
+</li>
+<li>
+<p>长按电源键 3 秒开机</p>
+</li>
+</ol>
+<h4 id="首次设置"><a class="header" href="#首次设置">首次设置</a></h4>
+<ol>
+<li>
+<p>屏幕引导设置:</p>
+<ul>
+<li>选择语言(中文)</li>
+<li>连接 Wi-Fi</li>
+<li>登录讯飞账号(可用讯飞同传账号)</li>
+</ul>
+</li>
+<li>
+<p><strong>强烈建议更新固件</strong>:</p>
+<ul>
+<li>系统会提示有新固件</li>
+<li>更新通常带来新语言/精度提升</li>
+<li>更新过程 5-10 分钟</li>
+</ul>
+</li>
+<li>
+<p>设置完成后,熟悉一下界面布局</p>
+</li>
+</ol>
+<h3 id="step-2-基础录音测试约-15-分钟"><a class="header" href="#step-2-基础录音测试约-15-分钟">Step 2: 基础录音测试(约 15 分钟)</a></h3>
+<h4 id="测试-1-桌面录音"><a class="header" href="#测试-1-桌面录音">测试 1: 桌面录音</a></h4>
+<ol>
+<li>主屏选 <strong>“录音”</strong></li>
+<li>麦克风模式选 <strong>“会议模式”</strong></li>
+<li>把录音笔放在桌上</li>
+<li>1 米距离自然说话 1-2 分钟</li>
+<li>停止,查看转写结果</li>
+</ol>
+<p><strong>评估</strong>:</p>
+<ul>
+<li>文字识别准确率 &gt; 95% (合格)</li>
+<li>实时显示流畅</li>
+<li>标点符号正确</li>
+</ul>
+<h4 id="测试-2-麦克风模式切换"><a class="header" href="#测试-2-麦克风模式切换">测试 2: 麦克风模式切换</a></h4>
+<p>依次试三种模式:</p>
+<ul>
+<li><strong>会议模式</strong>: 双麦定向,1-3 米</li>
+<li><strong>演讲模式</strong>: 6 麦阵列,5-15 米</li>
+<li><strong>采访模式</strong>: 双向拾音</li>
+</ul>
+<p>每种模式录 30 秒,对比效果。</p>
+<h3 id="step-3-实时翻译测试约-30-分钟"><a class="header" href="#step-3-实时翻译测试约-30-分钟">Step 3: 实时翻译测试(约 30 分钟)</a></h3>
+<h4 id="测试-1-中英"><a class="header" href="#测试-1-中英">测试 1: 中→英</a></h4>
+<ol>
+<li>主屏选 <strong>“实时翻译”</strong> 或 <strong>“同声传译”</strong></li>
+<li>设置:
+<ul>
+<li>源语言: 中文</li>
+<li>目标语言: 英文</li>
+</ul>
+</li>
+<li>用普通话讲一段(自己的话或录音)</li>
+<li>屏幕实时显示双语</li>
+<li>评估翻译质量</li>
+</ol>
+<h4 id="测试-2-英中"><a class="header" href="#测试-2-英中">测试 2: 英→中</a></h4>
+<ol>
+<li>切换源/目标语言</li>
+<li>播放英文 TED 演讲(YouTube)</li>
+<li>录音笔放在喇叭旁(1 米)</li>
+<li>测试翻译效果</li>
+</ol>
+<h4 id="测试-3-重口音英文"><a class="header" href="#测试-3-重口音英文">测试 3: 重口音英文</a></h4>
+<ol>
+<li>播放印度英语演讲</li>
+<li>看 SR702 的处理能力</li>
+</ol>
+<p><strong>预期</strong>: 讯飞中英处理一般,重口音可能不如 Whisper Large v3。</p>
+<h3 id="step-4-远距离收音测试约-30-分钟"><a class="header" href="#step-4-远距离收音测试约-30-分钟">Step 4: 远距离收音测试(约 30 分钟)</a></h3>
+<p>这是 SR702 的核心卖点,<strong>重点测试</strong>。</p>
+<h4 id="测试-1-5-米距离"><a class="header" href="#测试-1-5-米距离">测试 1: 5 米距离</a></h4>
+<ol>
+<li>切换到 <strong>“演讲模式”</strong></li>
+<li>录音笔指向声源</li>
+<li>距离 5 米播放英文演讲</li>
+<li>看转写准确率</li>
+</ol>
+<p><strong>预期</strong>: 90%+ 准确率</p>
+<h4 id="测试-2-10-米距离"><a class="header" href="#测试-2-10-米距离">测试 2: 10 米距离</a></h4>
+<ol>
+<li>距离 10 米</li>
+<li>同样测试</li>
+</ol>
+<p><strong>预期</strong>: 85%+ 准确率</p>
+<h4 id="测试-3-15-米距离极限"><a class="header" href="#测试-3-15-米距离极限">测试 3: 15 米距离(极限)</a></h4>
+<ol>
+<li>距离 15 米</li>
+<li>同样测试</li>
+</ol>
+<p><strong>预期</strong>: 80%+ 准确率(已经很难得)</p>
+<h3 id="step-5-wifi-与电脑配合约-30-分钟"><a class="header" href="#step-5-wifi-与电脑配合约-30-分钟">Step 5: WiFi 与电脑配合(约 30 分钟)</a></h3>
+<h4 id="配置流程"><a class="header" href="#配置流程">配置流程</a></h4>
+<ol>
+<li>录音笔连接 Wi-Fi</li>
+<li>讯飞账号登录</li>
+<li>电脑端打开<strong>讯飞同传</strong>或<strong>讯飞听见</strong></li>
+<li>同账号登录</li>
+<li>在录音笔设置 → 找到 <strong>“配对设备”</strong></li>
+<li>选择电脑端</li>
+</ol>
+<h4 id="测试"><a class="header" href="#测试">测试</a></h4>
+<ol>
+<li>录音笔放讲台旁(模拟)</li>
+<li>你坐 5-10 米外的电脑前</li>
+<li>开始录音</li>
+<li>看电脑端是否实时显示字幕</li>
+</ol>
+<p><strong>关键</strong>: 字幕同步延迟应 &lt; 5 秒。</p>
+<h3 id="step-6-长时间稳定性约-60-分钟"><a class="header" href="#step-6-长时间稳定性约-60-分钟">Step 6: 长时间稳定性(约 60 分钟)</a></h3>
+<p>连续运行 1 小时:</p>
+<ul>
+<li>看温度(会不会发烫)</li>
+<li>看续航(每分钟约 1-2% 电量)</li>
+<li>看稳定性(会不会断)</li>
+<li>看准确率(后期会不会下降)</li>
+</ul>
+<h2 id="plaud-系列试用流程"><a class="header" href="#plaud-系列试用流程">PLAUD 系列试用流程</a></h2>
+<h3 id="step-1-开箱约-10-分钟"><a class="header" href="#step-1-开箱约-10-分钟">Step 1: 开箱(约 10 分钟)</a></h3>
+<h4 id="验货-1"><a class="header" href="#验货-1">验货</a></h4>
+<p>PLAUD NotePin/Note:</p>
+<ul>
+<li>设备本体</li>
+<li>USB-C 充电线</li>
+<li>别针/夹子(NotePin)</li>
+<li>说明书</li>
+</ul>
+<h4 id="安装-app"><a class="header" href="#安装-app">安装 App</a></h4>
+<p>下载 <strong>PLAUD App</strong>:</p>
+<ul>
+<li>iOS: App Store 搜 “PLAUD”</li>
+<li>Android: Google Play 搜 “PLAUD”</li>
+</ul>
+<h4 id="注册账号"><a class="header" href="#注册账号">注册账号</a></h4>
+<ul>
+<li>邮箱注册</li>
+<li>自动获得免费 AI 转写分钟数</li>
+</ul>
+<h3 id="step-2-蓝牙配对"><a class="header" href="#step-2-蓝牙配对">Step 2: 蓝牙配对</a></h3>
+<ol>
+<li>App 引导</li>
+<li>蓝牙打开</li>
+<li>NotePin/Note 长按按钮进入配对模式</li>
+<li>配对成功</li>
+</ol>
+<h3 id="step-3-录音测试"><a class="header" href="#step-3-录音测试">Step 3: 录音测试</a></h3>
+<ol>
+<li>设备录音</li>
+<li>自动同步到 App</li>
+<li>App 内 AI 转写</li>
+<li>查看转写结果</li>
+</ol>
+<h3 id="step-4-ai-总结"><a class="header" href="#step-4-ai-总结">Step 4: AI 总结</a></h3>
+<p>转写完成后:</p>
+<ul>
+<li>点击 “AI Summary”</li>
+<li>选择总结风格(会议纪要/要点提取/待办)</li>
+<li>等待几秒</li>
+<li>查看结果</li>
+</ul>
+<h3 id="step-5-多语言测试"><a class="header" href="#step-5-多语言测试">Step 5: 多语言测试</a></h3>
+<p>PLAUD 支持 57-112 种语言:</p>
+<ul>
+<li>测试中英</li>
+<li>测试小语种(日/法/德/西)</li>
+<li>对比识别准确率</li>
+</ul>
+<h3 id="step-6-多场景测试"><a class="header" href="#step-6-多场景测试">Step 6: 多场景测试</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>场景</th><th>测试方法</th></tr>
+</thead>
+<tbody>
+<tr><td>桌面会议</td><td>卡片放桌中央</td></tr>
+<tr><td>个人佩戴</td><td>NotePin 别在衣领</td></tr>
+<tr><td>贴手机</td><td>Note 贴手机背</td></tr>
+<tr><td>包内携带</td><td>NotePin 放包里</td></tr>
+</tbody>
+</table>
+</div>
+<p>观察各场景的拾音效果。</p>
+<h2 id="出门问问-ticnote-试用流程"><a class="header" href="#出门问问-ticnote-试用流程">出门问问 TicNote 试用流程</a></h2>
+<h3 id="step-1-开箱"><a class="header" href="#step-1-开箱">Step 1: 开箱</a></h3>
+<p>类似流程,关注:</p>
+<ul>
+<li>App 下载</li>
+<li>出门问问账号注册</li>
+<li>设备配对</li>
+</ul>
+<h3 id="step-2-录音"><a class="header" href="#step-2-录音">Step 2: 录音</a></h3>
+<ol>
+<li>长按按钮录音</li>
+<li>App 内同步</li>
+<li>AI 转写</li>
+</ol>
+<h3 id="step-3-总结"><a class="header" href="#step-3-总结">Step 3: 总结</a></h3>
+<p>TicNote 的 AI 总结特点:</p>
+<ul>
+<li>多种总结模板</li>
+<li>可自定义总结要求</li>
+<li>出门问问大模型加持</li>
+</ul>
+<h2 id="试用评估表"><a class="header" href="#试用评估表">试用评估表</a></h2>
+<p>每个录音笔都建立完整评估:</p>
+<pre><code class="language-markdown">## 设备名称: __________
+
+### 基础录音
+- 桌面录音准确率: __% 
+- 1 米距离准确率: __%
+- 5 米距离准确率: __%
+- 10 米距离准确率: __%
+- 15 米距离准确率: __%
+
+### 翻译能力
+- 中→英准确率: __%
+- 英→中准确率: __%
+- 重口音处理: __/10
+- 翻译自然度: __/10
+
+### 屏幕显示(如有)
+- 字幕清晰度: __/10
+- 字号舒适度: __/10
+- 实时性: __/10
+
+### 续航
+- 实测连续录音时长: __ 小时
+- 待机时长: __ 天
+
+### App 体验
+- 易用性: __/10
+- 总结质量: __/10
+- 多设备同步: __/10
+
+### 综合评估
+- 优点: ___
+- 缺点: ___
+- 推荐场景: ___
+- 是否选用: 是/否
+</code></pre>
+<h2 id="实战上场前清单"><a class="header" href="#实战上场前清单">实战上场前清单</a></h2>
+<p>正式使用前 30 分钟:</p>
+<h3 id="设备检查"><a class="header" href="#设备检查">设备检查</a></h3>
+<ul>
+<li><input disabled="" type="checkbox"> 电池满电</li>
+<li><input disabled="" type="checkbox"> 备用电源(移动电源)</li>
+<li><input disabled="" type="checkbox"> 存储空间充足</li>
+<li><input disabled="" type="checkbox"> 固件已更新</li>
+</ul>
+<h3 id="网络检查"><a class="header" href="#网络检查">网络检查</a></h3>
+<ul>
+<li><input disabled="" type="checkbox"> 现场 Wi-Fi 已连接(如需)</li>
+<li><input disabled="" type="checkbox"> 手机 4G 备用</li>
+<li><input disabled="" type="checkbox"> 翻译服务在线</li>
+</ul>
+<h3 id="配对检查"><a class="header" href="#配对检查">配对检查</a></h3>
+<ul>
+<li><input disabled="" type="checkbox"> 录音笔与电脑配对</li>
+<li><input disabled="" type="checkbox"> 字幕同步正常</li>
+<li><input disabled="" type="checkbox"> App 工作正常</li>
+</ul>
+<h3 id="备份检查"><a class="header" href="#备份检查">备份检查</a></h3>
+<ul>
+<li><input disabled="" type="checkbox"> 备用录音设备(手机)</li>
+<li><input disabled="" type="checkbox"> 软件备份(讯飞同传)</li>
+</ul>
+<h2 id="退换决策"><a class="header" href="#退换决策">退换决策</a></h2>
+<p>7 天试用期内,以下情况建议退换:</p>
+<h3 id="-必须退换"><a class="header" href="#-必须退换">❌ 必须退换</a></h3>
+<ul>
+<li>远距离收音不达标(SR702 &lt; 10 米准确率 80%)</li>
+<li>实时翻译延迟 &gt; 8 秒</li>
+<li>屏幕显示有问题</li>
+<li>续航不到标称的 50%</li>
+<li>严重崩溃/卡顿</li>
+</ul>
+<h3 id="-考虑退换"><a class="header" href="#-考虑退换">⚠️ 考虑退换</a></h3>
+<ul>
+<li>翻译质量明显不如预期</li>
+<li>跟你的场景不匹配</li>
+<li>跟其他品牌差距大</li>
+</ul>
+<h3 id="-留下"><a class="header" href="#-留下">✅ 留下</a></h3>
+<ul>
+<li>远距离收音强</li>
+<li>翻译质量符合预期</li>
+<li>屏幕显示舒适</li>
+<li>续航足够</li>
+</ul>
+<h2 id="长期使用维护"><a class="header" href="#长期使用维护">长期使用维护</a></h2>
+<h3 id="日常维护"><a class="header" href="#日常维护">日常维护</a></h3>
+<ul>
+<li>每次使用后充电</li>
+<li>定期清洁麦克风口</li>
+<li>保护屏幕(贴膜)</li>
+<li>防潮防摔(保护套)</li>
+</ul>
+<h3 id="软件更新"><a class="header" href="#软件更新">软件更新</a></h3>
+<ul>
+<li>固件更新通常增加新语言/精度</li>
+<li>每季度检查一次</li>
+<li>重要场合前<strong>不要</strong>临时更新(怕出问题)</li>
+</ul>
+<h3 id="数据管理"><a class="header" href="#数据管理">数据管理</a></h3>
+<ul>
+<li>重要录音备份到电脑</li>
+<li>定期清理设备存储</li>
+<li>云端同步保留 30 天</li>
+</ul>
+<h2 id="我的录音笔工作流"><a class="header" href="#我的录音笔工作流">我的录音笔工作流</a></h2>
+<p>我作为讯飞 SR702 用户的标准流程:</p>
+<h3 id="会前一天"><a class="header" href="#会前一天">会前一天</a></h3>
+<ul>
+<li>充满电</li>
+<li>连家里 Wi-Fi 测试</li>
+<li>跟笔记本配对成功</li>
+<li>准备充电宝备用</li>
+</ul>
+<h3 id="会议当天"><a class="header" href="#会议当天">会议当天</a></h3>
+<ul>
+<li>提前 1 小时到场</li>
+<li>连会场 Wi-Fi(测速)</li>
+<li>测试 5 分钟录音</li>
+<li>调整麦克风模式</li>
+<li>笔记本端打开讯飞同传</li>
+</ul>
+<h3 id="会议进行"><a class="header" href="#会议进行">会议进行</a></h3>
+<ul>
+<li>SR702 放讲台前缘(演讲模式)</li>
+<li>笔记本接收音频</li>
+<li>iPad 看 SR702 屏幕字幕</li>
+<li>主屏看讯飞同传字幕(冗余)</li>
+</ul>
+<h3 id="会议结束"><a class="header" href="#会议结束">会议结束</a></h3>
+<ul>
+<li>停止录音</li>
+<li>自动生成纪要</li>
+<li>导出 SRT 字幕</li>
+<li>备份到云盘</li>
+</ul>
+<p>整个流程约 5 分钟收尾。</p>
+<h2 id="第十三章结束"><a class="header" href="#第十三章结束">第十三章结束</a></h2>
+<p>恭喜!完成第十三章后,你已经:</p>
+<ol>
+<li>✅ 理解录音笔在同传中的角色</li>
+<li>✅ 掌握 PLAUD 系列产品</li>
+<li>✅ 熟悉讯飞 SR702/SR502</li>
+<li>✅ 了解其他录音设备</li>
+<li>✅ 完整试用流程</li>
+</ol>
+<p><strong>下一步</strong>: <a href="../chapter-14/README.html">第十四章 - AI 智能眼镜</a> 看未来形态的字幕方案。</p>
+<hr>
+<blockquote>
+<p>💬 <strong>录音笔实战</strong>:加微信 15600871059,加入【专业译员工具社群】,享每月软硬件评测、AI 同传企业培训、AI 工具选型咨询、共享术语表与配置文件、会员互测口音识别效果等福利。可分享详细的现场配置经验。</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapter-13/section-04.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapter-14/index.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapter-13/section-04.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapter-14/index.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

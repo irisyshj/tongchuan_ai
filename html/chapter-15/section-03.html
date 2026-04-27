@@ -1,0 +1,608 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>15.3 监听耳机(铁三角/森海塞尔/索尼) - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/chapter-15/section-03.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="153-监听耳机铁三角森海塞尔索尼"><a class="header" href="#153-监听耳机铁三角森海塞尔索尼">15.3 监听耳机(铁三角/森海塞尔/索尼)</a></h1>
+<p>监听耳机是<strong>译员的“标配“</strong>——比 AI 翻译耳机更重要,比软件订阅更值得投资。本节详细介绍专业监听耳机的选型。</p>
+<h2 id="为什么译员必须用监听耳机"><a class="header" href="#为什么译员必须用监听耳机">为什么译员必须用监听耳机</a></h2>
+<p>回顾 <a href="../chapter-11/section-02.html">11.2 节</a> 的核心结论:</p>
+<blockquote>
+<p><strong>译员的耳朵需要“零延迟“听原声</strong>。蓝牙耳机的 200ms 延迟会让你的同传出现可见的卡顿。</p>
+</blockquote>
+<p>监听耳机的核心特点:</p>
+<ol>
+<li><strong>零延迟</strong>: 有线模拟输出 &lt; 5ms</li>
+<li><strong>音质原始</strong>: 没有 EQ 染色</li>
+<li><strong>稳定可靠</strong>: 不依赖蓝牙信号</li>
+<li><strong>隔音适度</strong>: 听清原声的同时不完全屏蔽外界</li>
+</ol>
+<h2 id="译员监听耳机的特殊需求"><a class="header" href="#译员监听耳机的特殊需求">译员监听耳机的特殊需求</a></h2>
+<h3 id="译员-vs-普通听音乐用户"><a class="header" href="#译员-vs-普通听音乐用户">译员 vs 普通听音乐用户</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>需求</th><th>普通用户</th><th>同传译员</th></tr>
+</thead>
+<tbody>
+<tr><td>音质好听</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐</td></tr>
+<tr><td>低音强劲</td><td>⭐⭐⭐⭐</td><td>⭐</td></tr>
+<tr><td>完全降噪</td><td>⭐⭐⭐⭐</td><td>❌(不能完全屏蔽)</td></tr>
+<tr><td>单耳监听</td><td>❌</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td>长时间舒适</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td>有线零延迟</td><td>⭐⭐</td><td>⭐⭐⭐⭐⭐</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="译员的特殊需求"><a class="header" href="#译员的特殊需求">译员的特殊需求</a></h3>
+<h4 id="1-半入耳单耳设计"><a class="header" href="#1-半入耳单耳设计">1. 半入耳/单耳设计</a></h4>
+<p>很多译员只戴一只耳朵:</p>
+<ul>
+<li>留一只听自己的声音(监听自己输出)</li>
+<li>或留一只听会场声音</li>
+</ul>
+<h4 id="2-隔音但不能完全降噪"><a class="header" href="#2-隔音但不能完全降噪">2. 隔音但不能完全降噪</a></h4>
+<p>完全降噪的问题:</p>
+<ul>
+<li>你听不到自己说话的音量</li>
+<li>不知道自己声音有没有传出去</li>
+<li>无法察觉环境的紧急情况</li>
+</ul>
+<p>适度隔音(封闭式但不主动降噪)最合适。</p>
+<h4 id="3-有线优先"><a class="header" href="#3-有线优先">3. 有线优先</a></h4>
+<p>蓝牙的不可控延迟在专业场合致命:</p>
+<ul>
+<li>100-200ms 延迟</li>
+<li>占用计算资源</li>
+<li>信号可能干扰</li>
+</ul>
+<h2 id="推荐型号译员行业老黄牛"><a class="header" href="#推荐型号译员行业老黄牛">推荐型号(译员行业老黄牛)</a></h2>
+<h3 id="铁三角-ath-m20x600"><a class="header" href="#铁三角-ath-m20x600">铁三角 ATH-M20x(¥600)</a></h3>
+<p><strong>官方网址</strong>: https://www.audio-technica.com.cn/</p>
+<h4 id="核心卖点"><a class="header" href="#核心卖点">核心卖点</a></h4>
+<ul>
+<li><strong>入门级专业监听</strong></li>
+<li><strong>封闭式设计</strong></li>
+<li><strong>3.5mm 直插</strong></li>
+<li><strong>轻便耐用</strong></li>
+</ul>
+<h4 id="优势"><a class="header" href="#优势">优势</a></h4>
+<ul>
+<li>✅ 价格友好</li>
+<li>✅ 译员入门首选</li>
+<li>✅ 长时间舒适</li>
+<li>✅ 音质平衡</li>
+</ul>
+<h4 id="局限"><a class="header" href="#局限">局限</a></h4>
+<ul>
+<li>比 M40x/M50x 略低端</li>
+<li>不可拆线</li>
+<li>稍显简陋</li>
+</ul>
+<h4 id="适合人群"><a class="header" href="#适合人群">适合人群</a></h4>
+<ul>
+<li>入门译员</li>
+<li>偶尔现场</li>
+<li>预算紧</li>
+</ul>
+<h4 id="评价"><a class="header" href="#评价">评价</a></h4>
+<p>铁三角 M 系列入门款,<strong>性价比之王</strong>。如果你是新手,直接买这款,比试错强 10 倍。</p>
+<h3 id="铁三角-ath-m40x1100-主推"><a class="header" href="#铁三角-ath-m40x1100-主推">铁三角 ATH-M40x(¥1100)⭐ 主推</a></h3>
+<p><strong>核心卖点</strong>:</p>
+<ul>
+<li><strong>同传译员行业老黄牛</strong></li>
+<li><strong>专业监听</strong></li>
+<li><strong>可拆线</strong>(防止意外损坏)</li>
+<li><strong>45mm 大单元</strong></li>
+</ul>
+<h4 id="优势-1"><a class="header" href="#优势-1">优势</a></h4>
+<ul>
+<li>✅ <strong>行业标准</strong>: 专业译员高频选择</li>
+<li>✅ <strong>音质准确</strong>: 无染色,适合监听</li>
+<li>✅ <strong>舒适度好</strong>: 长时间戴不累</li>
+<li>✅ <strong>耐用</strong>: 用 5-10 年都不坏</li>
+</ul>
+<h4 id="局限-1"><a class="header" href="#局限-1">局限</a></h4>
+<ul>
+<li>比 M20x 贵 ¥500</li>
+<li>需要 ¥1000+ 心理预算</li>
+</ul>
+<h4 id="适合人群-1"><a class="header" href="#适合人群-1">适合人群</a></h4>
+<ul>
+<li>✅ <strong>专业译员</strong>(主推)</li>
+<li>✅ 长时间会议</li>
+<li>✅ 现场+办公室双用</li>
+</ul>
+<h4 id="我的推荐"><a class="header" href="#我的推荐">我的推荐</a></h4>
+<p>如果你是译员,<strong>直接买 M40x</strong>。M20x 用半年还是会想升级,不如一步到位。</p>
+<h3 id="铁三角-ath-m50x1500"><a class="header" href="#铁三角-ath-m50x1500">铁三角 ATH-M50x(¥1500)</a></h3>
+<h4 id="与-m40x-的区别"><a class="header" href="#与-m40x-的区别">与 M40x 的区别</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>维度</th><th>M40x</th><th>M50x</th></tr>
+</thead>
+<tbody>
+<tr><td>价格</td><td>¥1100</td><td>¥1500</td></tr>
+<tr><td>单元</td><td>40mm</td><td>45mm</td></tr>
+<tr><td>音质</td><td>监听标准</td><td>略偏音乐</td></tr>
+<tr><td>适合</td><td>专业监听</td><td>监听+音乐</td></tr>
+</tbody>
+</table>
+</div>
+<p>M50x 音质更“好听“,但 M40x 更“准确“。译员监听优先 M40x。</p>
+<h3 id="森海塞尔-hd-252200"><a class="header" href="#森海塞尔-hd-252200">森海塞尔 HD 25(¥2200)⭐⭐⭐</a></h3>
+<p><strong>官方网址</strong>: https://www.sennheiser.com/zh-cn/</p>
+<h4 id="核心卖点-1"><a class="header" href="#核心卖点-1">核心卖点</a></h4>
+<ul>
+<li><strong>BBC、CNN 直播间标配</strong></li>
+<li><strong>单耳监听极佳</strong>(可单边戴)</li>
+<li><strong>极高隔音</strong></li>
+<li><strong>专业播音</strong></li>
+</ul>
+<h4 id="优势-2"><a class="header" href="#优势-2">优势</a></h4>
+<ul>
+<li>✅ <strong>直播间标准</strong>: 全球电视台都用</li>
+<li>✅ <strong>单耳设计完美</strong>: 一边耳罩可旋转</li>
+<li>✅ <strong>隔音强</strong>: 嘈杂环境也能听清</li>
+<li>✅ <strong>耐用度神级</strong>: 用 10+ 年不坏</li>
+</ul>
+<h4 id="局限-2"><a class="header" href="#局限-2">局限</a></h4>
+<ul>
+<li>价格不便宜</li>
+<li>夹耳力度大(初戴可能不舒服)</li>
+<li>重量略重</li>
+</ul>
+<h4 id="适合人群-2"><a class="header" href="#适合人群-2">适合人群</a></h4>
+<ul>
+<li>✅ <strong>资深译员</strong></li>
+<li>✅ 直播/录播</li>
+<li>✅ 嘈杂会场</li>
+</ul>
+<h4 id="评价-1"><a class="header" href="#评价-1">评价</a></h4>
+<p>如果你做高端同传/直播,HD 25 是顶级选择。</p>
+<h3 id="森海塞尔-hd-280-pro1000"><a class="header" href="#森海塞尔-hd-280-pro1000">森海塞尔 HD 280 Pro(¥1000)</a></h3>
+<h4 id="与-hd-25-的区别"><a class="header" href="#与-hd-25-的区别">与 HD 25 的区别</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>维度</th><th>HD 280 Pro</th><th>HD 25</th></tr>
+</thead>
+<tbody>
+<tr><td>价格</td><td>¥1000</td><td>¥2200</td></tr>
+<tr><td>隔音</td><td>高</td><td>极高</td></tr>
+<tr><td>单耳</td><td>一般</td><td>极佳</td></tr>
+<tr><td>直播间使用</td><td>中</td><td>顶级</td></tr>
+</tbody>
+</table>
+</div>
+<p>HD 280 Pro 是 HD 25 的廉价版。预算紧选这款。</p>
+<h3 id="索尼-mdr-75061100"><a class="header" href="#索尼-mdr-75061100">索尼 MDR-7506(¥1100)</a></h3>
+<h4 id="核心卖点-2"><a class="header" href="#核心卖点-2">核心卖点</a></h4>
+<ul>
+<li><strong>影视和同传通用</strong></li>
+<li><strong>摄影摄像棚通用</strong></li>
+<li><strong>30+ 年经典款</strong></li>
+</ul>
+<h4 id="优势-3"><a class="header" href="#优势-3">优势</a></h4>
+<ul>
+<li>✅ <strong>行业标准</strong>: 录音棚/摄影棚用 30 年</li>
+<li>✅ <strong>平衡音质</strong>: 不挑曲风</li>
+<li>✅ <strong>舒适</strong>: 长时间戴不累</li>
+</ul>
+<h4 id="评价-2"><a class="header" href="#评价-2">评价</a></h4>
+<p>索尼 MDR-7506 是另一个“老黄牛“。和铁三角 M40x 一档,看个人偏好。</p>
+<h2 id="应急款"><a class="header" href="#应急款">应急款</a></h2>
+<h3 id="苹果-earpods-有线版150"><a class="header" href="#苹果-earpods-有线版150">苹果 EarPods 有线版(¥150)</a></h3>
+<h4 id="为什么算应急款"><a class="header" href="#为什么算应急款">为什么算应急款</a></h4>
+<ul>
+<li>✅ <strong>有线</strong>(零延迟)</li>
+<li>✅ <strong>几乎人人都有</strong></li>
+<li>✅ <strong>极便宜</strong></li>
+<li>❌ <strong>音质一般</strong></li>
+<li>❌ <strong>隔音差</strong></li>
+</ul>
+<h4 id="适合场景"><a class="header" href="#适合场景">适合场景</a></h4>
+<ul>
+<li>临时应急</li>
+<li>备用</li>
+<li>短时间使用</li>
+</ul>
+<p><strong>不要把它作为主力监听耳机</strong>。但作为备用一个就够了。</p>
+<h2 id="选型决策"><a class="header" href="#选型决策">选型决策</a></h2>
+<pre><code>你的预算?
+├── ¥0 → 苹果 EarPods 有线(应急)
+├── ¥600 → 铁三角 ATH-M20x(入门)⭐
+├── ¥1000-1100 → 铁三角 M40x / 森海 HD 280 Pro / 索尼 MDR-7506(主流)⭐
+├── ¥1500 → 铁三角 M50x(进阶)
+└── ¥2200 → 森海塞尔 HD 25(顶级)⭐
+</code></pre>
+<h2 id="不推荐的耳机"><a class="header" href="#不推荐的耳机">不推荐的耳机</a></h2>
+<h3 id="-不要选"><a class="header" href="#-不要选">❌ 不要选</a></h3>
+<h4 id="1-所有-anc-主动降噪耳机"><a class="header" href="#1-所有-anc-主动降噪耳机">1. 所有 ANC 主动降噪耳机</a></h4>
+<ul>
+<li>AirPods Pro 系列</li>
+<li>Sony WH-1000XM5</li>
+<li>Bose QC 系列</li>
+</ul>
+<p><strong>为什么</strong>:</p>
+<ul>
+<li>算法处理音频导致延迟</li>
+<li>降噪有“潮汐感“会让你疲劳</li>
+<li>完全屏蔽你听不到自己声音</li>
+<li>蓝牙延迟问题</li>
+</ul>
+<h4 id="2-蓝牙游戏耳机"><a class="header" href="#2-蓝牙游戏耳机">2. 蓝牙游戏耳机</a></h4>
+<ul>
+<li>各种 RGB 灯效</li>
+<li>强化低音</li>
+<li>不专业</li>
+</ul>
+<h4 id="3-普通蓝牙耳机"><a class="header" href="#3-普通蓝牙耳机">3. 普通蓝牙耳机</a></h4>
+<ul>
+<li>延迟问题(同上)</li>
+<li>音质染色</li>
+<li>信号不稳</li>
+</ul>
+<h3 id="-慎选"><a class="header" href="#-慎选">⚠️ 慎选</a></h3>
+<h4 id="1-入耳式耳机"><a class="header" href="#1-入耳式耳机">1. 入耳式耳机</a></h4>
+<ul>
+<li>戴久耳道疲劳</li>
+<li>入耳式封闭可能听不到自己声音</li>
+<li>例外: 苹果 EarPods 半入耳款 OK</li>
+</ul>
+<h4 id="2-头戴式但开放式"><a class="header" href="#2-头戴式但开放式">2. 头戴式但开放式</a></h4>
+<ul>
+<li>完全开放(如森海 HD 600)</li>
+<li>隔音差,会议现场用不了</li>
+<li>适合家里安静环境</li>
+</ul>
+<h2 id="一只耳朵戴的技巧"><a class="header" href="#一只耳朵戴的技巧">一只耳朵戴的技巧</a></h2>
+<p>很多译员同时听:</p>
+<ul>
+<li>耳机里的原声(讲者)</li>
+<li>自己说话的声音(监听自己)</li>
+</ul>
+<h3 id="单耳戴的方法"><a class="header" href="#单耳戴的方法">单耳戴的方法</a></h3>
+<h4 id="方法-1-推开一边"><a class="header" href="#方法-1-推开一边">方法 1: 推开一边</a></h4>
+<ul>
+<li>普通头戴式: 推到一边耳朵</li>
+<li>HD 25: 一边耳罩可旋转</li>
+</ul>
+<h4 id="方法-2-单耳设计"><a class="header" href="#方法-2-单耳设计">方法 2: 单耳设计</a></h4>
+<ul>
+<li>部分耳机有单耳版本</li>
+<li>看设计是否方便</li>
+</ul>
+<h3 id="软件设置"><a class="header" href="#软件设置">软件设置</a></h3>
+<p>如果用软件控制单耳:</p>
+<h4 id="macos"><a class="header" href="#macos">macOS</a></h4>
+<ol>
+<li>系统设置 → 辅助功能 → 音频</li>
+<li>启用“将立体声合并为单声道“</li>
+<li>滑块拉到一边(只输出到一侧)</li>
+</ol>
+<h4 id="windows"><a class="header" href="#windows">Windows</a></h4>
+<ol>
+<li>设置 → 系统 → 声音</li>
+<li>高级 → 找到耳机</li>
+<li>启用单声道音频</li>
+</ol>
+<h2 id="长时间舒适度"><a class="header" href="#长时间舒适度">长时间舒适度</a></h2>
+<p>正式同传可能 1-3 小时连续:</p>
+<h3 id="选耳机要看"><a class="header" href="#选耳机要看">选耳机要看</a></h3>
+<ul>
+<li>耳罩材质(蛋白皮 vs 海绵 vs 织物)</li>
+<li>重量(&lt; 250g 较舒服)</li>
+<li>头梁压力(不能太紧)</li>
+</ul>
+<h3 id="实战建议"><a class="header" href="#实战建议">实战建议</a></h3>
+<ul>
+<li>中场休息时摘下</li>
+<li>30 分钟换边</li>
+<li>戴一会儿揉耳朵</li>
+</ul>
+<h2 id="维护"><a class="header" href="#维护">维护</a></h2>
+<h3 id="定期清洁"><a class="header" href="#定期清洁">定期清洁</a></h3>
+<ul>
+<li>耳罩用湿巾擦</li>
+<li>接口防氧化</li>
+<li>线材避免折叠</li>
+</ul>
+<h3 id="避免"><a class="header" href="#避免">避免</a></h3>
+<ul>
+<li>不要拽线</li>
+<li>不要泡水</li>
+<li>不要踩到</li>
+</ul>
+<h3 id="备件"><a class="header" href="#备件">备件</a></h3>
+<p>铁三角/索尼/森海有官方耳罩配件:</p>
+<ul>
+<li>用旧了换新</li>
+<li>¥80-150 一套</li>
+<li>几乎能让耳机“新生“</li>
+</ul>
+<h2 id="与监听耳机配套的设备"><a class="header" href="#与监听耳机配套的设备">与监听耳机配套的设备</a></h2>
+<h3 id="耳机放大器可选"><a class="header" href="#耳机放大器可选">耳机放大器(可选)</a></h3>
+<p>如果耳机阻抗高(&gt; 80Ω):</p>
+<ul>
+<li>需要耳放</li>
+<li>否则音量不够大</li>
+<li>大部分同传用耳机阻抗 32-64Ω,直接插电脑就行</li>
+</ul>
+<h3 id="转接头"><a class="header" href="#转接头">转接头</a></h3>
+<ul>
+<li>3.5mm 转 6.35mm(部分专业耳机大插头)</li>
+<li>USB-C 转 3.5mm(无 3.5mm 接口的笔记本)</li>
+<li>TRRS 转 TRS(一体口适配)</li>
+</ul>
+<h2 id="实战配置"><a class="header" href="#实战配置">实战配置</a></h2>
+<h3 id="配置-1-标准译员1100"><a class="header" href="#配置-1-标准译员1100">配置 1: 标准译员(¥1100)</a></h3>
+<pre><code>铁三角 ATH-M40x(主)
+苹果 EarPods 有线(备)
+</code></pre>
+<h3 id="配置-2-资深译员2200"><a class="header" href="#配置-2-资深译员2200">配置 2: 资深译员(¥2200)</a></h3>
+<pre><code>森海塞尔 HD 25(主)
+铁三角 M40x(备)
+</code></pre>
+<h3 id="配置-3-入门750"><a class="header" href="#配置-3-入门750">配置 3: 入门(¥750)</a></h3>
+<pre><code>铁三角 ATH-M20x(主)
+苹果 EarPods 有线(备)
+</code></pre>
+<h2 id="我的耳机库"><a class="header" href="#我的耳机库">我的耳机库</a></h2>
+<p>作为多年译员:</p>
+<pre><code>1. 铁三角 ATH-M40x ×2(主备)- ¥2200
+2. 森海塞尔 HD 25(高端场合)- ¥2200
+3. 苹果 EarPods 有线(应急)- ¥150
+</code></pre>
+<p>总投入约 ¥4500,用 5-10 年。</p>
+<h2 id="本节小结"><a class="header" href="#本节小结">本节小结</a></h2>
+<ul>
+<li>✅ 监听耳机是译员<strong>必备</strong></li>
+<li>✅ 铁三角 ATH-M40x 是标准款(¥1100)</li>
+<li>✅ 森海塞尔 HD 25 是顶级款(¥2200)</li>
+<li>✅ 必须有线,不能蓝牙</li>
+<li>⚠️ 不要选 ANC 主动降噪</li>
+<li>⚠️ 普通蓝牙耳机绝对不行</li>
+</ul>
+<h2 id="下一步"><a class="header" href="#下一步">下一步</a></h2>
+<p><a href="./section-04.html">15.4 USB 声卡与音频接口</a></p>
+<hr>
+<blockquote>
+<p>💬 加微信 15600871059,加入【专业译员工具社群】,享每月软硬件评测、AI 同传企业培训、AI 工具选型咨询、共享术语表与配置文件、会员互测口音识别效果等福利。</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapter-15/section-02.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapter-15/section-04.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapter-15/section-02.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapter-15/section-04.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

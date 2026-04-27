@@ -1,0 +1,562 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>12.2 时空壶 Timekettle 系列 - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/chapter-12/section-02.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="122-时空壶-timekettle-系列"><a class="header" href="#122-时空壶-timekettle-系列">12.2 时空壶 Timekettle 系列</a></h1>
+<p>时空壶(Timekettle)是 AI 翻译耳机的<strong>头部品牌</strong>之一,产品线最完整,口碑最稳。如果你考虑翻译耳机,这是绕不开的选择。</p>
+<h2 id="时空壶产品线总览"><a class="header" href="#时空壶产品线总览">时空壶产品线总览</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>型号</th><th>价格</th><th>定位</th><th>推荐度</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>W4 Pro</strong></td><td>$449(¥2699)</td><td>商务一对一旗舰</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td><strong>W4(骨声纹)</strong></td><td>¥1700</td><td>嘈杂场景特化</td><td>⭐⭐⭐⭐</td></tr>
+<tr><td><strong>WT2 Edge</strong></td><td>$309</td><td>双耳分戴成熟方案</td><td>⭐⭐⭐⭐</td></tr>
+<tr><td><strong>M3</strong></td><td>$104.99</td><td>入门便宜款</td><td>⭐⭐⭐</td></tr>
+<tr><td><strong>X1 AI Hub</strong></td><td>$699.99</td><td>多人会议枢纽</td><td>⭐⭐⭐⭐</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="w4-pro-详解旗舰推荐"><a class="header" href="#w4-pro-详解旗舰推荐">W4 Pro 详解(旗舰推荐)</a></h2>
+<h3 id="快速概览"><a class="header" href="#快速概览">快速概览</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>信息</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>官方网址</strong></td><td>https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds-2026</td></tr>
+<tr><td><strong>价格</strong></td><td>$449 USD(约 ¥2699)</td></tr>
+<tr><td><strong>支持语言</strong></td><td>42 种语言,95 种口音</td></tr>
+<tr><td><strong>延迟</strong></td><td>2-3 秒(接近实时)</td></tr>
+<tr><td><strong>续航</strong></td><td>单次 6 小时</td></tr>
+<tr><td><strong>难度</strong></td><td>⭐⭐(易上手)</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="核心卖点"><a class="header" href="#核心卖点">核心卖点</a></h3>
+<ul>
+<li><strong>“42 种语言,95 种口音,深度应用 DeepSeek 等大模型”</strong></li>
+<li><strong>“三麦克风阵列降噪”</strong></li>
+<li><strong>“翻译速度远超谷歌翻译等 App,台上刚说完耳机里就有结果”</strong></li>
+<li>三种模式: One-on-One, Listen &amp; Play, Media Translation</li>
+<li>W4 Pro 在 SoundGuys 2026 翻译耳机榜单获最佳整体奖</li>
+</ul>
+<h3 id="三种模式"><a class="header" href="#三种模式">三种模式</a></h3>
+<h4 id="1-one-on-one面对面"><a class="header" href="#1-one-on-one面对面">1. One-on-One(面对面)</a></h4>
+<p>你和对方各戴一只耳机:</p>
+<pre><code>你说中文 → AI → 对方耳机里出英文
+对方说英文 → AI → 你耳机里出中文
+</code></pre>
+<p><strong>适合</strong>: 商务洽谈、嘉宾接待</p>
+<h4 id="2-listen--play旁听"><a class="header" href="#2-listen--play旁听">2. Listen &amp; Play(旁听)</a></h4>
+<p>你戴双耳听讲座:</p>
+<pre><code>讲者讲英文 → 你的耳机里出中文
+</code></pre>
+<p><strong>适合</strong>: 1-3 米内听演讲,不适合远距离</p>
+<h4 id="3-media-translation媒体"><a class="header" href="#3-media-translation媒体">3. Media Translation(媒体)</a></h4>
+<p>听视频/音频翻译:</p>
+<pre><code>电脑播放英文视频 → 耳机出中文
+</code></pre>
+<p><strong>适合</strong>: 学习场景</p>
+<h3 id="实测体验"><a class="header" href="#实测体验">实测体验</a></h3>
+<h4 id="优点"><a class="header" href="#优点">优点</a></h4>
+<ul>
+<li><strong>翻译质量好</strong>: DeepSeek 等大模型加持</li>
+<li><strong>延迟可接受</strong>: 一对一对话基本同步</li>
+<li><strong>续航不错</strong>: 6 小时够用一天</li>
+<li><strong>降噪有效</strong>: 嘈杂环境也能用(改善有限)</li>
+<li><strong>App 易用</strong>: 中英文界面都友好</li>
+</ul>
+<h4 id="局限"><a class="header" href="#局限">局限</a></h4>
+<ul>
+<li><strong>远距离不行</strong>: 超过 3 米准确率暴跌</li>
+<li><strong>多人会议一般</strong>: 5+ 人圆桌效果差</li>
+<li><strong>网络敏感</strong>: 网络差时延迟会到 5+ 秒</li>
+<li><strong>充电盒要带</strong>: 出差多一个东西</li>
+</ul>
+<h3 id="适合人群"><a class="header" href="#适合人群">适合人群</a></h3>
+<ul>
+<li>✅ 商务人士经常接待外宾</li>
+<li>✅ 译员需要陪同口译</li>
+<li>✅ 跨国公司高管</li>
+<li>✅ 出差频繁的销售/BD</li>
+</ul>
+<h3 id="不适合"><a class="header" href="#不适合">不适合</a></h3>
+<ul>
+<li>❌ 主要做正式同传(用处有限)</li>
+<li>❌ 大型讲座(不够远距离)</li>
+<li>❌ 预算紧张(可考虑 WT2 Edge)</li>
+</ul>
+<h3 id="购买建议"><a class="header" href="#购买建议">购买建议</a></h3>
+<p><strong>京东/天猫“时空壶旗舰店“</strong>: 比官网便宜,有售后</p>
+<p>预算够就直接 W4 Pro,这是当前最成熟的选择。</p>
+<h2 id="w4骨声纹版"><a class="header" href="#w4骨声纹版">W4(骨声纹版)</a></h2>
+<h3 id="与-w4-pro-的区别"><a class="header" href="#与-w4-pro-的区别">与 W4 Pro 的区别</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>维度</th><th>W4</th><th>W4 Pro</th></tr>
+</thead>
+<tbody>
+<tr><td>价格</td><td>¥1700</td><td>¥2699</td></tr>
+<tr><td>麦克风</td><td>骨声纹</td><td>三麦阵列</td></tr>
+<tr><td>嘈杂场景</td><td>更强</td><td>一般</td></tr>
+<tr><td>远距离</td><td>一般</td><td>一般</td></tr>
+<tr><td>续航</td><td>5-6 小时</td><td>6 小时</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="骨声纹麦的优势"><a class="header" href="#骨声纹麦的优势">骨声纹麦的优势</a></h3>
+<p>骨声纹麦克风通过<strong>说话人头骨振动</strong>收音,而不是通过空气:</p>
+<ul>
+<li>✅ 几乎不受环境噪音影响</li>
+<li>✅ 但只对<strong>戴耳机的人</strong>有效</li>
+</ul>
+<p><strong>实战场景</strong>:</p>
+<ul>
+<li>你戴 W4 在嘈杂的展会跟人说话</li>
+<li>你的话被骨声纹清晰收音</li>
+<li>对方的话靠空气麦,<strong>仍然受嘈杂环境影响</strong></li>
+</ul>
+<p>所以骨声纹只解决一半问题。</p>
+<h3 id="推荐场景"><a class="header" href="#推荐场景">推荐场景</a></h3>
+<ul>
+<li>你经常在嘈杂场所用</li>
+<li>预算有限,想要“嘈杂环境特化“</li>
+</ul>
+<p>普通场景下,W4 Pro 更全能。</p>
+<h2 id="wt2-edge成熟双耳方案"><a class="header" href="#wt2-edge成熟双耳方案">WT2 Edge(成熟双耳方案)</a></h2>
+<h3 id="快速概览-1"><a class="header" href="#快速概览-1">快速概览</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>信息</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>官方</strong></td><td>https://www.timekettle.co/products/wt2-edge</td></tr>
+<tr><td><strong>价格</strong></td><td>$309 USD(¥2200)</td></tr>
+<tr><td><strong>特点</strong></td><td>双人各戴一只耳机</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="与-w4-pro-的区别-1"><a class="header" href="#与-w4-pro-的区别-1">与 W4 Pro 的区别</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>维度</th><th>WT2 Edge</th><th>W4 Pro</th></tr>
+</thead>
+<tbody>
+<tr><td>价格</td><td>$309</td><td>$449</td></tr>
+<tr><td>模式数</td><td>主要一对一</td><td>三种模式</td></tr>
+<tr><td>翻译模型</td><td>较老</td><td>大模型加持</td></tr>
+<tr><td>准确率</td><td>90% 左右</td><td>95% 左右</td></tr>
+<tr><td>体验</td><td>成熟稳定</td><td>新一代</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="适合人群-1"><a class="header" href="#适合人群-1">适合人群</a></h3>
+<ul>
+<li>✅ 想要时空壶但预算有限</li>
+<li>✅ 主要做一对一对话</li>
+<li>✅ 不在意最新功能</li>
+</ul>
+<h3 id="评价"><a class="header" href="#评价">评价</a></h3>
+<p>WT2 Edge 是时空壶的“经典款“,成熟稳定但功能比 W4 Pro 简单。如果你只用一对一,WT2 Edge 性价比更高。</p>
+<h2 id="m3入门便宜款"><a class="header" href="#m3入门便宜款">M3(入门便宜款)</a></h2>
+<h3 id="快速概览-2"><a class="header" href="#快速概览-2">快速概览</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>信息</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>官方</strong></td><td>https://www.timekettle.co/products/m3-travel-translator-earbuds</td></tr>
+<tr><td><strong>价格</strong></td><td>$104.99 USD(¥780)</td></tr>
+<tr><td><strong>定位</strong></td><td>入门 + 旅游</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="特点"><a class="header" href="#特点">特点</a></h3>
+<ul>
+<li><strong>价格便宜</strong>: 翻译耳机里的“入门“</li>
+<li><strong>可当普通蓝牙耳机用</strong>: 双重身份</li>
+<li><strong>翻译能力一般</strong>: 跟 W4 Pro 差距明显</li>
+</ul>
+<h3 id="适合人群-2"><a class="header" href="#适合人群-2">适合人群</a></h3>
+<ul>
+<li>✅ 预算紧张,先体验</li>
+<li>✅ 主要用于旅游</li>
+<li>✅ 平时也想当蓝牙耳机用</li>
+</ul>
+<h3 id="不适合-1"><a class="header" href="#不适合-1">不适合</a></h3>
+<ul>
+<li>❌ 商务正式场合(质量不够)</li>
+<li>❌ 译员陪同口译(力不从心)</li>
+<li>❌ 长时间使用</li>
+</ul>
+<h3 id="建议"><a class="header" href="#建议">建议</a></h3>
+<p>如果你是<strong>专业译员</strong>,<strong>不要买 M3</strong>。多花点钱买 WT2 Edge 或 W4 Pro。</p>
+<p>如果你是<strong>偶尔用一下</strong>,M3 是入门好选择。</p>
+<h2 id="x1-ai-interpreter-hub多人会议"><a class="header" href="#x1-ai-interpreter-hub多人会议">X1 AI Interpreter Hub(多人会议)</a></h2>
+<h3 id="快速概览-3"><a class="header" href="#快速概览-3">快速概览</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>信息</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>官方</strong></td><td>https://www.timekettle.co/products/x1-ai-interpreter-hub</td></tr>
+<tr><td><strong>价格</strong></td><td>$699.99 USD(¥5000)</td></tr>
+<tr><td><strong>定位</strong></td><td>多人会议枢纽</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="特点-1"><a class="header" href="#特点-1">特点</a></h3>
+<p>X1 不是耳机,是一个<strong>多人翻译枢纽设备</strong>:</p>
+<ul>
+<li>桌面摆放</li>
+<li>多人发言自动识别</li>
+<li>翻译显示在屏幕/App</li>
+<li>适合 4-8 人会议</li>
+</ul>
+<h3 id="适合场景"><a class="header" href="#适合场景">适合场景</a></h3>
+<ul>
+<li>✅ 中型跨国会议(4-8 人)</li>
+<li>✅ 圆桌讨论</li>
+<li>✅ 公司国际部门会议</li>
+</ul>
+<h3 id="不适合-2"><a class="header" href="#不适合-2">不适合</a></h3>
+<ul>
+<li>❌ 个人使用</li>
+<li>❌ 大型讲座</li>
+<li>❌ 移动场景</li>
+</ul>
+<h3 id="评价-1"><a class="header" href="#评价-1">评价</a></h3>
+<p>X1 是“耳机解决不了的多人场景“的折中方案。如果你的需求主要是中型会议,值得考虑。</p>
+<h2 id="时空壶系列对比表"><a class="header" href="#时空壶系列对比表">时空壶系列对比表</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>型号</th><th>价格(¥)</th><th>一对一</th><th>多人</th><th>嘈杂</th><th>远距离</th><th>推荐度</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>W4 Pro</strong></td><td>2699</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td><td>⭐⭐</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td>W4 骨声纹</td><td>1700</td><td>⭐⭐⭐⭐</td><td>⭐⭐</td><td>⭐⭐⭐⭐</td><td>⭐⭐</td><td>⭐⭐⭐⭐</td></tr>
+<tr><td>WT2 Edge</td><td>2200</td><td>⭐⭐⭐⭐</td><td>⭐⭐</td><td>⭐⭐</td><td>⭐⭐</td><td>⭐⭐⭐⭐</td></tr>
+<tr><td>M3</td><td>780</td><td>⭐⭐⭐</td><td>⭐</td><td>⭐⭐</td><td>⭐</td><td>⭐⭐⭐</td></tr>
+<tr><td>X1 Hub</td><td>5000</td><td>⭐⭐</td><td>⭐⭐⭐⭐⭐</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="购买渠道"><a class="header" href="#购买渠道">购买渠道</a></h2>
+<h3 id="国内渠道"><a class="header" href="#国内渠道">国内渠道</a></h3>
+<ul>
+<li><strong>京东“时空壶旗舰店“</strong>: 价格略低于官网,有发票和售后</li>
+<li><strong>天猫“时空壶旗舰店“</strong>: 同上</li>
+<li><strong>官方微信小程序</strong>: 偶尔有官方活动</li>
+</ul>
+<h3 id="海外渠道"><a class="header" href="#海外渠道">海外渠道</a></h3>
+<ul>
+<li><strong>官网</strong>: https://www.timekettle.com/zh-cn</li>
+<li><strong>Amazon</strong>: 美国/欧洲发货</li>
+</ul>
+<h3 id="价格策略"><a class="header" href="#价格策略">价格策略</a></h3>
+<ul>
+<li>官网原价</li>
+<li>京东/天猫常有 9-9.5 折</li>
+<li>双 11 / 618 有 8-9 折</li>
+<li>海外版可能更便宜,但有售后问题</li>
+</ul>
+<p><strong>建议</strong>: 国内用户买国内行货,售后方便。</p>
+<h2 id="试用建议"><a class="header" href="#试用建议">试用建议</a></h2>
+<h3 id="第一次试用流程"><a class="header" href="#第一次试用流程">第一次试用流程</a></h3>
+<p>参考 <a href="./section-05.html">12.5 节</a> 的详细试用流程。</p>
+<h3 id="退换政策"><a class="header" href="#退换政策">退换政策</a></h3>
+<p>时空壶官方:</p>
+<ul>
+<li>7 天无理由退货(京东/天猫一致)</li>
+<li>1 年保修</li>
+</ul>
+<p><strong>重要</strong>: 买回来一定要先试,不满意 7 天内退。</p>
+<h2 id="评价总结"><a class="header" href="#评价总结">评价总结</a></h2>
+<h3 id="w4-pro"><a class="header" href="#w4-pro">W4 Pro</a></h3>
+<blockquote>
+<p>2026 年综合最佳翻译耳机,商务译员首选。</p>
+</blockquote>
+<h3 id="w4-骨声纹"><a class="header" href="#w4-骨声纹">W4 骨声纹</a></h3>
+<blockquote>
+<p>嘈杂场景特化,但全能性不如 W4 Pro。</p>
+</blockquote>
+<h3 id="wt2-edge"><a class="header" href="#wt2-edge">WT2 Edge</a></h3>
+<blockquote>
+<p>经典款,性价比之选,功能稳定但不前沿。</p>
+</blockquote>
+<h3 id="m3"><a class="header" href="#m3">M3</a></h3>
+<blockquote>
+<p>入门款,适合旅游和体验,不适合专业用途。</p>
+</blockquote>
+<h3 id="x1-hub"><a class="header" href="#x1-hub">X1 Hub</a></h3>
+<blockquote>
+<p>多人会议解决方案,小众但有效。</p>
+</blockquote>
+<h2 id="我的推荐"><a class="header" href="#我的推荐">我的推荐</a></h2>
+<ul>
+<li><strong>预算 ¥2700+</strong>: 直接 W4 Pro,不用纠结</li>
+<li><strong>预算 ¥1500-2200</strong>: WT2 Edge 性价比之选</li>
+<li><strong>预算 ¥1700</strong>: W4 骨声纹(主要在嘈杂场所)</li>
+<li><strong>预算 &lt; ¥1000</strong>: M3 入门</li>
+<li><strong>多人场景</strong>: X1 Hub</li>
+</ul>
+<h2 id="本节小结"><a class="header" href="#本节小结">本节小结</a></h2>
+<ul>
+<li>✅ 时空壶是 AI 翻译耳机的头部品牌</li>
+<li>✅ W4 Pro 是 2026 年综合最佳</li>
+<li>✅ 系列覆盖 ¥780-5000 全价位</li>
+<li>✅ 国内行货售后方便</li>
+<li>⚠️ 注意场景匹配,翻译耳机不是万能的</li>
+</ul>
+<h2 id="下一步"><a class="header" href="#下一步">下一步</a></h2>
+<p><a href="./section-03.html">12.3 讯飞 iFLYBUDS 与翻译耳机</a></p>
+<hr>
+<blockquote>
+<p>💬 <strong>时空壶购买建议</strong>:加微信 15600871059,加入【专业译员工具社群】,享每月软硬件评测、AI 同传企业培训、AI 工具选型咨询、共享术语表与配置文件、会员互测口音识别效果等福利。可分享购买和使用心得。</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapter-12/section-01.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapter-12/section-03.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapter-12/section-01.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapter-12/section-03.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

@@ -1,0 +1,2000 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>附录 G: 原始素材与完整调研报告(硬件篇) - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/appendix/original-research-hardware.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="附录-g-原始素材与完整调研报告硬件篇"><a class="header" href="#附录-g-原始素材与完整调研报告硬件篇">附录 G: 原始素材与完整调研报告(硬件篇)</a></h1>
+<p>本附录收录本书<strong>硬件篇</strong>(第 11-16 章)撰写过程中收集的原始素材和调研报告,作为研究参考。这些材料是硬件篇内容的<strong>直接来源</strong>,完整保留以便读者:</p>
+<ul>
+<li>了解本书硬件篇内容的原始依据</li>
+<li>进行二次研究和对比</li>
+<li>追溯引用来源</li>
+</ul>
+<blockquote>
+<p>软件篇的原始素材见<a href="./original-research.html">附录 F</a>。</p>
+</blockquote>
+<h2 id="收录的原始素材"><a class="header" href="#收录的原始素材">收录的原始素材</a></h2>
+<h3 id="素材清单"><a class="header" href="#素材清单">素材清单</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>编号</th><th>标题</th><th>类型</th><th>来源</th></tr>
+</thead>
+<tbody>
+<tr><td>G.1</td><td>同传辅助·软硬一体版选型与试用指南</td><td>完整指南</td><td>实战手册</td></tr>
+<tr><td>G.2</td><td>软硬一体方案,选型,观点1</td><td>选型调研</td><td>硬件研究</td></tr>
+<tr><td>G.3</td><td>软硬一体方案,选型,观点2</td><td>选型调研</td><td>硬件研究</td></tr>
+<tr><td>G.4</td><td>软硬一体方案,试用攻略</td><td>试用攻略</td><td>实战经验</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="g1-同传辅助软硬一体版选型与试用指南"><a class="header" href="#g1-同传辅助软硬一体版选型与试用指南">G.1 同传辅助·软硬一体版选型与试用指南</a></h2>
+<blockquote>
+<p>收录自 <code>raw/同传辅助_软硬一体_选型与试用指南.md</code></p>
+</blockquote>
+<blockquote>
+<p>上一份指南只覆盖了软件，但同传现场的体验是**“麦克风→声卡→软件→显示/听音”**整条链路决定的，链路上任何一环弱了，软件再强也救不回来。
+这一份从零开始拆解硬件，并给出三档软硬一体方案 + 每件设备的保姆级试用步骤。</p>
+</blockquote>
+<hr>
+<h2 id="第一部分理解整条信号链"><a class="header" href="#第一部分理解整条信号链">第一部分：理解整条信号链</a></h2>
+<p>任何同传辅助场景都遵循同一条链路：</p>
+<pre><code>讲者声音 → ① 收音端 → ② 进入电脑/手机的接口 → ③ 翻译软件 → ④ 显示/听音端 → 你
+</code></pre>
+<p>四个环节各自的硬件备选：</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>环节</th><th>你需要的硬件类型</th><th>常见选择</th></tr>
+</thead>
+<tbody>
+<tr><td>① 收音端</td><td>麦克风 / 录音笔 / 翻译耳机的拾音侧</td><td>领夹麦、桌面麦、定向枪麦、AI 录音笔、翻译耳机</td></tr>
+<tr><td>② 接口</td><td>声卡 / 蓝牙 / USB</td><td>USB 麦克风（自带声卡）、独立 USB 声卡、蓝牙 5.x</td></tr>
+<tr><td>③ 软件</td><td>翻译软件</td><td>上一份指南里讨论过的 20 款</td></tr>
+<tr><td>④ 显示/听音</td><td>屏幕 / 翻译耳机的播音侧 / AI 眼镜</td><td>笔记本副屏、平板、监听耳机、AI 眼镜（HUD）</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>关键认知</strong>：很多新手把所有钱花在软件订阅上，但其实<strong>链路最弱的环节往往是收音端和显示端</strong>。一个 50 块的领夹麦能让讯飞同传准确率从 70% 提升到 90%；一副 4000 块的 AI 眼镜能让你不再低头看字幕、长时间工作不疲劳。</p>
+<hr>
+<h2 id="第二部分硬件四大类全景"><a class="header" href="#第二部分硬件四大类全景">第二部分：硬件四大类全景</a></h2>
+<h3 id="类别-aai-同传翻译耳机一体化方案"><a class="header" href="#类别-aai-同传翻译耳机一体化方案">类别 A：AI 同传翻译耳机（一体化方案）</a></h3>
+<p><strong>特点</strong>：自带麦克风、自带翻译引擎（手机 App 协同）、自带听音、双向同传。<strong>最适合面对面、小场地、移动场景</strong>。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>型号</th><th>价格区间</th><th>关键卖点</th><th>适合场景</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>时空壶 Timekettle W4 Pro</strong></td><td>¥2699</td><td>“42 种语言，95 种口音，深度应用 DeepSeek 等大模型；三麦克风阵列降噪，单次续航 6 小时”；“翻译速度远超谷歌翻译等 App，台上刚说完耳机里就有结果”</td><td>跨国会议、外贸谈判、在线会议、现场展会</td></tr>
+<tr><td><strong>时空壶 Timekettle W4（骨声纹）</strong></td><td>¥1700 左右</td><td>“配备骨声纹麦克风阵列+矢量算法…43 种语言 95 种口音，13 组离线语言对，0.2 秒翻译响应”</td><td>嘈杂线下场景（讲座厅、展会、酒店大堂）</td></tr>
+<tr><td><strong>科大讯飞 iFLYBUDS Pro 3 / Pro 2</strong></td><td>¥1184–1700</td><td>“viaim 大模型，32 种语言同声传译…会后自动整理会议纪要”；中文场景准确率高</td><td>中英为主的会议译员、对术语有要求</td></tr>
+<tr><td><strong>科大讯飞 AI 翻译耳机（新品）</strong></td><td>¥1500–2000</td><td>“60 种语言两两同传互译，24 种口音…骨导麦+双气导麦，5–8 米拾音”</td><td>嘈杂环境、远距离拾音（讲台 5–8 米外）</td></tr>
+<tr><td><strong>华为 FreeBuds Pro 4</strong></td><td>¥1499 起</td><td>入耳式 ANC，音质好，HarmonyOS 翻译生态</td><td>华为手机用户、个人会议</td></tr>
+<tr><td><strong>声阔 SoundCore 飞跃线 Air</strong></td><td>¥800–1200</td><td>“全新一代依托于 LLM 大模型的 AI 翻译引擎…精准拾音、快速传译，且翻译声音自然并贴合语境”</td><td>入门、运动 + 翻译双用</td></tr>
+<tr><td><strong>AirPods Pro 3 + iPhone</strong></td><td>¥1899 起（耳机）</td><td>“首次搭载 AI 实时语音翻译功能…必须搭配已启用 Apple Intelligence 的 iPhone”</td><td>已经在 Apple 生态、不想多备硬件</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>重要提醒</strong>：翻译耳机的“延迟“和“准确率“高度依赖<strong>手机+网络</strong>。它本身只是采音+播报终端，云端翻译是大头。所以同样一副 W4 Pro，在 5G 信号好的会议室和在地下展会里效果可能差一倍。</p>
+<h3 id="类别-bai-录音笔带翻译屏幕的小硬件"><a class="header" href="#类别-bai-录音笔带翻译屏幕的小硬件">类别 B：AI 录音笔（带翻译屏幕的小硬件）</a></h3>
+<p><strong>特点</strong>：3.5–5 寸屏幕显示双语字幕、远距离拾音、可独立使用不依赖电脑、保密性好。<strong>最适合讲座现场远距离听讲台 + 字幕辅助</strong>。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>型号</th><th>价格</th><th>关键卖点</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>科大讯飞 SR702 星火版</strong></td><td>¥2599</td><td>“3.5 英寸高清触摸屏…2 颗定向麦克风+6 颗内置阵列全向麦克风…官方宣称的 15 米远距离录音”，10 国语言同传</td></tr>
+<tr><td><strong>科大讯飞 SR502 星火版</strong></td><td>¥1799 左右</td><td>SR702 的简化版，离线转写、性价比高</td></tr>
+<tr><td><strong>出门问问 TicNote</strong></td><td>¥899–1599</td><td>“录音转文字 录音卡智能降噪…自带的 AI 大模型可以按照自己的想法进行会议纪要总结”</td></tr>
+<tr><td><strong>科大讯飞双屏翻译机 1.0 / 2.0</strong></td><td>¥3000–4000</td><td>“主屏+客屏双屏设计，翻译效果双向显示，能够做到同传级别的实时翻译效果”；“独创了强降噪模式，1 米以内穹顶式隔音”</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>录音笔 vs 翻译耳机的差异</strong>：</p>
+<ul>
+<li>录音笔有屏幕，可以看到原文+译文双语对照，<strong>适合译员核对术语</strong></li>
+<li>录音笔拾音距离远（10–15m），适合现场讲台远距离收音</li>
+<li>翻译耳机是“戴着听“，没有屏幕，更适合面对面对话</li>
+</ul>
+<h3 id="类别-cai-眼镜hud-视野字幕未来感方案"><a class="header" href="#类别-cai-眼镜hud-视野字幕未来感方案">类别 C：AI 眼镜（HUD 视野字幕，未来感方案）</a></h3>
+<p><strong>特点</strong>：把字幕投射到眼镜镜片上，<strong>不用低头</strong>，眼睛永远朝向讲者。<strong>革命性体验</strong>，但目前都还在早期阶段，建议先了解再观望。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>型号</th><th>价格</th><th>显示方式</th><th>翻译能力</th><th>重量</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Halliday Glasses</strong></td><td>$499（约¥3600）</td><td>“DigiWindow technology…near-eye display module that projects right into your natural field of vision”</td><td>“real-time translations in over 40 different languages”；“a little too slow to be useful for anything other than a very basic conversation”</td><td>“35g – around 15g lighter than Meta’s smart glasses…shipping in March 2025 with a starting price of $489”</td></tr>
+<tr><td><strong>Even Realities G1 / G2</strong></td><td>$599+（约¥4270）</td><td>双绿光波导，44g 超轻</td><td>ChatGPT 内置，13 国语言翻译</td><td>44g（接近普通眼镜）</td></tr>
+<tr><td><strong>Rokid Glasses</strong></td><td>¥2499</td><td>49g，单绿色光波导</td><td>多模态 AI 大模型，实时翻译导航</td><td>49g</td></tr>
+<tr><td><strong>雷鸟 RayNeo X3 Pro</strong></td><td>¥8999 起</td><td>双目全彩 Micro LED</td><td>“combining Google Gemini AI for real-time translation and instant information access with a 6,000-nit display that stays readable in bright conditions”</td><td>略重</td></tr>
+<tr><td><strong>小米 AI 眼镜</strong></td><td>¥1999 起</td><td>单色绿光波导</td><td>超级小爱，骁龙 AR1</td><td>约 50g</td></tr>
+<tr><td><strong>亮亮视野 Leion Hey2</strong></td><td>约 ¥3000–5000</td><td>翻译专用 AR</td><td>“100 余种语言的实时互译，达到专业级同声传译水准…单机持续续航最高可达 8 小时”</td><td>49g</td></tr>
+<tr><td><strong>INMO GO3</strong></td><td>约 ¥3000</td><td>双目单绿光波导</td><td>“拍照翻译、离线翻译、同传翻译多种翻译功能…支持第三方翻译引擎，用户可自主配置豆包、Deepseek 等 AI 大模型”</td><td>较轻</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>对译员的实用价值评估</strong>：</p>
+<ul>
+<li>✅ <strong>价值高</strong>：长时间不需要低头看屏幕、显得更专业、在站立讲台旁也能用</li>
+<li>❌ <strong>当前局限</strong>：显示区窄（很多评测都说“找不到那个甜蜜点“）；翻译延迟普遍 2–4 秒，比电脑端慢；电池一般 8 小时不撑全天；单色绿光看 30 分钟以上眼疲劳明显</li>
+<li>🟡 <strong>2026 年现状</strong>：还在“早期适用者“阶段，<strong>不建议替代电脑+耳机做主力</strong>，可以作为“第二屏“应急或体验产品</li>
+</ul>
+<h3 id="类别-d电脑外设最便宜但效果最显著的升级"><a class="header" href="#类别-d电脑外设最便宜但效果最显著的升级">类别 D：电脑外设（最便宜但效果最显著的升级）</a></h3>
+<p><strong>这一类被严重低估，却是性价比之王</strong>。</p>
+<h4 id="d1-麦克风拾音设备"><a class="header" href="#d1-麦克风拾音设备">D1. 麦克风/拾音设备</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>型号</th><th>价格</th><th>用途</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>领夹麦 BOYA BY-M1</strong></td><td>¥80–150</td><td>现场讲座最佳收音方式，别在讲者衣领上（如果方便）</td></tr>
+<tr><td><strong>罗德 Rode VideoMic Go II</strong></td><td>¥1000 左右</td><td>桌面/支架定向麦，朝向讲台收音</td></tr>
+<tr><td><strong>舒尔 Shure MV7+</strong></td><td>¥1899</td><td>USB 桌面麦，监控直播质量</td></tr>
+<tr><td><strong>Blue Yeti / Yeti X</strong></td><td>¥800–1500</td><td>USB 大振膜麦，多模式可切心形指向</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>译员现场最常用的方案</strong>：用 3.5mm 转 USB 线把会议方音控台的“输出回路“直接送进电脑——比任何麦克风都准。这需要会议方配合给你接一根线。</p>
+<h4 id="d2-虚拟声卡--音频路由同传必备工具"><a class="header" href="#d2-虚拟声卡--音频路由同传必备工具">D2. 虚拟声卡 / 音频路由（同传必备工具）</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>工具</th><th>平台</th><th>价格</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>VB-CABLE</strong></td><td>Windows</td><td>免费（捐赠制）</td></tr>
+<tr><td><strong>VoiceMeeter Banana</strong></td><td>Windows</td><td>免费，可做多路混音、监听、虚拟声卡</td></tr>
+<tr><td><strong>BlackHole 2ch</strong></td><td>Mac</td><td>免费开源</td></tr>
+<tr><td><strong>Loopback</strong></td><td>Mac</td><td>$109，付费但极易用</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>没有这层路由，你的翻译软件就听不到电脑里播放的声音</strong>。</p>
+<h4 id="d3-监听耳机译员必备"><a class="header" href="#d3-监听耳机译员必备">D3. 监听耳机（译员必备）</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>型号</th><th>价格</th><th>特点</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>铁三角 ATH-M20x</strong></td><td>¥600</td><td>入门级专业监听，封闭式</td></tr>
+<tr><td><strong>铁三角 ATH-M40x</strong></td><td>¥1100</td><td>译员经典款</td></tr>
+<tr><td><strong>森海塞尔 HD 25</strong></td><td>¥2200</td><td>BBC、CNN 直播间标配，单耳监听极佳</td></tr>
+<tr><td><strong>索尼 MDR-7506</strong></td><td>¥1100</td><td>摄影摄像棚通用</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>为什么不能用普通蓝牙耳机</strong>：蓝牙耳机延迟大（一般 100–200ms），<strong>译员的耳朵需要“零延迟“听原声</strong>。监听耳机用 3.5mm 有线连接才靠谱。</p>
+<h4 id="d4-第二屏--提词器"><a class="header" href="#d4-第二屏--提词器">D4. 第二屏 / 提词器</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>选择</th><th>价格</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td>平板（iPad / 安卓）</td><td>¥1500+</td><td>用 Sidecar / Spacedesk 当副屏，放字幕</td></tr>
+<tr><td>7–10 寸便携显示器</td><td>¥500–1500</td><td>便携性高，HDMI 一插即用</td></tr>
+<tr><td><strong>AR 眼镜串流模式</strong>（XREAL One Pro 等）</td><td>¥3200+</td><td>“3DoF·57°FOV·X1芯片·3ms 超低延迟”，把电脑桌面投到眼前</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="第三部分三档软硬一体方案"><a class="header" href="#第三部分三档软硬一体方案">第三部分：三档软硬一体方案</a></h2>
+<p>下面三档是按<strong>预算</strong>分的，每档都是“开箱即可上场“的完整组合。</p>
+<h3 id="方案档-1轻装上阵预算-500-以内仅升级软件链路"><a class="header" href="#方案档-1轻装上阵预算-500-以内仅升级软件链路">方案档 1：轻装上阵（预算 ¥500 以内，仅升级软件链路）</a></h3>
+<p><strong>适用</strong>：偶尔做一次同传辅助、纯软件方案就基本够、不想买硬件。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项</th><th>选择</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td>收音</td><td>用电脑/手机系统输入</td><td>0 元</td></tr>
+<tr><td>路由</td><td>VB-CABLE（Win）或 BlackHole 2ch（Mac）</td><td>免费</td></tr>
+<tr><td>翻译软件</td><td>讯飞同传 + 沉浸式翻译 + Buzz/MacWhisper 免费版</td><td>软件每月 ¥30–60</td></tr>
+<tr><td>显示</td><td>笔记本主屏分区</td><td>0 元</td></tr>
+<tr><td>监听</td><td>任何有线耳机</td><td>0 元</td></tr>
+<tr><td><strong>额外硬件</strong></td><td><strong>领夹麦 BOYA BY-M1（¥99）</strong></td><td>唯一推荐升级项</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>总投入</strong>：≤¥500
+<strong>核心价值</strong>：升级一根 ¥99 的领夹麦，能让你在线上讲座的现场拾音质量从“勉强能用“升级到“识别率 90%+“。</p>
+<h3 id="方案档-2稳健专业预算-30005000软耳机录音笔三件套"><a class="header" href="#方案档-2稳健专业预算-30005000软耳机录音笔三件套">方案档 2：稳健专业（预算 ¥3000–5000，软+耳机+录音笔三件套）</a></h3>
+<p><strong>适用</strong>：每周都接同传/翻译活、希望体验稳定可控、有现场+线上混合需求。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项</th><th>选择</th><th>价格</th></tr>
+</thead>
+<tbody>
+<tr><td>主力软件</td><td>讯飞同传桌面版（按时长充值，年度约 ¥600）</td><td>¥600/年</td></tr>
+<tr><td>备份软件</td><td>MacWhisper Pro €59 / Buzz 免费</td><td>¥0–500</td></tr>
+<tr><td>浏览器插件</td><td>沉浸式翻译 Pro</td><td>¥120/年</td></tr>
+<tr><td><strong>AI 翻译耳机</strong></td><td><strong>时空壶 W4 Pro 或 讯飞 iFLYBUDS Pro 3</strong></td><td>¥1700–2700</td></tr>
+<tr><td>监听</td><td>铁三角 ATH-M20x 有线监听耳机</td><td>¥600</td></tr>
+<tr><td>麦克风</td><td>BOYA BY-M1 领夹麦</td><td>¥99</td></tr>
+<tr><td>虚拟声卡</td><td>VB-CABLE / BlackHole（免费）</td><td>¥0</td></tr>
+<tr><td>第二屏</td><td>旧 iPad / 7 寸便携屏</td><td>0–¥500（看你有没有）</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>总投入</strong>：约 ¥3500–5000
+<strong>核心价值</strong>：耳机解决面对面+移动场景，软件解决线上+大型会议场景，监听耳机和领夹麦保证收音质量。这是 80% 译员的最优解。</p>
+<h3 id="方案档-3旗舰武装预算-10000软硬ar-眼镜"><a class="header" href="#方案档-3旗舰武装预算-10000软硬ar-眼镜">方案档 3：旗舰武装（预算 ¥10000+，软硬+AR 眼镜）</a></h3>
+<p><strong>适用</strong>：高频专业译员、希望 5–10 年技术领先、试用前沿设备的好奇者。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项</th><th>选择</th><th>价格</th></tr>
+</thead>
+<tbody>
+<tr><td>软件矩阵</td><td>讯飞同传 + Soniox API + 沉浸式翻译 Pro + Claude/GPT-4 翻译</td><td>¥1500–3000/年</td></tr>
+<tr><td>AI 翻译耳机</td><td>时空壶 W4 Pro</td><td>¥2699</td></tr>
+<tr><td>AI 录音笔</td><td>讯飞 SR702 星火版（讲台远距离收音）</td><td>¥2599</td></tr>
+<tr><td><strong>AI 眼镜（HUD）</strong></td><td><strong>Even Realities G2 或 Halliday Glasses</strong></td><td>¥3500–5000</td></tr>
+<tr><td>专业麦克风</td><td>罗德 Rode VideoMic Go II</td><td>¥1099</td></tr>
+<tr><td>监听</td><td>森海塞尔 HD 25</td><td>¥2200</td></tr>
+<tr><td>音频路由</td><td>Loopback（Mac）或 VoiceMeeter Banana（Win 免费）</td><td>¥0–800</td></tr>
+<tr><td>第二屏</td><td>XREAL One Pro AR 眼镜（视频串流）</td><td>¥4600</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>总投入</strong>：约 ¥15000–20000（一次性硬件）+ 年度软件订阅 ¥3000
+<strong>核心价值</strong>：你拥有一个完整的“译员战斗系统“：现场用录音笔远距离收音、面对面用翻译耳机、看字幕用 AI 眼镜（不低头）、长时间用监听耳机、备份用 AR 串流眼镜当大屏。</p>
+<hr>
+<h2 id="第四部分硬件保姆级试用流程"><a class="header" href="#第四部分硬件保姆级试用流程">第四部分：硬件保姆级试用流程</a></h2>
+<blockquote>
+<p>下面针对<strong>最常被推荐的几款</strong>给出从开箱到上手的详细步骤。其余款式逻辑类似。</p>
+</blockquote>
+<h3 id="41-时空壶-timekettle-w4-pro-试用流程"><a class="header" href="#41-时空壶-timekettle-w4-pro-试用流程">4.1 时空壶 Timekettle W4 Pro 试用流程</a></h3>
+<p><strong>官方购买地址</strong>：<a href="https://www.timekettle.com/zh-cn">https://www.timekettle.com/zh-cn</a> 或 京东、天猫旗舰店搜“时空壶 W4 Pro“</p>
+<p><strong>第一次开箱（约 30 分钟）</strong></p>
+<ol>
+<li>拆包确认配件：耳机本体（左右各一）、充电盒、Type-C 充电线、说明书</li>
+<li>取出耳机自动开机；指示灯闪烁=配对模式</li>
+<li>手机扫说明书二维码下载 <strong>Timekettle App</strong>（应用商店搜“Timekettle“也行）</li>
+<li>App 里注册账号（手机号/邮箱）</li>
+<li>App → 添加设备 → 选 W4 Pro → 蓝牙配对</li>
+<li>给账号充值或激活赠送时长（通常会送几小时翻译时长）</li>
+</ol>
+<p><strong>第一次试用（30 分钟测一遍三种翻译模式）</strong></p>
+<ol start="7">
+<li><strong>面对面同传模式</strong>（你和对方一人戴一只耳机，直接对话）：App → 选 “Face-to-Face” → 设左耳=英语、右耳=中文 → 把右耳给对面 → 开始说话</li>
+<li><strong>旁听同传模式</strong>（你戴双耳听讲台）：App → 选 “Listen &amp; Play” → 源语言选 English → 目标语言选中文 → 把手机靠近声源（距讲台 1–3 米最佳）</li>
+<li><strong>电话翻译模式</strong>（线上会议）：App → 选 “Phone Call” → 接入 Zoom/Teams → 同传开始</li>
+<li><strong>测试要点</strong>：找一段已知 YouTube 演讲视频测延迟和准确率；在嘈杂环境（咖啡厅）测拾音。</li>
+</ol>
+<p><strong>译员上场前 15 分钟检查清单</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 耳机电量 ≥ 50%</li>
+<li><input disabled="" type="checkbox"> 充电盒电量 ≥ 50%</li>
+<li><input disabled="" type="checkbox"> App 内剩余翻译时长 ≥ 讲座时长 × 2</li>
+<li><input disabled="" type="checkbox"> 蓝牙连接稳定（无断连）</li>
+<li><input disabled="" type="checkbox"> 手机网络 4G/5G/WiFi 至少一个稳定</li>
+</ul>
+<h3 id="42-科大讯飞-iflybuds-pro-3--ai-翻译耳机-试用流程"><a class="header" href="#42-科大讯飞-iflybuds-pro-3--ai-翻译耳机-试用流程">4.2 科大讯飞 iFLYBUDS Pro 3 / AI 翻译耳机 试用流程</a></h3>
+<p><strong>官方购买地址</strong>：<a href="https://www.iflyrec.com/">https://www.iflyrec.com/</a> → 硬件，或京东/天猫“科大讯飞旗舰店“</p>
+<p><strong>第一次开箱</strong></p>
+<ol>
+<li>拆包：耳机+充电盒+Type-C 线+耳塞备件</li>
+<li>手机下载 <strong>viaim</strong>（讯飞会议耳机配套 App，应用商店搜“viaim“）；新款 AI 翻译耳机用“讯飞翻译“App</li>
+<li>注册账号（推荐用讯飞统一账号，跟讯飞同传共用）</li>
+<li>蓝牙配对（取出耳机自动进入配对模式）</li>
+</ol>
+<p><strong>第一次试用</strong></p>
+<ol start="5">
+<li>进 App 主界面 → 找“同传翻译“或“会议翻译“</li>
+<li>选语言对（英→中）</li>
+<li>选场景：<strong>会议听翻译 / 面对面 / 电话翻译</strong></li>
+<li>戴上耳机，按耳柄触控键开始</li>
+<li>测试一段视频，看延迟（讯飞耳机一般 1–2 秒）</li>
+</ol>
+<p><strong>优势对比</strong>：讯飞耳机的中英术语翻译比时空壶更贴合中文习惯，会议纪要功能更强；时空壶的口音覆盖更广，海外场景更稳。</p>
+<h3 id="43-讯飞-sr702-星火版录音笔-试用流程"><a class="header" href="#43-讯飞-sr702-星火版录音笔-试用流程">4.3 讯飞 SR702 星火版录音笔 试用流程</a></h3>
+<p><strong>官方购买地址</strong>：<a href="https://www.iflyrec.com/voicepen">https://www.iflyrec.com/voicepen</a> 或京东/天猫旗舰店</p>
+<p><strong>第一次开箱</strong></p>
+<ol>
+<li>拆包：录音笔本体+Type-C 线+保护套+SIM 卡针</li>
+<li>长按电源键 3 秒开机</li>
+<li>屏幕引导设置 WiFi、登录讯飞账号</li>
+<li>系统提示更新固件（强烈建议更新到最新版，会增加新语言）</li>
+</ol>
+<p><strong>第一次试用</strong></p>
+<ol start="5">
+<li>主屏点“实时翻译“或“同声传译“</li>
+<li>选源/目标语言（英→中）</li>
+<li><strong>关键设置</strong>：选择麦克风模式
+<ul>
+<li><strong>会议模式</strong>：双麦定向，适合 3 米内</li>
+<li><strong>演讲模式</strong>：6 麦阵列，适合远距离讲台（最远 15 米）</li>
+<li><strong>采访模式</strong>：双向拾音</li>
+</ul>
+</li>
+<li>把录音笔放在桌面（演讲模式下指向讲台）</li>
+<li>屏幕实时显示原文+译文双语字幕</li>
+<li>结束后会自动生成总结，可导出为 Word</li>
+</ol>
+<p><strong>译员高阶用法</strong>：把 SR702 当“信号源“放在讲台旁，用 WiFi 把字幕同步到你坐的位置的电脑/平板上看。这相当于一个无线远场拾音器+字幕显示器。</p>
+<h3 id="44-halliday-glassesai-眼镜试用流程"><a class="header" href="#44-halliday-glassesai-眼镜试用流程">4.4 Halliday Glasses（AI 眼镜）试用流程</a></h3>
+<p><strong>官方购买地址</strong>：<a href="https://hallidayglobal.com/">https://hallidayglobal.com/</a>（仅海外发货，国内需海淘转运）</p>
+<p><strong>第一次开箱（约 60 分钟，比想象中复杂）</strong></p>
+<ol>
+<li>拆包：眼镜+控制戒指+充电线+说明书</li>
+<li>控制戒指有方向，<strong>戴反了会颠倒</strong>——找到戒指上的小黑标记，朝右手食指外侧</li>
+<li>手机下载 <strong>Halliday App</strong>（iOS / 安卓都有）</li>
+<li>注册账号（仅支持邮箱）</li>
+<li>App 引导蓝牙配对眼镜+戒指</li>
+<li><strong>关键校准</strong>：DigiWindow 在镜框右上角，需要调整鼻托和角度让你能看到右上角的小绿屏。这一步多数人需要 10–20 分钟反复调</li>
+<li>看 YouTube 上 Halliday 官方设置视频是必须的</li>
+</ol>
+<p><strong>第一次试用</strong></p>
+<ol start="8">
+<li>App → 设置翻译语言（注意：需要<strong>手动设置</strong>，不会自动检测）</li>
+<li>戴上眼镜+戒指 → 戒指上轻点切换到“Translate“模式</li>
+<li>源语言英语开始放视频，眼镜右上角出现绿色译文</li>
+<li>翻译延迟：评测显示 “a little too slow to be useful for anything other than a very basic conversation”——意思是基本对话能用，专业讲座勉强</li>
+</ol>
+<p><strong>真实评估</strong>：</p>
+<ul>
+<li>✅ 35g 重量真的接近普通眼镜，长时间戴不累</li>
+<li>✅ DigiWindow 隐私性好（别人看不到你在读什么）</li>
+<li>❌ 显示区域非常小（“smartwatch 大小“投到眼角）</li>
+<li>❌ 长时间专业同传场景<strong>不推荐</strong>作为主力，作为“应急副屏“或“提词器“使用更合适</li>
+<li>❌ 国内没有官方售后</li>
+</ul>
+<h3 id="45-boya-by-m1-领夹麦-试用流程最便宜也最有效的硬件升级"><a class="header" href="#45-boya-by-m1-领夹麦-试用流程最便宜也最有效的硬件升级">4.5 BOYA BY-M1 领夹麦 试用流程（最便宜也最有效的硬件升级）</a></h3>
+<p><strong>官方购买地址</strong>：京东/天猫搜“BOYA BY-M1“，¥99–149</p>
+<p><strong>第一次开箱</strong></p>
+<ol>
+<li>拆包：麦头+夹子+长线（约 6 米）+ 3.5mm 接头</li>
+<li><strong>重要</strong>：BY-M1 是 3.5mm 接头，不是 USB。如果你的笔记本只有耳机+麦克风一体口，需要 <strong>TRRS 转 TRS+TRS 分线</strong>（再花 ¥20）</li>
+<li>笔记本是 USB-C 接口的话，需要 <strong>USB-C 转 3.5mm 麦克风转接头</strong></li>
+</ol>
+<p><strong>第一次试用</strong></p>
+<ol start="4">
+<li>麦头夹在讲者衣领（理想状况）或自己面前桌沿</li>
+<li>系统设置 → 声音 → 输入 → 选“麦克风（外部）“</li>
+<li>录一段测试音验证音量正常</li>
+<li>翻译软件里选这个麦克风作为输入源</li>
+<li><strong>对比测试</strong>：先用电脑内置麦克风跑一段讲座视频，再用 BY-M1 跑同样的视频，比对识别准确率——你会震惊于差距</li>
+</ol>
+<h3 id="46-监听耳机铁三角-ath-m20x试用流程"><a class="header" href="#46-监听耳机铁三角-ath-m20x试用流程">4.6 监听耳机（铁三角 ATH-M20x）试用流程</a></h3>
+<p><strong>购买地址</strong>：京东/天猫搜“铁三角 ATH-M20x“，¥600</p>
+<p><strong>为什么不能用蓝牙</strong>：蓝牙耳机延迟通常 100–200ms，对译员是致命的。同传需要听原声“零延迟“，所以必须有线监听。</p>
+<p><strong>接入步骤</strong></p>
+<ol>
+<li>拆包：耳机本体+3.5mm 直插线（不用买额外配件）</li>
+<li>直接插笔记本耳机口（笔记本是 USB-C 的话需要转接头）</li>
+<li>系统输出选“主扬声器“或“内置音频“</li>
+<li>用一种“分流“配置：让原始讲者音频直接送到监听耳机（你听原声），同时复制一路给翻译软件（让它处理）</li>
+<li>Windows 下用 VoiceMeeter Banana 配置：原始输入 → A1（监听）+ B1（虚拟声卡给翻译软件）</li>
+<li>Mac 下用 Loopback 配置同上</li>
+</ol>
+<hr>
+<h2 id="第五部分典型现场配置示例"><a class="header" href="#第五部分典型现场配置示例">第五部分：典型现场配置示例</a></h2>
+<h3 id="示例-1线下讲座讲者在台上你在听众席当译员"><a class="header" href="#示例-1线下讲座讲者在台上你在听众席当译员">示例 1：线下讲座（讲者在台上，你在听众席当译员）</a></h3>
+<pre><code>讲台麦克风
+  ↓（会议方音控台）
+  ↓（3.5mm/USB 线引到你座位）
+  ↓
+  你的笔记本（USB 输入）
+  ├─→ 监听耳机（你左耳听原声）
+  └─→ VB-CABLE → 讯飞同传 → 字幕显示在 iPad（你右眼瞄）
+                          → 备份：Buzz/MacWhisper（同时跑）
+</code></pre>
+<p>如果会议方不给线，备选：</p>
+<ul>
+<li>把讯飞 SR702 录音笔放在前排“演讲模式“远距离收音 → WiFi 同步到你的电脑</li>
+</ul>
+<h3 id="示例-2线上会议zoomteams-跨国会议"><a class="header" href="#示例-2线上会议zoomteams-跨国会议">示例 2：线上会议（Zoom/Teams 跨国会议）</a></h3>
+<pre><code>Zoom 音频流
+  ↓（VB-CABLE 把系统输出引到虚拟声卡）
+  ↓
+  讯飞同传（输入选 VB-CABLE）→ 双语字幕投到第二屏
+  沉浸式翻译插件（挂在 Zoom 网页版）→ 字幕作为冗余
+  ↓
+  你戴时空壶 W4 Pro 听翻译播报（可选）
+</code></pre>
+<h3 id="示例-3一对一面对面陪同外宾来访"><a class="header" href="#示例-3一对一面对面陪同外宾来访">示例 3：一对一面对面陪同（外宾来访）</a></h3>
+<pre><code>你和外宾各戴一只时空壶 W4 Pro 耳机
+  ↓
+  W4 Pro App "Face-to-Face 模式" 处理双向翻译
+  ↓
+  手机屏幕实时显示双语字幕（备份）
+</code></pre>
+<p>不需要电脑、不需要软件、不需要线缆。<strong>这是 AI 翻译耳机最适合的场景，秒杀任何软件方案</strong>。</p>
+<hr>
+<h2 id="第六部分硬件采购优先级"><a class="header" href="#第六部分硬件采购优先级">第六部分：硬件采购优先级</a></h2>
+<p>如果你预算有限，按下面顺序加硬件，每一步都有显著收益：</p>
+<ol>
+<li><strong>¥99 — 领夹麦 BOYA BY-M1</strong>：投入产出比 NO.1</li>
+<li><strong>¥600 — 监听耳机 ATH-M20x</strong>：保护听力 + 听准原声</li>
+<li><strong>¥0 — 虚拟声卡 VB-CABLE / BlackHole</strong>：必装但免费</li>
+<li><strong>¥1700–2700 — 时空壶 W4 Pro 或讯飞翻译耳机</strong>：补全面对面+移动场景</li>
+<li><strong>¥2599 — 讯飞 SR702 录音笔</strong>：补全远距离讲台收音</li>
+<li><strong>¥3500+ — Even Realities G2 或 Halliday</strong>：未来感升级，长时间不累</li>
+<li><strong>¥4600 — XREAL One Pro AR 眼镜</strong>：作为大屏字幕的终极形态</li>
+</ol>
+<p>每加一项都让你的能力边界扩展一截，而且<strong>前面的项目投入不浪费</strong>——它们只升级特定环节。</p>
+<hr>
+<h2 id="第七部分硬件采购避坑清单"><a class="header" href="#第七部分硬件采购避坑清单">第七部分：硬件采购避坑清单</a></h2>
+<ol>
+<li><strong>别买“小品牌网红翻译机“</strong>：除了讯飞、时空壶、华为、有道，其他大多是公模套壳+第三方翻译 API，质量差，售后差。</li>
+<li><strong>耳机蓝牙延迟很重要</strong>：买翻译耳机看清楚是不是 LE Audio、是不是 LC3 编码，否则延迟可能会突破 300ms。</li>
+<li><strong>AI 眼镜不要买众筹/早鸟</strong>：等正式发售评测出来再下手，避免变板砖。Halliday 第一批就有大量延期发货案例。</li>
+<li><strong>跨境购买 AI 眼镜要慎重</strong>：国内大部分 AI 眼镜没有海外版，反过来 Halliday/Even Realities 没有国内官方售后，坏了只能海运维修。</li>
+<li><strong>录音笔要看是否支持本地离线翻译</strong>：纯云端翻译机在境外或网络差的环境会废掉。讯飞 SR702、时空壶 W4 Pro 都有离线包。</li>
+<li><strong>监听耳机别买“游戏耳机“</strong>：游戏耳机做了大量人声渲染，对监听原声是负优化。一定要买“录音监听级“的型号。</li>
+<li><strong>领夹麦的接头要确认</strong>：3.5mm 有 TRRS（4 段，含麦）和 TRS（3 段，仅音频）两种。买之前确认你的电脑/录音设备接口类型。</li>
+</ol>
+<hr>
+<h2 id="第八部分试用顺序建议4-个周末循序渐进"><a class="header" href="#第八部分试用顺序建议4-个周末循序渐进">第八部分：试用顺序建议（4 个周末，循序渐进）</a></h2>
+<p><strong>第 1 周末：纯软件 + 领夹麦</strong>（投入 ¥99）</p>
+<ul>
+<li>装好软件三件套（讯飞同传+沉浸式翻译+Buzz/MacWhisper）</li>
+<li>装领夹麦</li>
+<li>用 YouTube 演讲视频做基线测试，记录准确率和延迟</li>
+</ul>
+<p><strong>第 2 周末：监听耳机 + 路由配置</strong>（投入 ¥600）</p>
+<ul>
+<li>接入监听耳机</li>
+<li>配 VoiceMeeter Banana / Loopback</li>
+<li>跑一次模拟讲座（找朋友念稿子），完整跑通“听原声+看字幕“双轨</li>
+</ul>
+<p><strong>第 3 周末：AI 翻译耳机</strong>（投入 ¥1700–2700）</p>
+<ul>
+<li>买时空壶 W4 Pro 或讯飞耳机</li>
+<li>试三种模式：面对面、旁听、电话</li>
+<li>对比软件方案的差异和优势</li>
+</ul>
+<p><strong>第 4 周末（可选）：录音笔或 AI 眼镜</strong></p>
+<ul>
+<li>视预算和需求决定</li>
+<li>录音笔（远距离讲台收音）和眼镜（不低头看字幕）选其一先入</li>
+</ul>
+<hr>
+<h2 id="总结一张选择决策图"><a class="header" href="#总结一张选择决策图">总结：一张选择决策图</a></h2>
+<pre><code>你的主要场景是？
+├─ 线上会议为主 → 软件方案（讯飞+沉浸式+Buzz）+ 监听耳机就够
+├─ 一对一面对面陪同 → AI 翻译耳机（时空壶 W4 Pro）+ 手机
+├─ 大型讲座现场 → 录音笔（讯飞 SR702）+ 笔记本+监听耳机
+├─ 站立讲台旁同传 → 想试 AI 眼镜（Halliday/Even G2，不低头）+ 翻译耳机
+└─ 全场景都做 → 旗舰档方案（耳机+录音笔+眼镜+电脑外设）
+</code></pre>
+<p>记住：<strong>硬件不是越贵越好，是越匹配场景越好</strong>。¥3000 的时空壶在面对面场景吊打 ¥10000 的 AI 眼镜；但在“站着同传 1.5 小时“的场景里，AI 眼镜可能让你赢回十年视力。</p>
+<hr>
+<h2 id="附录本指南涉及的硬件官方链接"><a class="header" href="#附录本指南涉及的硬件官方链接">附录：本指南涉及的硬件官方链接</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>硬件</th><th>官方/旗舰链接</th></tr>
+</thead>
+<tbody>
+<tr><td>时空壶 W4 Pro / W4</td><td><a href="https://www.timekettle.com/zh-cn">https://www.timekettle.com/zh-cn</a></td></tr>
+<tr><td>讯飞 iFLYBUDS / AI 翻译耳机</td><td><a href="https://www.iflybuds.com/">https://www.iflybuds.com/</a> 或讯飞官网</td></tr>
+<tr><td>讯飞 SR702 录音笔</td><td><a href="https://www.iflyrec.com/voicepen">https://www.iflyrec.com/voicepen</a></td></tr>
+<tr><td>讯飞双屏翻译机</td><td><a href="https://www.iflyrec.com/translator">https://www.iflyrec.com/translator</a></td></tr>
+<tr><td>华为 FreeBuds Pro 4</td><td><a href="https://consumer.huawei.com/cn/audio/">https://consumer.huawei.com/cn/audio/</a></td></tr>
+<tr><td>声阔 SoundCore</td><td><a href="https://www.soundcore.com/">https://www.soundcore.com/</a></td></tr>
+<tr><td>Halliday Glasses</td><td><a href="https://hallidayglobal.com/">https://hallidayglobal.com/</a></td></tr>
+<tr><td>Even Realities G1/G2</td><td><a href="https://www.evenrealities.com/">https://www.evenrealities.com/</a></td></tr>
+<tr><td>Rokid Glasses</td><td><a href="https://www.rokid.com/">https://www.rokid.com/</a></td></tr>
+<tr><td>雷鸟 RayNeo</td><td><a href="https://www.rayneo.com/">https://www.rayneo.com/</a></td></tr>
+<tr><td>小米 AI 眼镜</td><td><a href="https://www.mi.com/">https://www.mi.com/</a></td></tr>
+<tr><td>亮亮视野 Leion</td><td><a href="https://www.llvision.com/">https://www.llvision.com/</a></td></tr>
+<tr><td>INMO 眼镜</td><td><a href="https://www.inmoglass.com/">https://www.inmoglass.com/</a></td></tr>
+<tr><td>XREAL One Pro</td><td><a href="https://www.xreal.com/">https://www.xreal.com/</a></td></tr>
+<tr><td>BOYA BY-M1（领夹麦）</td><td>京东/天猫 BOYA 旗舰店</td></tr>
+<tr><td>罗德 Rode 麦克风</td><td><a href="https://rode.com/zh-cn">https://rode.com/zh-cn</a></td></tr>
+<tr><td>铁三角 ATH-M 系列</td><td><a href="https://www.audio-technica.com.cn/">https://www.audio-technica.com.cn/</a></td></tr>
+<tr><td>森海塞尔 HD 25</td><td><a href="https://www.sennheiser.com/zh-cn/">https://www.sennheiser.com/zh-cn/</a></td></tr>
+<tr><td>VB-CABLE</td><td><a href="https://vb-audio.com/Cable/">https://vb-audio.com/Cable/</a></td></tr>
+<tr><td>BlackHole 2ch</td><td><a href="https://existential.audio/blackhole/">https://existential.audio/blackhole/</a></td></tr>
+<tr><td>Loopback (Mac)</td><td><a href="https://rogueamoeba.com/loopback/">https://rogueamoeba.com/loopback/</a></td></tr>
+<tr><td>VoiceMeeter Banana</td><td><a href="https://vb-audio.com/Voicemeeter/banana.htm">https://vb-audio.com/Voicemeeter/banana.htm</a></td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<blockquote>
+<p>试用过程中遇到任何问题（蓝牙不识别、虚拟声卡冲突、AR 眼镜显示区找不准、跨境收货卡关等等），把具体情况发我，可以一对一帮你诊断。</p>
+</blockquote>
+<hr>
+<h2 id="g2-g4-软硬一体方案选型与试用攻略"><a class="header" href="#g2-g4-软硬一体方案选型与试用攻略">G.2-G.4 软硬一体方案选型与试用攻略</a></h2>
+<blockquote>
+<p>收录自 <code>raw/raw_0428.md</code>,包含「选型观点1」「选型观点2」「试用攻略观点1」「试用攻略观点2」四份独立调研报告</p>
+</blockquote>
+<h1 id="软硬一体方案选型观点1"><a class="header" href="#软硬一体方案选型观点1">软硬一体方案，选型，观点1</a></h1>
+<p>让我先调研一下 2026 年的 AI 同传硬件最新情况，再给你完整方案。很重要的补充。但在推荐硬件之前，必须先纠正一个普遍误解，否则你会买到错的东西。</p>
+<p>资料够了。现在我把硬件维度全面整合进选型方案，做成一份完整的“软硬一体“指南。完整指南已经备好，里面把硬件链路、四大类设备、三档预算方案、6 件关键硬件的保姆级试用流程、3 种典型现场配置图、采购避坑清单全部覆盖了。</p>
+<p>下面我把<strong>最该先理解的 3 个观点</strong>点给你，这是文档之外、想先建立的“决策大脑“：</p>
+<h2 id="1-同传辅助是一条信号链不是一个软件"><a class="header" href="#1-同传辅助是一条信号链不是一个软件">1. 同传辅助是一条信号链，不是一个软件</a></h2>
+<p>讲者声音 → 收音 → 接口 → 软件 → 显示/听音 → 你</p>
+<p>链路上<strong>最容易被忽视、却最容易升级的环节是收音端和路由端</strong>。一个 ¥99 的领夹麦能把识别率从 70% 拉到 90%——这个杠杆比换一个 ¥3000 的翻译软件订阅大得多。</p>
+<p>很多人花大钱买软件、买耳机、买眼镜，却用电脑内置麦克风收音，等于穿西装配草鞋。<strong>先把链路打通，再考虑奢侈品</strong>。</p>
+<h2 id="2-三类硬件各有最适合的杀手场景不要混用"><a class="header" href="#2-三类硬件各有最适合的杀手场景不要混用">2. 三类硬件各有最适合的“杀手场景“，不要混用</a></h2>
+<ul>
+<li><strong>AI 翻译耳机（时空壶/讯飞）</strong>：面对面、移动、一对一陪同 —— 不可替代</li>
+<li><strong>AI 录音笔（讯飞 SR702）</strong>：大讲座现场远距离收讲台 —— 不可替代</li>
+<li><strong>AI 眼镜（Halliday/Even G2）</strong>：站立讲台旁、不能低头看字幕 —— 不可替代</li>
+</ul>
+<p>千万<strong>不要试图用一种硬件覆盖所有场景</strong>。耳机不擅长远距离收音，录音笔不能戴着走，眼镜延迟比电脑高。<strong>让每个硬件做它最擅长的事</strong>。</p>
+<h2 id="3-ai-眼镜目前还不能当主力看清楚再下手"><a class="header" href="#3-ai-眼镜目前还不能当主力看清楚再下手">3. AI 眼镜目前还不能当主力，看清楚再下手</a></h2>
+<p>我特地查了 Halliday 的多家深度评测——它的翻译延迟“勉强能用于基本对话，专业讲座吃力“，“a little too slow to be useful for anything other than a very basic conversation”。35g 的轻盈是真的，“35g – around 15g lighter than Meta’s smart glasses”，但“the field of view was narrow and a bit finicky to find that sweet spot“。</p>
+<p><strong>结论</strong>：如果你做职业同传，<strong>2026 年现在 AI 眼镜还不能替代电脑+耳机做主力</strong>。可以买来当“提词器副屏“或试用前沿，但不要 all in。</p>
+<hr>
+<h2 id="给你的具体行动建议"><a class="header" href="#给你的具体行动建议">给你的具体行动建议</a></h2>
+<p>按你之前说的“Mac+Win 都有、线上线下都有、口音/延迟/简单都在意“，我推荐你按下面顺序走：</p>
+<p><strong>这周末（投入 ¥99）</strong>：装好上一份指南里的软件三件套，再花 ¥99 买根 BOYA BY-M1 领夹麦。<strong>这一步会颠覆你对识别准确率的认知</strong>。</p>
+<p><strong>下个月（投入 ¥600）</strong>：加一副铁三角 ATH-M20x 监听耳机，配好 VoiceMeeter Banana（Win）和 BlackHole（Mac），把“听原声+看字幕“双轨配置跑通。</p>
+<p><strong>3 个月后（投入 ¥1700–2700）</strong>：买一副时空壶 W4 Pro 或讯飞 iFLYBUDS Pro 3。这个时候你已经清楚自己 80% 的场景是什么，能精准选型。</p>
+<p><strong>半年后（视情况）</strong>：如果有大讲座现场需求，加讯飞 SR702；如果想试未来形态，等 Even Realities G2 在国内有官方代理后再下手 Halliday/Even。</p>
+<hr>
+<p>如果你想我针对<strong>某一个具体设备</strong>做更深的“实测对比“或者“展开试用流程的某个环节“（比如 VoiceMeeter Banana 怎么配双路输出、Halliday 国内怎么海淘转运、SR702 怎么和电脑联动），需要另外针对性的调研。</p>
+<h2 id="关键认知你跟ai-翻译硬件的目标用户不一样"><a class="header" href="#关键认知你跟ai-翻译硬件的目标用户不一样">关键认知：你跟“AI 翻译硬件“的目标用户不一样</a></h2>
+<p>市面上 99% 的“AI 翻译耳机/眼镜“——Timekettle W4、Pixel Buds、Halliday——都是给<strong>两个不懂彼此语言的普通人对话</strong>用的。它们的核心场景是“你说中文，对方听到英文；对方说英文，你听到中文“。</p>
+<p>**但你是专业译员，你的任务是输出译文给观众。**这意味着：</p>
+<ul>
+<li>你<strong>不需要</strong>耳机里出译文（你自己负责译）</li>
+<li>你<strong>最需要</strong>的是<strong>眼前看到识别正确的原文 + 参考译文</strong>作为听辨备份</li>
+<li>你<strong>绝不能</strong>让 AI 翻译声音盖过讲者声音（监听必须干净）</li>
+</ul>
+<p>所以对你而言，硬件选型逻辑完全不同：耳机不是为了“听译文“，而是为了“听清原文“；屏幕不是为了“显示给别人看“，而是为了“自己瞄一眼“。</p>
+<p>下面我把硬件分成 4 大类，每类讲清楚“译员该买什么、不该买什么“。</p>
+<hr>
+<h2 id="硬件分类与选型4-大类"><a class="header" href="#硬件分类与选型4-大类">硬件分类与选型（4 大类）</a></h2>
+<h3 id="第一类监听耳机最重要所有同传必备"><a class="header" href="#第一类监听耳机最重要所有同传必备">第一类：监听耳机（最重要，所有同传必备）</a></h3>
+<p><strong>功能定位</strong>：让你听清讲者的原始声音，没有任何 AI 干扰。</p>
+<p><strong>译员的特殊需求</strong>：</p>
+<ul>
+<li><strong>半入耳/单耳设计</strong>：很多译员只戴一只耳朵，留一只听自己的声音做监听</li>
+<li><strong>隔音但不能完全降噪</strong>：完全降噪你听不到自己说话音量</li>
+<li><strong>有线优先</strong>：蓝牙有不可控延迟，正式场合不能用</li>
+</ul>
+<p><strong>推荐</strong>：</p>
+<ul>
+<li><strong>铁三角 ATH-M40x / M50x</strong>（约 ¥800–1500）—— 同传译员行业老黄牛，封闭式监听耳机</li>
+<li><strong>森海塞尔 HD 280 Pro</strong>（约 ¥1000）—— 同传箱里最常见</li>
+<li><strong>Sony MDR-7506</strong>（约 ¥800）—— 影视和同传通用</li>
+<li>现场应急：<strong>苹果 EarPods 有线版</strong>（¥150）也能用，关键是有线</li>
+</ul>
+<p><strong>不推荐</strong>：所有 ANC 主动降噪耳机（AirPods Pro、Sony WH-1000XM5）—— 算法会处理音频导致延迟，且降噪有“潮汐感“会让你疲劳。</p>
+<h3 id="第二类麦克风你输出译文用"><a class="header" href="#第二类麦克风你输出译文用">第二类：麦克风（你输出译文用）</a></h3>
+<p><strong>功能定位</strong>：把你的译文清晰送到会场扩音/会议软件。</p>
+<p><strong>推荐</strong>：</p>
+<ul>
+<li><strong>罗德 Rode Wireless GO II</strong>（约 ¥2500）—— 无线领夹麦，移动场景之王</li>
+<li><strong>舒尔 Shure MV7+</strong>（约 ¥2000）—— USB+XLR 双接口，台式</li>
+<li><strong>Blue Yeti</strong>（约 ¥800）—— 入门 USB 麦</li>
+<li>应急：会议室有的话，直接用会场麦</li>
+</ul>
+<h3 id="第三类ai-字幕显示设备你的提词器"><a class="header" href="#第三类ai-字幕显示设备你的提词器">第三类：AI 字幕显示设备（你的“提词器“）</a></h3>
+<p><strong>功能定位</strong>：把翻译软件的双语字幕展示到你眼前，不挡 PPT、不被人看到。</p>
+<h4 id="选项-a手机平板--立架最简单强烈推荐先用这个"><a class="header" href="#选项-a手机平板--立架最简单强烈推荐先用这个">选项 A：手机/平板 + 立架（最简单，强烈推荐先用这个）</a></h4>
+<ul>
+<li>一部 <strong>iPad mini</strong>（约 ¥4000）或 <strong>二手 iPad</strong>（¥1500）横放</li>
+<li>立架：<strong>罗技 K-380 立架</strong> 或 <strong>桌面金属立架</strong>（¥30–100）</li>
+<li>在 iPad 上跑沉浸式翻译/讯飞同传 App 看双语字幕</li>
+<li><strong>优势</strong>：便宜、皮实、电池久、不会引起 IT 部门怀疑</li>
+<li><strong>不足</strong>：要低头看</li>
+</ul>
+<h4 id="选项-bai-眼镜最酷但-2026-年还不完全成熟"><a class="header" href="#选项-bai-眼镜最酷但-2026-年还不完全成熟">选项 B：AI 眼镜（最酷，但 2026 年还不完全成熟）</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>产品</th><th>价格</th><th>是否有显示</th><th>适不适合译员</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Halliday DigiWindow</strong></td><td>$489（约 ¥3500）</td><td>“3.5 英寸隐形显示，40 多种语言实时翻译，35 克轻量化”</td><td>✅ <strong>强烈推荐</strong>，把字幕投在你眼前，对方看不到</td></tr>
+<tr><td><strong>VITURE Luma XR</strong></td><td>$499 起</td><td>有大屏 AR</td><td>适合静坐场景，移动不便</td></tr>
+<tr><td><strong>Solos AirGo 3</strong></td><td>$249</td><td><strong>无显示，只有音频</strong></td><td>❌ 译员买它没意义</td></tr>
+<tr><td><strong>Meta Ray-Ban</strong></td><td>$299 起</td><td>无显示</td><td>❌ 同上</td></tr>
+<tr><td><strong>Ray-Ban Display</strong>（Meta，2025 末发布）</td><td>$799</td><td>单眼显示</td><td>可观望，软件生态还在建</td></tr>
+</tbody>
+</table>
+</div>
+<blockquote>
+<p><strong>重要提醒</strong>：<strong>Halliday 是目前唯一一款“在你眼前显示字幕、又像普通眼镜“的产品</strong>。“重 28.5 克，电池 12 小时，包括免费配镜，黑色和玳瑁色”。它就是为“提词、字幕、翻译“这种场景设计的，跟你的需求高度吻合。</p>
+</blockquote>
+<blockquote>
+<p>但 <strong>2026 年初的成熟度提示</strong>：Halliday 是创业公司产品（CES 2025 发布、2025 Q1 开始发货），中文支持目前以转写为主，长时高强度使用稳定性还在被市场验证。<strong>我的建议是先用方案 A（iPad 立架）跑半年，验证你的工作流没问题之后，再考虑升级到 Halliday 这种眼镜。</strong></p>
+</blockquote>
+<h4 id="选项-c第二屏笔记本平板"><a class="header" href="#选项-c第二屏笔记本平板">选项 C：第二屏笔记本/平板</a></h4>
+<p>最便宜：拿你的旧手机/旧平板就行。我前一份指南里讲过的“双屏“思路。</p>
+<h3 id="第四类音频路由硬件让翻译软件听到讲者"><a class="header" href="#第四类音频路由硬件让翻译软件听到讲者">第四类：音频路由硬件（让翻译软件听到讲者）</a></h3>
+<p><strong>功能定位</strong>：解决“翻译软件听不到电脑里播放的会议声音“这个最大坑。</p>
+<h4 id="软件方案免费前面讲过"><a class="header" href="#软件方案免费前面讲过">软件方案（免费，前面讲过）</a></h4>
+<ul>
+<li>Win：VB-CABLE 或立体声混音</li>
+<li>Mac：BlackHole 2ch</li>
+</ul>
+<h4 id="硬件方案更稳定约-3001500"><a class="header" href="#硬件方案更稳定约-3001500">硬件方案（更稳定，约 ¥300–1500）</a></h4>
+<ul>
+<li><strong>USB 声卡（Behringer UCA222）</strong>（¥200）—— 最便宜的有线音频环回方案</li>
+<li><strong>Loopback 软件</strong>（Mac，$110）—— 付费但配置极方便</li>
+<li><strong>专业 USB 音频接口（Focusrite Scarlett Solo）</strong>（¥1200）—— 有麦克风又有线性输入，一台搞定输入输出</li>
+<li><strong>小型混音台（Yamaha MG06）</strong>（¥1500）—— 现场场景多时最稳</li>
+</ul>
+<hr>
+<h2 id="三档预算的软硬一体方案"><a class="header" href="#三档预算的软硬一体方案">三档预算的“软硬一体“方案</a></h2>
+<h3 id="入门档总投入-0500立即可上手"><a class="header" href="#入门档总投入-0500立即可上手">入门档（总投入 ¥0–500，立即可上手）</a></h3>
+<p><strong>适合</strong>：先验证工作流是否成立，不想花钱。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>选择</th><th>备注</th></tr>
+</thead>
+<tbody>
+<tr><td>字幕显示</td><td>手机或现有平板横放</td><td>桌面立个手机支架就行</td></tr>
+<tr><td>监听耳机</td><td>现有的有线耳机</td><td>苹果 EarPods 也凑合</td></tr>
+<tr><td>麦克风</td><td>笔记本内置麦或耳机麦</td><td>应付小型场合</td></tr>
+<tr><td>音频路由</td><td>系统自带“立体声混音“/BlackHole</td><td>免费</td></tr>
+<tr><td>软件</td><td>讯飞同传 + 沉浸式翻译 + Buzz/MacWhisper</td><td>全部免费起步</td></tr>
+</tbody>
+</table>
+</div>
+<h1 id="软硬一体方案选型观点2"><a class="header" href="#软硬一体方案选型观点2">软硬一体方案，选型，观点2</a></h1>
+<p>下面这版是把<strong>软件 + 硬件 + 可穿戴设备 + 现场音频链路</strong>放在一起考虑的“小白选型方案”和“保姆级试用方案”。</p>
+<p>先给你核心结论：</p>
+<p><strong>讲座同传辅助的最佳软硬件组合，不是 AI 耳机或 AI 眼镜单独解决，而是：清晰收音设备 + 电脑端实时转写翻译软件 + 可选的耳机/眼镜显示或监听设备。</strong></p>
+<p>AI 翻译耳机更适合<strong>一对一交流</strong>；AI 眼镜更适合<strong>把字幕投到眼前</strong>；会议录音器和无线麦克风更适合<strong>提高音频质量</strong>。而你的场景最怕的是：讲者有口音、现场混响、音箱声音糊、离讲者远。解决这些问题，优先级是：</p>
+<p><strong>音频清晰度 ＞ 软件翻译质量 ＞ 显示方式 ＞ 可穿戴酷不酷。</strong></p>
+<hr>
+<h1 id="一软硬一体小白选型总方案"><a class="header" href="#一软硬一体小白选型总方案">一、软硬一体小白选型总方案</a></h1>
+<h2 id="方案-a最推荐个人译员电脑辅助方案"><a class="header" href="#方案-a最推荐个人译员电脑辅助方案">方案 A：最推荐，个人译员电脑辅助方案</a></h2>
+<p>适合：你在电脑前做同传，看屏幕辅助，追求稳定。</p>
+<p><strong>硬件：</strong></p>
+<ol>
+<li>笔记本电脑，建议 MacBook M 系列或 Windows 高性能本。</li>
+<li>有线监听耳机，优先于蓝牙耳机。</li>
+<li>外接 USB 麦克风或无线麦克风。</li>
+<li>可选：Plaud Note / NotePin 做会后备份记录。</li>
+<li>可选：手机或平板作为第二屏。</li>
+</ol>
+<p><strong>软件：</strong></p>
+<ol>
+<li>主力：JotMe 或 Akkadu。</li>
+<li>中文备份：讯飞同传。</li>
+<li>系统兜底：Windows Live Captions。</li>
+<li>会后复盘：Buzz / Plaud / 讯飞听见。</li>
+</ol>
+<p><strong>为什么这是最稳的？</strong></p>
+<p>因为你可以同时看到英文原文和中文译文，延迟也比耳机“听译音频”更可控。JotMe 和 Akkadu 这类桌面工具适合捕获电脑音频并输出字幕；讯飞同传适合中文/中英场景；Windows Live Captions 适合免费兜底。</p>
+<p><strong>推荐度：★★★★★</strong></p>
+<hr>
+<h2 id="方案-b正式线下讲座方案"><a class="header" href="#方案-b正式线下讲座方案">方案 B：正式线下讲座方案</a></h2>
+<p>适合：你在现场做讲座同传，讲者在台上，声音通过音响系统放出来。</p>
+<p><strong>硬件：</strong></p>
+<ol>
+<li>笔记本电脑。</li>
+<li>有线监听耳机。</li>
+<li>USB 声卡 / USB 音频采集器。</li>
+<li>从会场调音台拿一路音频输出。</li>
+<li>备用无线麦克风或录音笔。</li>
+<li>手机热点备用。</li>
+<li>可选：Plaud Note Pro / iFLYTEK 录音设备做备份。</li>
+</ol>
+<p><strong>软件：</strong></p>
+<ol>
+<li>活动级主力：KUDO 或 Wordly。</li>
+<li>个人字幕备份：JotMe 或 Akkadu。</li>
+<li>中文备份：讯飞同传。</li>
+</ol>
+<p><strong>最重要的一点：</strong></p>
+<p>如果你能从会场调音台拿到讲者麦克风的干净音频，识别准确率会明显高于“电脑麦克风听现场音箱”。正式讲座一定要优先争取这一路音频。</p>
+<p><strong>推荐度：★★★★★</strong></p>
+<hr>
+<h2 id="方案-c小白低预算方案"><a class="header" href="#方案-c小白低预算方案">方案 C：小白低预算方案</a></h2>
+<p>适合：预算有限，但想先体验。</p>
+<p><strong>硬件：</strong></p>
+<ol>
+<li>现有电脑。</li>
+<li>普通有线耳机。</li>
+<li>手机备用录音。</li>
+<li>可选：几十到几百元的 USB 麦克风。</li>
+</ol>
+<p><strong>软件：</strong></p>
+<ol>
+<li>Windows Live Captions。</li>
+<li>JotMe / Akkadu 免费额度。</li>
+<li>讯飞同传每日免费额度。</li>
+<li>Buzz 本地转写。</li>
+</ol>
+<p><strong>推荐度：★★★☆☆</strong></p>
+<p>可以练习和试水，但正式讲座不建议只靠它。</p>
+<hr>
+<h2 id="方案-d可穿戴字幕方案ai-眼镜路线"><a class="header" href="#方案-d可穿戴字幕方案ai-眼镜路线">方案 D：可穿戴字幕方案，AI 眼镜路线</a></h2>
+<p>适合：你不想一直低头看电脑，希望字幕出现在眼前。</p>
+<p><strong>硬件：</strong></p>
+<ol>
+<li>Even Realities G1 / G2 这类带显示的智能眼镜。</li>
+<li>手机。</li>
+<li>蓝牙耳机或有线监听耳机。</li>
+<li>电脑端软件作为备份。</li>
+</ol>
+<p><strong>软件：</strong></p>
+<ol>
+<li>眼镜自带翻译/字幕功能。</li>
+<li>手机 App。</li>
+<li>电脑端 JotMe / Akkadu / 讯飞同传作为主备份。</li>
+</ol>
+<p>Even Realities G1 的定位是带抬头显示的智能眼镜，可显示通知、导航、翻译、AI 辅助等；但评测也指出它不少功能依赖手机，翻译潜力大但仍有局限。(<a href="https://www.engadget.com/wearables/even-realities-g1-review-limited-but-effective-smart-glasses-140059586.html?utm_source=chatgpt.com">Engadget</a>)</p>
+<p><strong>推荐度：★★★☆☆</strong></p>
+<p>适合辅助显示，不建议作为正式讲座唯一方案。</p>
+<hr>
+<h2 id="方案-eai-翻译耳机路线"><a class="header" href="#方案-eai-翻译耳机路线">方案 E：AI 翻译耳机路线</a></h2>
+<p>适合：一对一交流、会后问答、嘉宾沟通、商务洽谈。</p>
+<p><strong>硬件：</strong></p>
+<ol>
+<li>Timekettle W4 Pro / W4 / WT2 Edge / M3。</li>
+<li>iFLYTEK AI Translation Earbuds。</li>
+<li>手机 App。</li>
+<li>备用普通耳机。</li>
+</ol>
+<p>Timekettle W4 Pro 官方说明有 One-on-One、Listen &amp; Play、Media Translation 三种模式；W4 Pro 支持多语言和多口音，偏商务/交流场景。(<a href="https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds-2026?utm_source=chatgpt.com">Timekettle</a>) iFLYTEK AI Translation Earbuds 官方说明支持一对一实时翻译，每人戴一只耳机，系统自动识别说话人，并宣传最快 0.2 秒响应。(<a href="https://www.iflytek.com/en/products/ai-wearables/ai-translation-earbuds.html?utm_source=chatgpt.com">iflytek.com</a>)</p>
+<p><strong>但注意：</strong></p>
+<p>AI 翻译耳机多数更适合<strong>近距离对话</strong>，不适合你坐在台下听远处讲者。讲座场景里，讲者不会戴你的耳机，耳机麦克风也未必能清楚收台上声音。</p>
+<p><strong>推荐度：★★★☆☆</strong></p>
+<p>适合买来处理嘉宾沟通和会后交流，不建议作为讲座同传主力。</p>
+<hr>
+<h1 id="二硬件产品推荐"><a class="header" href="#二硬件产品推荐">二、硬件产品推荐</a></h1>
+<h2 id="1-ai-翻译耳机--眼镜类"><a class="header" href="#1-ai-翻译耳机--眼镜类">1. AI 翻译耳机 / 眼镜类</a></h2>
+<h3 id="timekettle-w4-pro-ai-interpreter-earbuds"><a class="header" href="#timekettle-w4-pro-ai-interpreter-earbuds">[Timekettle W4 Pro AI Interpreter Earbuds]</a></h3>
+<h3 id="httpswwwtimekettlecoproductsw4-pro-ai-interpreter-earbuds-2026variant50185754378471utm_sourcechatgptcom"><a class="header" href="#httpswwwtimekettlecoproductsw4-pro-ai-interpreter-earbuds-2026variant50185754378471utm_sourcechatgptcom">(https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds-2026?variant=50185754378471&amp;utm_source=chatgpt.com)</a></h3>
+<h4 id="商务一对一"><a class="header" href="#商务一对一">商务一对一</a></h4>
+<p><em>$449.00</em></p>
+<h3 id="timekettle-wt2-edge-real-time-translator-earbuds"><a class="header" href="#timekettle-wt2-edge-real-time-translator-earbuds">[Timekettle WT2 Edge Real-Time Translator Earbuds]</a></h3>
+<h3 id="httpswwwwalmartcomiptimekettle-wt2-edge-real-time-translator-earbuds-ai-two-way-simultaneous-language-earbuds-40-languages-93-accent-bundle-accessories20091254661wmlspartnerwlpaselectedsellerid103083065utm_sourcechatgptcom"><a class="header" href="#httpswwwwalmartcomiptimekettle-wt2-edge-real-time-translator-earbuds-ai-two-way-simultaneous-language-earbuds-40-languages-93-accent-bundle-accessories20091254661wmlspartnerwlpaselectedsellerid103083065utm_sourcechatgptcom">(https://www.walmart.com/ip/Timekettle-WT2-Edge-Real-Time-Translator-Earbuds-AI-Two-Way-Simultaneous-Language-Earbuds-40-Languages-93-Accent-Bundle-Accessories/20091254661?wmlspartner=wlpa&amp;selectedSellerId=103083065&amp;utm_source=chatgpt.com)</a></h3>
+<h4 id="成熟双耳方案"><a class="header" href="#成熟双耳方案">成熟双耳方案</a></h4>
+<p><em>$309.00</em></p>
+<h3 id="timekettle-m3-translation-earbuds"><a class="header" href="#timekettle-m3-translation-earbuds">[Timekettle M3 Translation Earbuds]</a></h3>
+<h3 id="httpswwwtimekettlecoproductsm3-travel-translator-earbudsvariant44126384783591utm_sourcechatgptcom"><a class="header" href="#httpswwwtimekettlecoproductsm3-travel-translator-earbudsvariant44126384783591utm_sourcechatgptcom">(https://www.timekettle.co/products/m3-travel-translator-earbuds?variant=44126384783591&amp;utm_source=chatgpt.com)</a></h3>
+<h4 id="入门便宜"><a class="header" href="#入门便宜">入门便宜</a></h4>
+<p><em>$104.99</em></p>
+<h3 id="timekettle-x1-ai-interpreter-hub"><a class="header" href="#timekettle-x1-ai-interpreter-hub">[Timekettle X1 AI Interpreter Hub]</a></h3>
+<h3 id="httpswwwtimekettlecoproductsx1-ai-interpreter-hubutm_sourcechatgptcom"><a class="header" href="#httpswwwtimekettlecoproductsx1-ai-interpreter-hubutm_sourcechatgptcom">(https://www.timekettle.co/products/x1-ai-interpreter-hub?utm_source=chatgpt.com)</a></h3>
+<h4 id="多人会议枢纽"><a class="header" href="#多人会议枢纽">多人会议枢纽</a></h4>
+<p><em>$699.99</em></p>
+<h3 id="even-realities-g1-smart-glasses"><a class="header" href="#even-realities-g1-smart-glasses">[Even Realities G1 Smart Glasses]</a></h3>
+<h3 id="httpswwwevenrealitiescomg1utm_sourcechatgptcom"><a class="header" href="#httpswwwevenrealitiescomg1utm_sourcechatgptcom">(https://www.evenrealities.com/g1?utm_source=chatgpt.com)</a></h3>
+<h4 id="眼前字幕"><a class="header" href="#眼前字幕">眼前字幕</a></h4>
+<p><em>$499.00</em></p>
+<h3 id="怎么选"><a class="header" href="#怎么选">怎么选？</a></h3>
+<p><strong>Timekettle W4 Pro</strong>
+适合商务一对一、洽谈、跨语言沟通。它的重点是双人自然对话，不是台下远距离听讲座。SoundGuys 2026 年榜单把 Timekettle W4 Pro 评为最佳整体翻译耳机，并强调 One-on-One Mode 的自然对话体验。(<a href="https://www.soundguys.com/best-translation-earbuds-2-152438/?utm_source=chatgpt.com">soundguys.com</a>)</p>
+<p><strong>Timekettle WT2 Edge</strong>
+适合一对一戴耳机互译，价格比 W4 Pro 通常低一些。它更像成熟的翻译耳机方案，适合小白体验“每人一只耳机”的翻译流程。</p>
+<p><strong>Timekettle M3</strong>
+适合预算有限、想入门体验翻译耳机的人。它也可以当普通蓝牙耳机用，但专业同传辅助能力不要期待太高。</p>
+<p><strong>Timekettle X1 AI Interpreter Hub</strong>
+适合多人会议或小型圆桌交流。它不是最便宜，但比普通耳机更偏“会议翻译硬件”。</p>
+<p><strong>Even Realities G1 / G2</strong>
+适合你想把字幕显示在眼前，减少低头看屏幕。Wired 对 G1 的评测提到它有小型抬头显示，可用于实时翻译、导航、AI 助手和提词器，但也指出翻译更适合一对一且还需优化。(<a href="https://www.wired.com/review/review-even-realities-g1-smart-glasses?utm_source=chatgpt.com">WIRED</a>)</p>
+<hr>
+<h2 id="2-录音拾音麦克风类"><a class="header" href="#2-录音拾音麦克风类">2. 录音、拾音、麦克风类</a></h2>
+<p>这类设备对你的场景反而更重要，因为它们决定软件听到的声音是否清楚。</p>
+<h3 id="plaud-notepin-ai-wearable-recorder"><a class="header" href="#plaud-notepin-ai-wearable-recorder"><a href="https://www.plaud.ai/products/plaud-notepin?variant=49655612408127&amp;utm_source=chatgpt.com">PLAUD NotePin AI Wearable Recorder</a></a></h3>
+<h4 id="可穿戴记录"><a class="header" href="#可穿戴记录">可穿戴记录</a></h4>
+<p><em>$126.99</em></p>
+<h3 id="plaud-note-pro-ai-voice-recorder"><a class="header" href="#plaud-note-pro-ai-voice-recorder"><a href="https://www.plaud.ai/products/plaud-note-pro?variant=52693362835819&amp;country=US&amp;currency=USD&amp;utm_source=chatgpt.com">PLAUD Note Pro AI Voice Recorder</a></a></h3>
+<h4 id="大空间记录"><a class="header" href="#大空间记录">大空间记录</a></h4>
+<p><em>$189.00</em></p>
+<h3 id="plaud-note-ai-voice-recorder"><a class="header" href="#plaud-note-ai-voice-recorder"><a href="https://www.walmart.com/ip/PLAUD-NOTE-AI-Voice-Recorder-App-Control-Transcribe-Summarize-Empowered-ChatGPT-Support-57-Languages-64GB-Memory-Audio-Recorder-Lectures-Meetings-Cal/6610220534?wmlspartner=wlpa&amp;selectedSellerId=102501229&amp;selectedOfferId=81EDAAF00D743CC280B7BE650DCC197A&amp;conditionGroupCode=1&amp;utm_source=chatgpt.com">PLAUD Note AI Voice Recorder</a></a></h3>
+<h4 id="卡片录音器"><a class="header" href="#卡片录音器">卡片录音器</a></h4>
+<p><em>$126.99</em></p>
+<h3 id="dji-mic-2-wireless-microphone"><a class="header" href="#dji-mic-2-wireless-microphone"><a href="https://www.microcenter.com/product/675887/Mic_2_2-Person_Wireless_Lavalier_Microphone_System-Recorder_-_1_Transmitters_1_Receiver;_Noise_Cancelling;_48kHz_32-bit_Float_Internal_Recording;_820_?utm_source=chatgpt.com">DJI Mic 2 Wireless Microphone</a></a></h3>
+<h4 id="无线拾音"><a class="header" href="#无线拾音">无线拾音</a></h4>
+<p><em>$129.99</em></p>
+<h3 id="røde-wireless-micro"><a class="header" href="#røde-wireless-micro"><a href="https://rode.com/en-us/products/wireless-micro?variant_sku=WIMICROCRED&amp;utm_source=chatgpt.com">RØDE Wireless Micro</a></a></h3>
+<h4 id="手机直连"><a class="header" href="#手机直连">手机直连</a></h4>
+<p><em>$99.00</em></p>
+<h3 id="iflytek-ai-recorder-s6"><a class="header" href="#iflytek-ai-recorder-s6"><a href="https://store.iflytek.com/products/iflytek-ai-recorder-s6?currency=USD&amp;sku=18073898807284591997262470&amp;utm_source=chatgpt.com">iFLYTEK AI Recorder S6</a></a></h3>
+<h4 id="中文会议"><a class="header" href="#中文会议">中文会议</a></h4>
+<p><em>$399.00</em></p>
+<h3 id="怎么选-1"><a class="header" href="#怎么选-1">怎么选？</a></h3>
+<p><strong>PLAUD NotePin</strong>
+适合戴在身上记录会议、访谈、课后复盘。官方说明 NotePin 是可穿戴 AI 记录器，支持 112 种语言转写、说话人标签、自定义词汇，并有每月免费 AI 转写分钟数。(<a href="https://www.plaud.ai/products/notepin?srsltid=AfmBOopc-r7lRE3okXvb0sT_7FIYTYYG97SYrTlHrm6rmTMYdVdwtgsR&amp;utm_source=chatgpt.com">Plaud.ai US</a>)</p>
+<p><strong>PLAUD Note / Note Pro</strong>
+适合放在桌面、贴在手机背面或会议桌上录音，偏“会后转写总结”。Plaud 官方称其产品覆盖线下、电话和在线会议工作流，支持转写、总结和行动项提取。(<a href="https://www.plaud.ai/?srsltid=AfmBOooW8vZ_B1YrUcp2FirY--usf37fXcVjkPnv6NaJINJDef4dGKSE&amp;utm_source=chatgpt.com">Plaud.ai US</a>)</p>
+<p><strong>DJI Mic 2 / RØDE Wireless Micro</strong>
+适合你想把讲者声音收得更清楚。无线麦克风不能自动翻译，但它能极大改善输入音频。软件再强，如果听到的是混响和噪声，也会翻错。</p>
+<p><strong>iFLYTEK AI Recorder S6</strong>
+适合中文会议、国内场景、会后整理。它更偏会议记录/转写设备，不是替代同传软件的主力字幕屏。</p>
+<hr>
+<h1 id="三硬件选型的关键判断"><a class="header" href="#三硬件选型的关键判断">三、硬件选型的关键判断</a></h1>
+<h2 id="1-ai-耳机不是讲座主力"><a class="header" href="#1-ai-耳机不是讲座主力">1. AI 耳机不是讲座主力</a></h2>
+<p>AI 翻译耳机适合：</p>
+<ul>
+<li>两个人面对面交流；</li>
+<li>商务洽谈；</li>
+<li>嘉宾接待；</li>
+<li>会后问答；</li>
+<li>旅游和日常沟通。</li>
+</ul>
+<p>不适合：</p>
+<ul>
+<li>台下远距离听讲座；</li>
+<li>讲者声音从音箱里出来；</li>
+<li>多人连续发言；</li>
+<li>需要你同时看英文原文和中文译文；</li>
+<li>需要非常稳定的专业同传辅助。</li>
+</ul>
+<p>原因很简单：很多翻译耳机的理想使用方式是<strong>双方各戴一只耳机</strong>。讲座里，讲者通常不会戴你的耳机。</p>
+<hr>
+<h2 id="2-ai-眼镜适合显示不适合单独识别"><a class="header" href="#2-ai-眼镜适合显示不适合单独识别">2. AI 眼镜适合显示，不适合单独识别</a></h2>
+<p>AI 眼镜适合：</p>
+<ul>
+<li>你不方便低头看屏幕；</li>
+<li>你想把提示词、字幕、翻译显示在眼前；</li>
+<li>你做主持、演讲、接待，需要轻量提词。</li>
+</ul>
+<p>不适合：</p>
+<ul>
+<li>完全替代电脑字幕；</li>
+<li>高风险正式同传；</li>
+<li>远距离、嘈杂会场；</li>
+<li>快速、重口音、专业术语密集讲座。</li>
+</ul>
+<p>Even Realities G1 这类眼镜的优点是显示自然、解放双手；缺点是依赖手机、翻译功能还有局限。(<a href="https://www.engadget.com/wearables/even-realities-g1-review-limited-but-effective-smart-glasses-140059586.html?utm_source=chatgpt.com">Engadget</a>)</p>
+<hr>
+<h2 id="3-录音器和麦克风是最容易被低估的部分"><a class="header" href="#3-录音器和麦克风是最容易被低估的部分">3. 录音器和麦克风是最容易被低估的部分</a></h2>
+<p>如果你只能买一个硬件，我反而建议优先买：</p>
+<p><strong>好的拾音设备，而不是 AI 耳机。</strong></p>
+<p>因为你的任务是“听懂讲座并辅助同传”，不是“和对方互相戴耳机聊天”。讲座场景中最重要的是把清晰的讲者声音输入电脑或手机。</p>
+<hr>
+<h1 id="四按预算给你软硬件组合"><a class="header" href="#四按预算给你软硬件组合">四、按预算给你软硬件组合</a></h1>
+<h2 id="预算-0500-元最低成本体验"><a class="header" href="#预算-0500-元最低成本体验">预算 0–500 元：最低成本体验</a></h2>
+<p>适合：先练习，不做正式活动。</p>
+<p><strong>硬件：</strong></p>
+<ul>
+<li>现有电脑；</li>
+<li>有线耳机；</li>
+<li>手机备用录音；</li>
+<li>可选普通 USB 麦克风。</li>
+</ul>
+<p><strong>软件：</strong></p>
+<ul>
+<li>Windows Live Captions；</li>
+<li>讯飞同传免费额度；</li>
+<li>JotMe / Akkadu 试用；</li>
+<li>Buzz。</li>
+</ul>
+<p><strong>操作方式：</strong></p>
+<p>电脑播放讲座音频 → 软件识别 → 屏幕显示英文和中文 → 手机录音备份。</p>
+<p><strong>不推荐买：</strong></p>
+<p>几十元“160 种语言 AI 翻译眼镜/耳机”。这类产品参数夸张、品牌不明、评价少，正式场景风险很高。</p>
+<hr>
+<h2 id="预算-5001500-元个人小白推荐档"><a class="header" href="#预算-5001500-元个人小白推荐档">预算 500–1500 元：个人小白推荐档</a></h2>
+<p>适合：你开始认真做同传辅助。</p>
+<p><strong>硬件：</strong></p>
+<ul>
+<li>有线监听耳机；</li>
+<li>PLAUD NotePin 或 PLAUD Note；</li>
+<li>入门 USB 麦克风；</li>
+<li>可选：Timekettle M3。</li>
+</ul>
+<p><strong>软件：</strong></p>
+<ul>
+<li>JotMe 或 Akkadu；</li>
+<li>讯飞同传；</li>
+<li>Windows Live Captions。</li>
+</ul>
+<p><strong>推荐组合：</strong></p>
+<p><strong>JotMe / Akkadu + 有线耳机 + PLAUD NotePin + 讯飞同传备份。</strong></p>
+<p>这个档位不追求“酷”，追求“能用”。</p>
+<hr>
+<h2 id="预算-15004000-元强烈推荐档"><a class="header" href="#预算-15004000-元强烈推荐档">预算 1500–4000 元：强烈推荐档</a></h2>
+<p>适合：正式讲座前的个人装备。</p>
+<p><strong>硬件：</strong></p>
+<ul>
+<li>高质量有线监听耳机；</li>
+<li>DJI Mic 2 或 RØDE Wireless Micro；</li>
+<li>PLAUD Note / NotePin；</li>
+<li>可选 Timekettle WT2 Edge / W4；</li>
+<li>手机热点备用。</li>
+</ul>
+<p><strong>软件：</strong></p>
+<ul>
+<li>JotMe / Akkadu 主力；</li>
+<li>讯飞同传中文备份；</li>
+<li>Buzz 会后复盘；</li>
+<li>如活动正式，联系 Wordly 或 KUDO。</li>
+</ul>
+<p><strong>推荐组合：</strong></p>
+<p><strong>DJI Mic 2 / RØDE Wireless Micro + JotMe/Akkadu + 讯飞同传 + PLAUD 备份。</strong></p>
+<p>这是我认为最适合你的“个人专业辅助包”。</p>
+<hr>
+<h2 id="预算-4000-元以上软硬一体正式方案"><a class="header" href="#预算-4000-元以上软硬一体正式方案">预算 4000 元以上：软硬一体正式方案</a></h2>
+<p>适合：付费讲座、商业会议、不能翻车的活动。</p>
+<p><strong>硬件：</strong></p>
+<ul>
+<li>笔记本电脑；</li>
+<li>有线监听耳机；</li>
+<li>USB 声卡 / 音频采集器；</li>
+<li>会场调音台音频输出线；</li>
+<li>DJI Mic 2 / RØDE Wireless Micro 备用；</li>
+<li>PLAUD Note Pro 或 iFLYTEK 录音设备备份；</li>
+<li>可选 Even Realities G1/G2 做眼前字幕；</li>
+<li>可选 Timekettle W4 Pro 做嘉宾一对一沟通。</li>
+</ul>
+<p><strong>软件：</strong></p>
+<ul>
+<li>KUDO 或 Wordly 做正式主通道；</li>
+<li>JotMe 或 Akkadu 做个人备份；</li>
+<li>讯飞同传做中文场景备份；</li>
+<li>Buzz/Plaud/讯飞听见做会后复盘。</li>
+</ul>
+<p><strong>推荐组合：</strong></p>
+<p><strong>Wordly/KUDO + 会场调音台音频 + JotMe/Akkadu + 有线监听 + PLAUD 备份。</strong></p>
+<hr>
+<h1 id="五考虑硬件后的最佳总排名"><a class="header" href="#五考虑硬件后的最佳总排名">五、考虑硬件后的最佳总排名</a></h1>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>排名</th><th>方案</th><th>适合程度</th><th>核心理由</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>电脑端软件 + 清晰音频输入 + 有线耳机</strong></td><td>★★★★★</td><td>最稳、最低延迟、最适合同传</td></tr>
+<tr><td>2</td><td><strong>会场调音台音频 + KUDO/Wordly + 个人字幕备份</strong></td><td>★★★★★</td><td>正式活动最佳</td></tr>
+<tr><td>3</td><td><strong>JotMe/Akkadu + DJI/RØDE 麦克风 + Plaud 备份</strong></td><td>★★★★☆</td><td>个人专业方案</td></tr>
+<tr><td>4</td><td><strong>讯飞同传 + iFLYTEK/Plaud 设备</strong></td><td>★★★★☆</td><td>国内中文场景好</td></tr>
+<tr><td>5</td><td><strong>Even Realities G1/G2 眼镜 + 电脑软件备份</strong></td><td>★★★☆☆</td><td>眼前字幕很方便，但不能单独依赖</td></tr>
+<tr><td>6</td><td><strong>Timekettle/iFLYTEK 翻译耳机</strong></td><td>★★★☆☆</td><td>一对一好，讲座主力一般</td></tr>
+<tr><td>7</td><td><strong>只用免费软件 + 普通电脑麦克风</strong></td><td>★★☆☆☆</td><td>可练习，不适合正式场景</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h1 id="六软硬一体小白试用体验保姆级方案"><a class="header" href="#六软硬一体小白试用体验保姆级方案">六、软硬一体小白试用体验保姆级方案</a></h1>
+<p>下面按“你完全没经验”的方式来。</p>
+<hr>
+<h2 id="第-0-步先准备测试材料"><a class="header" href="#第-0-步先准备测试材料">第 0 步：先准备测试材料</a></h2>
+<p>你需要准备 4 段音频：</p>
+<ol>
+<li><strong>英文重口音讲座 3 分钟</strong>
+例如印度、东欧、东南亚口音。</li>
+<li><strong>正常英文演讲 3 分钟</strong>
+用来对比基础准确率。</li>
+<li><strong>中文普通话 2 分钟</strong>
+测中文识别。</li>
+<li><strong>你的真实专业领域内容 3 分钟</strong>
+包含术语、人名、机构名、数字。</li>
+</ol>
+<p>每个设备都用同一批材料测试，否则你无法比较。</p>
+<hr>
+<h2 id="第-1-步先测电脑软件--普通耳机"><a class="header" href="#第-1-步先测电脑软件--普通耳机">第 1 步：先测“电脑软件 + 普通耳机”</a></h2>
+<p>目标：先知道不买硬件时，软件表现如何。</p>
+<p><strong>设备：</strong></p>
+<ul>
+<li>电脑；</li>
+<li>有线耳机；</li>
+<li>JotMe 或 Akkadu；</li>
+<li>讯飞同传；</li>
+<li>Windows Live Captions。</li>
+</ul>
+<p><strong>操作：</strong></p>
+<ol>
+<li>打开电脑。</li>
+<li>戴上有线耳机。</li>
+<li>打开 JotMe 或 Akkadu。</li>
+<li>设置：
+<ul>
+<li>源语言：English</li>
+<li>目标语言：Simplified Chinese</li>
+</ul>
+</li>
+<li>播放英文重口音音频。</li>
+<li>记录三个时间：
+<ul>
+<li>英文字幕几秒出现；</li>
+<li>中文翻译几秒出现；</li>
+<li>是否漏掉数字和人名。</li>
+</ul>
+</li>
+<li>换讯飞同传再测一次。</li>
+<li>换 Windows Live Captions 再测一次。</li>
+</ol>
+<p><strong>记录表：</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>工具</th><th>英文字幕延迟</th><th>中文翻译延迟</th><th>人名数字准确</th><th>操作难度</th><th>备注</th></tr>
+</thead>
+<tbody>
+<tr><td>JotMe</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Akkadu</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>讯飞同传</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Windows Live Captions</td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>合格标准：</strong></p>
+<ul>
+<li>英文字幕：5 秒以内；</li>
+<li>中文翻译：8 秒以内；</li>
+<li>关键数字、人名、术语不要连续错；</li>
+<li>字幕窗口不挡住你的工作区。</li>
+</ul>
+<hr>
+<h2 id="第-2-步测试-ai-翻译耳机"><a class="header" href="#第-2-步测试-ai-翻译耳机">第 2 步：测试 AI 翻译耳机</a></h2>
+<p>目标：确认它是否适合你，而不是被广告吸引。</p>
+<p><strong>推荐先试：</strong></p>
+<ul>
+<li>Timekettle W4 Pro / WT2 Edge / M3；</li>
+<li>iFLYTEK AI Translation Earbuds。</li>
+</ul>
+<p><strong>小白测试方法：一对一模式</strong></p>
+<ol>
+<li>给自己戴一只耳机。</li>
+<li>给对方戴另一只耳机。</li>
+<li>打开配套 App。</li>
+<li>选择语言：
+<ul>
+<li>你：Chinese</li>
+<li>对方：English</li>
+</ul>
+</li>
+<li>让对方自然说 1 分钟英文。</li>
+<li>你听中文翻译。</li>
+<li>你用中文回答。</li>
+<li>对方听英文翻译。</li>
+</ol>
+<p><strong>你要观察：</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>测试项</th><th>通过标准</th></tr>
+</thead>
+<tbody>
+<tr><td>是否需要轮流说</td><td>越自然越好</td></tr>
+<tr><td>是否经常断句错误</td><td>少断句更好</td></tr>
+<tr><td>是否能处理插话</td><td>能处理更好</td></tr>
+<tr><td>是否能处理口音</td><td>重口音仍能抓大意</td></tr>
+<tr><td>是否适合长时间戴</td><td>至少 1 小时不难受</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>再做讲座模拟测试：</strong></p>
+<ol>
+<li>不给讲者戴耳机。</li>
+<li>你自己戴耳机。</li>
+<li>让电脑外放英文讲座音频。</li>
+<li>看耳机是否能识别并翻译。</li>
+</ol>
+<p><strong>大概率结果：</strong></p>
+<p>一对一不错，讲座远距离一般。
+这就是为什么我不建议你把 AI 翻译耳机作为讲座主力。</p>
+<hr>
+<h2 id="第-3-步测试-ai-眼镜"><a class="header" href="#第-3-步测试-ai-眼镜">第 3 步：测试 AI 眼镜</a></h2>
+<p>目标：确认“眼前字幕”是否真的能提高你的同传效率。</p>
+<p><strong>推荐先试：</strong></p>
+<ul>
+<li>Even Realities G1 / G2。</li>
+</ul>
+<p><strong>小白测试方法：</strong></p>
+<ol>
+<li>给眼镜充满电。</li>
+<li>安装官方 App。</li>
+<li>手机蓝牙连接眼镜。</li>
+<li>打开翻译或字幕功能。</li>
+<li>设置：
+<ul>
+<li>English → Chinese</li>
+</ul>
+</li>
+<li>播放英文讲座音频。</li>
+<li>看眼镜里是否能稳定显示字幕。</li>
+<li>同时打开电脑端 JotMe/Akkadu，比较两边结果。</li>
+</ol>
+<p><strong>你要观察：</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>测试项</th><th>通过标准</th></tr>
+</thead>
+<tbody>
+<tr><td>字幕是否看得清</td><td>不费眼</td></tr>
+<tr><td>延迟是否低</td><td>不明显慢于电脑</td></tr>
+<tr><td>是否头晕</td><td>30 分钟不累</td></tr>
+<tr><td>是否依赖手机</td><td>依赖越少越好</td></tr>
+<tr><td>字幕行数是否够</td><td>至少能看完整短句</td></tr>
+<tr><td>是否可同时显示原文和译文</td><td>对同传很重要</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>非常重要：</strong></p>
+<p>AI 眼镜不是为了“翻译准确率最高”，而是为了“显示方式更方便”。
+如果它翻译一般，但显示舒服，你可以让电脑端软件做主翻译，眼镜做辅助提示。</p>
+<hr>
+<h2 id="第-4-步测试录音器--可穿戴记录器"><a class="header" href="#第-4-步测试录音器--可穿戴记录器">第 4 步：测试录音器 / 可穿戴记录器</a></h2>
+<p>目标：确认会后有没有可靠文字记录，必要时也可做备份音频。</p>
+<p><strong>推荐先试：</strong></p>
+<ul>
+<li>PLAUD NotePin；</li>
+<li>PLAUD Note / Note Pro；</li>
+<li>iFLYTEK AI Recorder S6。</li>
+</ul>
+<p><strong>小白测试方法：</strong></p>
+<ol>
+<li>给设备充满电。</li>
+<li>安装官方 App。</li>
+<li>绑定设备。</li>
+<li>把设备放在：
+<ul>
+<li>讲者附近，效果最好；</li>
+<li>会议桌中央，次之；</li>
+<li>你身上，适合个人记录，但离讲者远时效果一般。</li>
+</ul>
+</li>
+<li>开始录音。</li>
+<li>播放 5 分钟英文讲座。</li>
+<li>停止录音。</li>
+<li>在 App 里生成转写和总结。</li>
+<li>查看是否支持翻译成中文。</li>
+</ol>
+<p><strong>你要观察：</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>测试项</th><th>通过标准</th></tr>
+</thead>
+<tbody>
+<tr><td>录音是否清楚</td><td>回放能听清每句话</td></tr>
+<tr><td>转写是否准确</td><td>人名数字不乱</td></tr>
+<tr><td>是否能分辨说话人</td><td>多人场景有用</td></tr>
+<tr><td>是否能导出</td><td>TXT / DOCX / PDF 越方便越好</td></tr>
+<tr><td>是否有免费分钟数限制</td><td>影响长期成本</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>定位：</strong></p>
+<p>这类设备更适合<strong>会后整理和备份</strong>，不是实时同传主屏幕。</p>
+<hr>
+<h2 id="第-5-步测试无线麦克风"><a class="header" href="#第-5-步测试无线麦克风">第 5 步：测试无线麦克风</a></h2>
+<p>目标：提升识别系统听到的声音质量。</p>
+<p><strong>推荐：</strong></p>
+<ul>
+<li>DJI Mic 2；</li>
+<li>RØDE Wireless Micro；</li>
+<li>RØDE Wireless GO 系列。</li>
+</ul>
+<p><strong>小白测试方法：</strong></p>
+<h3 id="情况-1你能让讲者夹麦"><a class="header" href="#情况-1你能让讲者夹麦">情况 1：你能让讲者夹麦</a></h3>
+<ol>
+<li>把无线麦克风发射器夹在讲者衣领上。</li>
+<li>接收器插到电脑或手机。</li>
+<li>在 JotMe/Akkadu/讯飞同传里选择这个麦克风作为输入。</li>
+<li>让讲者讲话。</li>
+<li>看转写是否明显更准。</li>
+</ol>
+<p>这是最好的情况。</p>
+<h3 id="情况-2不能给讲者夹麦"><a class="header" href="#情况-2不能给讲者夹麦">情况 2：不能给讲者夹麦</a></h3>
+<ol>
+<li>把麦克风放在离音箱或讲台较近的位置。</li>
+<li>接收器接电脑。</li>
+<li>软件选择该麦克风。</li>
+<li>测试字幕。</li>
+</ol>
+<p>效果不如夹在讲者身上，但通常比电脑内置麦克风好。</p>
+<h3 id="情况-3能接会场调音台"><a class="header" href="#情况-3能接会场调音台">情况 3：能接会场调音台</a></h3>
+<ol>
+<li>问音响师要一路输出。</li>
+<li>用线接到 USB 声卡或音频采集器。</li>
+<li>电脑选择这一路音频输入。</li>
+<li>软件识别。</li>
+</ol>
+<p>这是正式讲座最优解。</p>
+<hr>
+<h1 id="七不同场景的具体装备清单"><a class="header" href="#七不同场景的具体装备清单">七、不同场景的具体装备清单</a></h1>
+<h2 id="场景-1你在线上听英文讲座并做同传"><a class="header" href="#场景-1你在线上听英文讲座并做同传">场景 1：你在线上听英文讲座并做同传</a></h2>
+<p><strong>买不买硬件？</strong>
+可以少买。</p>
+<p><strong>推荐：</strong></p>
+<ul>
+<li>电脑；</li>
+<li>有线耳机；</li>
+<li>JotMe/Akkadu；</li>
+<li>讯飞同传；</li>
+<li>Windows Live Captions；</li>
+<li>Plaud 可选。</li>
+</ul>
+<p><strong>不必买：</strong></p>
+<ul>
+<li>AI 翻译耳机；</li>
+<li>AI 眼镜；</li>
+<li>无线麦克风。</li>
+</ul>
+<p><strong>原因：</strong></p>
+<p>线上讲座的音频已经在电脑里，关键是软件捕获系统音频，不是再用麦克风二次收音。</p>
+<hr>
+<h2 id="场景-2你在线下会场听台上英文讲座"><a class="header" href="#场景-2你在线下会场听台上英文讲座">场景 2：你在线下会场听台上英文讲座</a></h2>
+<p><strong>推荐装备：</strong></p>
+<ul>
+<li>笔记本电脑；</li>
+<li>有线监听耳机；</li>
+<li>DJI Mic 2 / RØDE Wireless Micro；</li>
+<li>USB 声卡或音频采集器；</li>
+<li>JotMe/Akkadu；</li>
+<li>讯飞同传；</li>
+<li>Plaud 录音备份。</li>
+</ul>
+<p><strong>最佳音频链路：</strong></p>
+<p>讲者麦克风 → 会场调音台 → USB 声卡 → 电脑 → JotMe/Akkadu/讯飞同传 → 你看双语字幕。</p>
+<p><strong>备份链路：</strong></p>
+<p>会场音箱 → 无线麦克风/录音器 → 电脑或手机 → 备用字幕软件。</p>
+<hr>
+<h2 id="场景-3你需要边走边和外国嘉宾交流"><a class="header" href="#场景-3你需要边走边和外国嘉宾交流">场景 3：你需要边走边和外国嘉宾交流</a></h2>
+<p><strong>推荐装备：</strong></p>
+<ul>
+<li>Timekettle W4 Pro / WT2 Edge；</li>
+<li>iFLYTEK AI Translation Earbuds；</li>
+<li>手机；</li>
+<li>普通蓝牙耳机备用。</li>
+</ul>
+<p><strong>推荐软件：</strong></p>
+<ul>
+<li>耳机官方 App；</li>
+<li>Microsoft Translator；</li>
+<li>Google Translate。</li>
+</ul>
+<p><strong>不推荐：</strong></p>
+<ul>
+<li>电脑端 JotMe/Akkadu，因为移动交流不方便。</li>
+</ul>
+<hr>
+<h2 id="场景-4你需要低头不方便希望眼前看字幕"><a class="header" href="#场景-4你需要低头不方便希望眼前看字幕">场景 4：你需要低头不方便，希望眼前看字幕</a></h2>
+<p><strong>推荐装备：</strong></p>
+<ul>
+<li>Even Realities G1/G2；</li>
+<li>手机；</li>
+<li>电脑端字幕软件备份；</li>
+<li>有线或蓝牙耳机。</li>
+</ul>
+<p><strong>推荐软件：</strong></p>
+<ul>
+<li>眼镜官方 App；</li>
+<li>JotMe/Akkadu；</li>
+<li>讯飞同传。</li>
+</ul>
+<p><strong>使用方式：</strong></p>
+<p>眼镜负责看短提示，电脑负责看完整双语文本。</p>
+<hr>
+<h1 id="八小白购买前避坑清单"><a class="header" href="#八小白购买前避坑清单">八、小白购买前避坑清单</a></h1>
+<h2 id="1-不要相信0-延迟同声传译"><a class="header" href="#1-不要相信0-延迟同声传译">1. 不要相信“0 延迟同声传译”</a></h2>
+<p>真正的实时语音识别和翻译都有延迟。能做到 2–6 秒稳定输出，已经很实用。</p>
+<h2 id="2-不要只看支持-160-种语言"><a class="header" href="#2-不要只看支持-160-种语言">2. 不要只看“支持 160 种语言”</a></h2>
+<p>你只需要看：</p>
+<ul>
+<li>English → Simplified Chinese；</li>
+<li>Chinese → English；</li>
+<li>是否支持口音；</li>
+<li>是否支持专业术语；</li>
+<li>是否能导出文本；</li>
+<li>是否能捕获电脑音频。</li>
+</ul>
+<h2 id="3-不要买无品牌超低价-ai-眼镜耳机做正式用途"><a class="header" href="#3-不要买无品牌超低价-ai-眼镜耳机做正式用途">3. 不要买无品牌超低价 AI 眼镜/耳机做正式用途</a></h2>
+<p>如果一个产品几十美元，却宣传“160 语言实时同传、AI 眼镜、专业会议翻译”，要非常谨慎。正式用途优先选评价数量多、品牌稳定、可退货的产品。</p>
+<h2 id="4-不要忽略隐私和授权"><a class="header" href="#4-不要忽略隐私和授权">4. 不要忽略隐私和授权</a></h2>
+<p>讲座、会议、课堂、商务谈判中录音和转写可能涉及隐私、合同或当地法律。正式使用前应获得主办方、讲者或相关人员许可。</p>
+<h2 id="5-不要只测试安静房间"><a class="header" href="#5-不要只测试安静房间">5. 不要只测试安静房间</a></h2>
+<p>一定要模拟真实环境：</p>
+<ul>
+<li>远距离；</li>
+<li>音箱外放；</li>
+<li>有混响；</li>
+<li>有掌声；</li>
+<li>有口音；</li>
+<li>有专业术语；</li>
+<li>有语速变化。</li>
+</ul>
+<hr>
+<h1 id="九我建议你最终采用的软硬件组合"><a class="header" href="#九我建议你最终采用的软硬件组合">九、我建议你最终采用的软硬件组合</a></h1>
+<h2 id="最实用个人组合"><a class="header" href="#最实用个人组合">最实用个人组合</a></h2>
+<p><strong>JotMe 或 Akkadu + 讯飞同传 + 有线耳机 + PLAUD NotePin/Note + Windows Live Captions。</strong></p>
+<p>适合你从零开始，成本可控，最容易上手。</p>
+<hr>
+<h2 id="最稳正式讲座组合"><a class="header" href="#最稳正式讲座组合">最稳正式讲座组合</a></h2>
+<p><strong>KUDO 或 Wordly + 会场调音台音频输入 + JotMe/Akkadu 个人备份 + 讯飞同传中文备份 + PLAUD/录音器会后备份。</strong></p>
+<p>适合重要讲座、付费活动、不能出错的场景。</p>
+<hr>
+<h2 id="最酷但不建议单独依赖的组合"><a class="header" href="#最酷但不建议单独依赖的组合">最酷但不建议单独依赖的组合</a></h2>
+<p><strong>Even Realities G1/G2 + Timekettle/iFLYTEK 翻译耳机 + 手机 App。</strong></p>
+<p>适合移动交流、嘉宾接待、眼前字幕体验，但不建议作为讲座同传主力。</p>
+<hr>
+<h1 id="十最终小白试用顺序"><a class="header" href="#十最终小白试用顺序">十、最终小白试用顺序</a></h1>
+<p>你可以按这个顺序来：</p>
+<ol>
+<li><strong>先试软件：JotMe / Akkadu / 讯飞同传。</strong></li>
+<li><strong>再试免费备份：Windows Live Captions / Buzz。</strong></li>
+<li><strong>再试录音设备：PLAUD NotePin 或 Note。</strong></li>
+<li><strong>再试拾音设备：DJI Mic 2 或 RØDE Wireless Micro。</strong></li>
+<li><strong>如果经常一对一接待外宾，再买 Timekettle 或 iFLYTEK 翻译耳机。</strong></li>
+<li><strong>如果你非常想要眼前字幕，再考虑 Even Realities G1/G2。</strong></li>
+<li><strong>如果是正式讲座，联系 KUDO 或 Wordly，并要求 demo。</strong></li>
+</ol>
+<p>我的最终建议是：</p>
+<p><strong>先不要急着买 AI 耳机或 AI 眼镜。先把“电脑端实时翻译软件 + 清晰音频输入 + 有线监听 + 录音备份”这套跑通。</strong>
+这套跑通以后，AI 耳机和 AI 眼镜才是锦上添花。</p>
+<h1 id="软硬一体方案试用攻略观点1"><a class="header" href="#软硬一体方案试用攻略观点1">软硬一体方案，试用攻略，观点1</a></h1>
+<h1 id="软硬一体方案试用攻略观点2"><a class="header" href="#软硬一体方案试用攻略观点2">软硬一体方案，试用攻略，观点2</a></h1>
+<p>可以。下面我把上面方案里提到的主要软件、硬件和评测/说明出处，整理成**“带出处 URL 的版本”**。价格、套餐、功能、评分经常变化，购买或正式使用前建议以官网和应用商店页面为准。</p>
+<hr>
+<h1 id="一软件类出处-url"><a class="header" href="#一软件类出处-url">一、软件类出处 URL</a></h1>
+<h2 id="1-jotme"><a class="header" href="#1-jotme">1. JotMe</a></h2>
+<p><strong>用途：</strong> 个人电脑端实时转写、翻译、会议记录，适合你作为译员自己看字幕辅助。</p>
+<ul>
+<li>官网：JotMe（https://www.jotme.io/）</li>
+<li>Mac 下载页：JotMe Download for Mac（https://www.jotme.io/download-for-mac）</li>
+<li>产品说明中提到支持桌面端、实时翻译、转写、会议笔记等功能（https://www.jotme.io/）</li>
+</ul>
+<hr>
+<h2 id="2-akkadu-ai-subtitles"><a class="header" href="#2-akkadu-ai-subtitles">2. Akkadu AI Subtitles</a></h2>
+<p><strong>用途：</strong> 桌面悬浮字幕，适合会议、直播、视频、课程等场景。</p>
+<ul>
+<li>Akkadu 官网：Akkadu AI Subtitles（https://www.akkadu.ai/）</li>
+<li>第三方工具页介绍 Akkadu 使用方式，包括下载安装、注册、选择语言、Computer Sound 等（https://www.toolify.ai/compare/akkadu-ai-subtitles-vs-agentmark）</li>
+</ul>
+<hr>
+<h2 id="3-讯飞同传"><a class="header" href="#3-讯飞同传">3. 讯飞同传</a></h2>
+<p><strong>用途：</strong> 国内中文/中英场景，实时转写、翻译、同传字幕上屏。</p>
+<ul>
+<li>讯飞同传官网（https://tongchuan.iflyrec.com/）</li>
+<li>讯飞同传下载页（https://tongchuan.iflyrec.com/download.html）</li>
+<li>微软应用商店：讯飞同传 Windows 版，页面显示个人版每日免费 20 分钟、超出按分钟收费等信息（https://apps.microsoft.com/detail/xpdcs234mjxzfw?gl=CN&amp;hl=zh-CN）</li>
+</ul>
+<hr>
+<h2 id="4-讯飞听见"><a class="header" href="#4-讯飞听见">4. 讯飞听见</a></h2>
+<p><strong>用途：</strong> 录音转文字、会后整理、音视频转写。</p>
+<ul>
+<li>讯飞听见官网（https://www.iflyrec.com/）</li>
+<li>讯飞听见帮助中心，包含音视频转文字、转写速度、使用说明等（https://www.iflyrec.com/helpCenter_guide/helpCenter_guide.html）</li>
+</ul>
+<hr>
+<h2 id="5-windows-live-captions--copilot-pc-live-translation"><a class="header" href="#5-windows-live-captions--copilot-pc-live-translation">5. Windows Live Captions / Copilot+ PC Live Translation</a></h2>
+<p><strong>用途：</strong> Windows 系统级实时字幕，适合免费兜底。</p>
+<ul>
+<li>Microsoft 官方说明：Use live captions to better understand audio（https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df）</li>
+<li>The Verge 关于 Copilot+ PC live captions / translation 扩展说明（https://www.theverge.com/news/640028/microsoft-copilot-plus-pcs-ai-intel-amd-rollout）</li>
+</ul>
+<hr>
+<h2 id="6-buzz-captions"><a class="header" href="#6-buzz-captions">6. Buzz Captions</a></h2>
+<p><strong>用途：</strong> 开源/本地 Whisper 转写和翻译，适合免费备份、会后复盘。</p>
+<ul>
+<li>Buzz 官网（https://buzzcaptions.com/）</li>
+<li>Buzz GitHub 项目（https://github.com/chidiwilliams/buzz）</li>
+<li>Buzz GitHub Releases 下载页（https://github.com/chidiwilliams/buzz/releases）</li>
+</ul>
+<hr>
+<h2 id="7-speech-translate"><a class="header" href="#7-speech-translate">7. Speech-Translate</a></h2>
+<p><strong>用途：</strong> 开源实时语音转写与翻译，适合技术用户。</p>
+<ul>
+<li>GitHub 项目：Speech-Translate（https://github.com/Dadangdut33/Speech-Translate）</li>
+</ul>
+<hr>
+<h2 id="8-whisperlive"><a class="header" href="#8-whisperlive">8. WhisperLive</a></h2>
+<p><strong>用途：</strong> 技术型近实时 Whisper 转写系统，适合技术人员部署。</p>
+<ul>
+<li>GitHub 项目：WhisperLive（https://github.com/collabora/WhisperLive）</li>
+<li>SourceForge 镜像/说明页，提到 Faster-Whisper、TensorRT、OpenVINO 等后端相关内容（[https://sourceforge.net/projects/whisper-cpp.mirror/files/v1.8.3/v1.8.3%20source%20code.zip/download）](https://sourceforge.net/projects/whisper-cpp.mirror/files/v1.8.3/v1.8.3 source code.zip/download）)</li>
+</ul>
+<hr>
+<h2 id="9-kudo-ai"><a class="header" href="#9-kudo-ai">9. KUDO AI</a></h2>
+<p><strong>用途：</strong> 正式会议、讲座、活动级 AI 翻译/人工同传平台。</p>
+<ul>
+<li>KUDO 官网（https://kudo.ai/）</li>
+<li>KUDO AI Speech Translator 页面（https://kudo.ai/solutions/kudo-ai-speech-translator/）</li>
+<li>KUDO Pricing / Plans 页面（https://kudo.ai/pricing-plans-and-features/）</li>
+</ul>
+<hr>
+<h2 id="10-wordly-ai"><a class="header" href="#10-wordly-ai">10. Wordly AI</a></h2>
+<p><strong>用途：</strong> 会议和活动实时 AI 翻译、字幕、转写、总结。</p>
+<ul>
+<li>Wordly 官网（https://www.wordly.ai/）</li>
+<li>Wordly Pricing 页面（https://www.wordly.ai/pricing）</li>
+<li>Wordly Buy It Now 页面（https://www.wordly.ai/buy-it-now）</li>
+</ul>
+<hr>
+<h2 id="11-interprefy"><a class="header" href="#11-interprefy">11. Interprefy</a></h2>
+<p><strong>用途：</strong> 企业级会议翻译、AI speech translation、远程同传、人工译员资源。</p>
+<ul>
+<li>Interprefy 官网（https://www.interprefy.com/）</li>
+<li>Interprefy AI Speech Translator 页面（https://www.interprefy.com/solutions/event-ai-speech-translator）</li>
+<li>Interprefy 关于 Teams 翻译选项的说明文章（https://www.interprefy.com/resources/blog/live-translation-options-for-ms-teams-2025-interpretation-and-ai-captions）</li>
+</ul>
+<hr>
+<h2 id="12-deepl-voice"><a class="header" href="#12-deepl-voice">12. DeepL Voice</a></h2>
+<p><strong>用途：</strong> Teams / Zoom 会议实时字幕翻译，适合关注高质量翻译的人。</p>
+<ul>
+<li>DeepL Voice 产品页（https://www.deepl.com/en/products/voice）</li>
+<li>DeepL Voice for Meetings 页面（https://www.deepl.com/en/products/voice/deepl-voice-for-meetings）</li>
+<li>Zoom Marketplace 上的 DeepL Voice 页面（https://marketplace.zoom.us/apps/1xnzDCSiQNmHP5khtgN28Q）</li>
+</ul>
+<hr>
+<h2 id="13-zoom-translated-captions"><a class="header" href="#13-zoom-translated-captions">13. Zoom Translated Captions</a></h2>
+<p><strong>用途：</strong> Zoom 会议内置翻译字幕，适合备份。</p>
+<ul>
+<li>Zoom 官方说明：Translated captions（https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0060844）</li>
+<li>Zoom 官方说明：启用 automated captions 和 translated captions（https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0059081）</li>
+<li>Zoom 博客：Translated Captions 介绍（https://www.zoom.com/en/blog/translated-captions/）</li>
+</ul>
+<hr>
+<h2 id="14-microsoft-teams-live-captions--translated-captions"><a class="header" href="#14-microsoft-teams-live-captions--translated-captions">14. Microsoft Teams Live Captions / Translated Captions</a></h2>
+<p><strong>用途：</strong> Teams 会议内置实时字幕和翻译字幕，适合 Teams 场景备份。</p>
+<ul>
+<li>Microsoft 官方说明：Use live captions in Microsoft Teams meetings（https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260）</li>
+<li>Microsoft 官方说明：Use live captions in a live event in Microsoft Teams（https://support.microsoft.com/en-us/office/use-live-captions-in-a-live-event-in-microsoft-teams-1d6778d4-6c65-4189-ab13-e2d77beb9e2a）</li>
+</ul>
+<hr>
+<h2 id="15-google-translate"><a class="header" href="#15-google-translate">15. Google Translate</a></h2>
+<p><strong>用途：</strong> 临时语音翻译、短句救急。</p>
+<ul>
+<li>Google Translate 产品页（https://translate.google.com/about/）</li>
+<li>Google 官方帮助：Translate by speech on computer（https://support.google.com/translate/answer/6142468?co=GENIE.Platform%3DDesktop&amp;hl=en）</li>
+</ul>
+<hr>
+<h2 id="16-microsoft-translator"><a class="header" href="#16-microsoft-translator">16. Microsoft Translator</a></h2>
+<p><strong>用途：</strong> 手机端多人对话、语音翻译、临时备份。</p>
+<ul>
+<li>Microsoft Translator 官网（https://www.microsoft.com/en-us/translator/）</li>
+<li>Microsoft Translator Apps 下载页（https://www.microsoft.com/en-us/translator/apps/）</li>
+<li>App Store：Microsoft Translator（https://apps.apple.com/us/app/microsoft-translator/id1018949559）</li>
+</ul>
+<hr>
+<h1 id="二ai-翻译耳机--眼镜类出处-url"><a class="header" href="#二ai-翻译耳机--眼镜类出处-url">二、AI 翻译耳机 / 眼镜类出处 URL</a></h1>
+<h2 id="1-timekettle-w4-pro-ai-interpreter-earbuds"><a class="header" href="#1-timekettle-w4-pro-ai-interpreter-earbuds">1. Timekettle W4 Pro AI Interpreter Earbuds</a></h2>
+<p><strong>用途：</strong> 商务一对一、嘉宾沟通、会后交流，不建议作为讲座同传主力。</p>
+<ul>
+<li>Timekettle W4 Pro 官方页面（https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds-2026）</li>
+<li>SoundGuys 2026 翻译耳机推荐榜，提到 W4 Pro 作为最佳整体翻译耳机之一（https://www.soundguys.com/best-translation-earbuds-2-152438/）</li>
+</ul>
+<hr>
+<h2 id="2-timekettle-wt2-edge"><a class="header" href="#2-timekettle-wt2-edge">2. Timekettle WT2 Edge</a></h2>
+<p><strong>用途：</strong> 双人各戴一只耳机的一对一互译。</p>
+<ul>
+<li>Timekettle WT2 Edge 官方页面（https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds）</li>
+<li>Walmart 商品页示例（https://www.walmart.com/ip/Timekettle-WT2-Edge-Real-Time-Translator-Earbuds-AI-Two-Way-Simultaneous-Language-Earbuds-40-Languages-93-Accent-Bundle-Accessories/20091254661）</li>
+</ul>
+<hr>
+<h2 id="3-timekettle-m3"><a class="header" href="#3-timekettle-m3">3. Timekettle M3</a></h2>
+<p><strong>用途：</strong> 入门级翻译耳机，也可当普通蓝牙耳机。</p>
+<ul>
+<li>Timekettle M3 官方页面（https://www.timekettle.co/products/m3-travel-translator-earbuds）</li>
+</ul>
+<hr>
+<h2 id="4-timekettle-x1-ai-interpreter-hub"><a class="header" href="#4-timekettle-x1-ai-interpreter-hub">4. Timekettle X1 AI Interpreter Hub</a></h2>
+<p><strong>用途：</strong> 多人会议、小型圆桌交流，比普通耳机更偏会议翻译硬件。</p>
+<ul>
+<li>Timekettle X1 官方页面（https://www.timekettle.co/products/x1-ai-interpreter-hub）</li>
+</ul>
+<hr>
+<h2 id="5-iflytek-ai-translation-earbuds"><a class="header" href="#5-iflytek-ai-translation-earbuds">5. iFLYTEK AI Translation Earbuds</a></h2>
+<p><strong>用途：</strong> 一对一实时翻译，适合外宾接待、商务沟通。</p>
+<ul>
+<li>iFLYTEK AI Translation Earbuds 官方页面（https://www.iflytek.com/en/products/ai-wearables/ai-translation-earbuds.html）</li>
+</ul>
+<hr>
+<h2 id="6-even-realities-g1--g2-智能眼镜"><a class="header" href="#6-even-realities-g1--g2-智能眼镜">6. Even Realities G1 / G2 智能眼镜</a></h2>
+<p><strong>用途：</strong> 眼前字幕、AI 提示、轻量显示，不建议单独作为正式讲座同传主力。</p>
+<ul>
+<li>Even Realities G1 官方页面（https://www.evenrealities.com/g1）</li>
+<li>Engadget 对 Even Realities G1 的评测（https://www.engadget.com/wearables/even-realities-g1-review-limited-but-effective-smart-glasses-140059586.html）</li>
+<li>Wired 对 Even Realities G1 的评测（https://www.wired.com/review/review-even-realities-g1-smart-glasses）</li>
+</ul>
+<hr>
+<h1 id="三录音器--拾音设备--可穿戴记录设备出处-url"><a class="header" href="#三录音器--拾音设备--可穿戴记录设备出处-url">三、录音器 / 拾音设备 / 可穿戴记录设备出处 URL</a></h1>
+<h2 id="1-plaud-notepin"><a class="header" href="#1-plaud-notepin">1. PLAUD NotePin</a></h2>
+<p><strong>用途：</strong> 可穿戴 AI 记录器，适合会后复盘、会议记录、备份录音。</p>
+<ul>
+<li>PLAUD NotePin 官方页面（https://www.plaud.ai/products/notepin）</li>
+<li>PLAUD 官网（https://www.plaud.ai/）</li>
+</ul>
+<hr>
+<h2 id="2-plaud-note"><a class="header" href="#2-plaud-note">2. PLAUD Note</a></h2>
+<p><strong>用途：</strong> 卡片式 AI 录音器，适合会议、电话、讲座录音转写和总结。</p>
+<ul>
+<li>PLAUD Note 官方页面（https://www.plaud.ai/products/plaud-note）</li>
+<li>Walmart 商品页示例（https://www.walmart.com/ip/PLAUD-NOTE-AI-Voice-Recorder-App-Control-Transcribe-Summarize-Empowered-ChatGPT-Support-57-Languages-64GB-Memory-Audio-Recorder-Lectures-Meetings-Cal/6610220534）</li>
+</ul>
+<hr>
+<h2 id="3-plaud-note-pro"><a class="header" href="#3-plaud-note-pro">3. PLAUD Note Pro</a></h2>
+<p><strong>用途：</strong> 更偏大型会议、长时间记录、会后总结。</p>
+<ul>
+<li>PLAUD Note Pro 官方页面（https://www.plaud.ai/products/plaud-note-pro）</li>
+</ul>
+<hr>
+<h2 id="4-dji-mic-2"><a class="header" href="#4-dji-mic-2">4. DJI Mic 2</a></h2>
+<p><strong>用途：</strong> 无线拾音，把讲者声音更清晰地送进电脑或录音系统。</p>
+<ul>
+<li>DJI Mic 2 官方页面（https://www.dji.com/mic-2）</li>
+<li>Micro Center 商品页示例（https://www.microcenter.com/product/675887/Mic_2_2-Person_Wireless_Lavalier_Microphone_System-Recorder_-_1_Transmitters_1_Receiver;_Noise_Cancelling;_48kHz_32-bit_Float_Internal_Recording;<em>820</em>）</li>
+</ul>
+<hr>
+<h2 id="5-røde-wireless-micro"><a class="header" href="#5-røde-wireless-micro">5. RØDE Wireless Micro</a></h2>
+<p><strong>用途：</strong> 手机直连无线麦克风，适合移动录音、采访、现场拾音。</p>
+<ul>
+<li>RØDE Wireless Micro 官方页面（https://rode.com/en-us/products/wireless-micro）</li>
+</ul>
+<hr>
+<h2 id="6-røde-wireless-go-系列"><a class="header" href="#6-røde-wireless-go-系列">6. RØDE Wireless GO 系列</a></h2>
+<p><strong>用途：</strong> 更成熟的无线麦克风系统，适合视频、采访、现场收音。</p>
+<ul>
+<li>RØDE Wireless GO II 官方页面（https://rode.com/en-us/microphones/wireless/wirelessgoii）</li>
+<li>RØDE Wireless PRO 官方页面（https://rode.com/en-us/microphones/wireless/wirelesspro）</li>
+</ul>
+<hr>
+<h2 id="7-iflytek-ai-recorder-s6"><a class="header" href="#7-iflytek-ai-recorder-s6">7. iFLYTEK AI Recorder S6</a></h2>
+<p><strong>用途：</strong> 中文会议、录音转写、会后整理。</p>
+<ul>
+<li>iFLYTEK AI Recorder S6 官方商店页面（https://store.iflytek.com/products/iflytek-ai-recorder-s6）</li>
+</ul>
+<hr>
+<h1 id="四关于-whisper--口音鲁棒性的出处-url"><a class="header" href="#四关于-whisper--口音鲁棒性的出处-url">四、关于 Whisper / 口音鲁棒性的出处 URL</a></h1>
+<h2 id="openai-whisper"><a class="header" href="#openai-whisper">OpenAI Whisper</a></h2>
+<p><strong>用途：</strong> 支撑 Buzz、Speech-Translate、WhisperLive 等开源/本地转写方案的技术基础之一。</p>
+<ul>
+<li>OpenAI Whisper 发布介绍，提到多语言、多任务训练，以及对口音、背景噪声、专业术语等鲁棒性提升（https://openai.com/index/whisper/）</li>
+<li>Whisper GitHub 项目（https://github.com/openai/whisper）</li>
+</ul>
+<hr>
+<h1 id="五带出处的小白软硬一体方案"><a class="header" href="#五带出处的小白软硬一体方案">五、带出处的小白软硬一体方案</a></h1>
+<h2 id="方案-1个人译员电脑辅助方案最推荐"><a class="header" href="#方案-1个人译员电脑辅助方案最推荐">方案 1：个人译员电脑辅助方案，最推荐</a></h2>
+<p><strong>适合：</strong> 你坐在电脑前做同传，看屏幕辅助。</p>
+<p><strong>配置：</strong></p>
+<ul>
+<li>主力软件：JotMe（https://www.jotme.io/）或 Akkadu（https://www.akkadu.ai/）</li>
+<li>中文备份：讯飞同传（https://tongchuan.iflyrec.com/）</li>
+<li>系统兜底：Windows Live Captions（https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df）</li>
+<li>会后复盘：Buzz（https://buzzcaptions.com/）或 PLAUD NotePin（https://www.plaud.ai/products/notepin）</li>
+<li>耳机：优先用有线监听耳机，减少蓝牙延迟。</li>
+<li>麦克风：如果是线下场景，可用 DJI Mic 2（https://www.dji.com/mic-2）或 RØDE Wireless Micro（https://rode.com/en-us/products/wireless-micro）</li>
+</ul>
+<p><strong>结论：</strong>
+这是最稳、最容易上手、最适合小白的组合。</p>
+<hr>
+<h2 id="方案-2正式线下讲座方案"><a class="header" href="#方案-2正式线下讲座方案">方案 2：正式线下讲座方案</a></h2>
+<p><strong>适合：</strong> 讲座正式、讲者在台上、有音响系统。</p>
+<p><strong>配置：</strong></p>
+<ul>
+<li>主力平台：KUDO（https://kudo.ai/）或 Wordly（https://www.wordly.ai/）</li>
+<li>个人备份字幕：JotMe（https://www.jotme.io/）或 Akkadu（https://www.akkadu.ai/）</li>
+<li>中文备份：讯飞同传（https://tongchuan.iflyrec.com/）</li>
+<li>音频输入：从会场调音台取一路输出，接入电脑。</li>
+<li>备用拾音：DJI Mic 2（https://www.dji.com/mic-2）或 RØDE Wireless Micro（https://rode.com/en-us/products/wireless-micro）</li>
+<li>会后记录：PLAUD Note Pro（https://www.plaud.ai/products/plaud-note-pro）或讯飞听见（https://www.iflyrec.com/）</li>
+</ul>
+<p><strong>结论：</strong>
+正式讲座里，最重要的是<strong>拿到干净音频源</strong>。如果能从调音台拿到讲者麦克风信号，效果通常比电脑麦克风听现场音箱好得多。</p>
+<hr>
+<h2 id="方案-3低预算体验方案"><a class="header" href="#方案-3低预算体验方案">方案 3：低预算体验方案</a></h2>
+<p><strong>适合：</strong> 先试水，不马上投入很多钱。</p>
+<p><strong>配置：</strong></p>
+<ul>
+<li>电脑自带麦克风或普通耳机麦克风。</li>
+<li>免费/免费额度软件：
+<ul>
+<li>Windows Live Captions（https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df）</li>
+<li>讯飞同传个人版（https://apps.microsoft.com/detail/xpdcs234mjxzfw?gl=CN&amp;hl=zh-CN）</li>
+<li>Buzz（https://buzzcaptions.com/）</li>
+<li>Google Translate（https://translate.google.com/about/）</li>
+<li>Microsoft Translator（https://www.microsoft.com/en-us/translator/）</li>
+</ul>
+</li>
+</ul>
+<p><strong>结论：</strong>
+适合练习和体验，不建议正式讲座只靠这一套。</p>
+<hr>
+<h2 id="方案-4ai-眼镜字幕方案"><a class="header" href="#方案-4ai-眼镜字幕方案">方案 4：AI 眼镜字幕方案</a></h2>
+<p><strong>适合：</strong> 你想把字幕显示在眼前，减少低头看屏幕。</p>
+<p><strong>配置：</strong></p>
+<ul>
+<li>Even Realities G1 / G2（https://www.evenrealities.com/g1）</li>
+<li>电脑端主力字幕：JotMe（https://www.jotme.io/）或 Akkadu（https://www.akkadu.ai/）</li>
+<li>中文备份：讯飞同传（https://tongchuan.iflyrec.com/）</li>
+</ul>
+<p><strong>参考评测：</strong></p>
+<ul>
+<li>Engadget 评测 Even Realities G1（https://www.engadget.com/wearables/even-realities-g1-review-limited-but-effective-smart-glasses-140059586.html）</li>
+<li>Wired 评测 Even Realities G1（https://www.wired.com/review/review-even-realities-g1-smart-glasses）</li>
+</ul>
+<p><strong>结论：</strong>
+AI 眼镜适合做显示辅助，不建议单独作为同传主系统。</p>
+<hr>
+<h2 id="方案-5ai-翻译耳机方案"><a class="header" href="#方案-5ai-翻译耳机方案">方案 5：AI 翻译耳机方案</a></h2>
+<p><strong>适合：</strong> 一对一沟通、嘉宾接待、会后问答。</p>
+<p><strong>配置：</strong></p>
+<ul>
+<li>Timekettle W4 Pro（https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds-2026）</li>
+<li>Timekettle WT2 Edge（https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds）</li>
+<li>Timekettle M3（https://www.timekettle.co/products/m3-travel-translator-earbuds）</li>
+<li>iFLYTEK AI Translation Earbuds（https://www.iflytek.com/en/products/ai-wearables/ai-translation-earbuds.html）</li>
+<li>Microsoft Translator 作为手机备份（https://www.microsoft.com/en-us/translator/apps/）</li>
+</ul>
+<p><strong>参考评测：</strong></p>
+<ul>
+<li>SoundGuys 翻译耳机推荐榜（https://www.soundguys.com/best-translation-earbuds-2-152438/）</li>
+</ul>
+<p><strong>结论：</strong>
+翻译耳机适合近距离交流，不适合作为台下听讲座的主力同传工具。原因是讲者通常不会戴你的耳机，远距离拾音也不稳定。</p>
+<hr>
+<h1 id="六带出处的小白试用路线"><a class="header" href="#六带出处的小白试用路线">六、带出处的小白试用路线</a></h1>
+<h2 id="第-1-步先试软件"><a class="header" href="#第-1-步先试软件">第 1 步：先试软件</a></h2>
+<p>按顺序试：</p>
+<ol>
+<li>JotMe（https://www.jotme.io/）</li>
+<li>Akkadu（https://www.akkadu.ai/）</li>
+<li>讯飞同传（https://tongchuan.iflyrec.com/）</li>
+<li>Windows Live Captions（https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df）</li>
+<li>Buzz（https://buzzcaptions.com/）</li>
+</ol>
+<p><strong>测试方法：</strong></p>
+<ul>
+<li>播放一段英文重口音演讲。</li>
+<li>看英文字幕几秒出现。</li>
+<li>看中文翻译几秒出现。</li>
+<li>记录人名、数字、专业术语是否准确。</li>
+</ul>
+<hr>
+<h2 id="第-2-步再试录音和拾音硬件"><a class="header" href="#第-2-步再试录音和拾音硬件">第 2 步：再试录音和拾音硬件</a></h2>
+<p>推荐顺序：</p>
+<ol>
+<li>PLAUD NotePin（https://www.plaud.ai/products/notepin）</li>
+<li>PLAUD Note（https://www.plaud.ai/products/plaud-note）</li>
+<li>DJI Mic 2（https://www.dji.com/mic-2）</li>
+<li>RØDE Wireless Micro（https://rode.com/en-us/products/wireless-micro）</li>
+<li>iFLYTEK AI Recorder S6（https://store.iflytek.com/products/iflytek-ai-recorder-s6）</li>
+</ol>
+<p><strong>测试方法：</strong></p>
+<ul>
+<li>把设备放在不同位置：
+<ul>
+<li>讲者旁边；</li>
+<li>音箱旁边；</li>
+<li>你自己身上；</li>
+<li>会议桌中央。</li>
+</ul>
+</li>
+<li>比较转写准确率。</li>
+<li>看是否能导出文字稿。</li>
+</ul>
+<hr>
+<h2 id="第-3-步再试-ai-翻译耳机"><a class="header" href="#第-3-步再试-ai-翻译耳机">第 3 步：再试 AI 翻译耳机</a></h2>
+<p>推荐顺序：</p>
+<ol>
+<li>Timekettle W4 Pro（https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds-2026）</li>
+<li>Timekettle WT2 Edge（https://www.timekettle.co/products/wt2-edge-online-voice-language-translator-earbuds）</li>
+<li>Timekettle M3（https://www.timekettle.co/products/m3-travel-translator-earbuds）</li>
+<li>iFLYTEK AI Translation Earbuds（https://www.iflytek.com/en/products/ai-wearables/ai-translation-earbuds.html）</li>
+</ol>
+<p><strong>测试方法：</strong></p>
+<ul>
+<li>先测一对一交流。</li>
+<li>再测“你一个人戴耳机听外放讲座”。</li>
+<li>如果一对一效果好、讲座外放效果差，说明它适合嘉宾接待，不适合讲座主力。</li>
+</ul>
+<hr>
+<h2 id="第-4-步最后再试-ai-眼镜"><a class="header" href="#第-4-步最后再试-ai-眼镜">第 4 步：最后再试 AI 眼镜</a></h2>
+<p>推荐：</p>
+<ul>
+<li>Even Realities G1 / G2（https://www.evenrealities.com/g1）</li>
+</ul>
+<p><strong>参考评测：</strong></p>
+<ul>
+<li>Engadget（https://www.engadget.com/wearables/even-realities-g1-review-limited-but-effective-smart-glasses-140059586.html）</li>
+<li>Wired（https://www.wired.com/review/review-even-realities-g1-smart-glasses）</li>
+</ul>
+<p><strong>测试方法：</strong></p>
+<ul>
+<li>看眼镜里字幕是否清晰。</li>
+<li>看是否能长时间佩戴。</li>
+<li>比较它和电脑端 JotMe/Akkadu 的字幕延迟。</li>
+<li>确认它能否同时显示原文和译文。</li>
+</ul>
+<hr>
+<h1 id="七最终带出处推荐"><a class="header" href="#七最终带出处推荐">七、最终带出处推荐</a></h1>
+<h2 id="个人最稳组合"><a class="header" href="#个人最稳组合">个人最稳组合</a></h2>
+<p>**JotMe（https://www.jotme.io/）或 Akkadu（https://www.akkadu.ai/）</p>
+<ul>
+<li>讯飞同传（https://tongchuan.iflyrec.com/）</li>
+<li>Windows Live Captions（https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df）</li>
+<li>PLAUD NotePin（https://www.plaud.ai/products/notepin）</li>
+<li>有线耳机。**</li>
+</ul>
+<hr>
+<h2 id="正式讲座最稳组合"><a class="header" href="#正式讲座最稳组合">正式讲座最稳组合</a></h2>
+<p>**KUDO（https://kudo.ai/）或 Wordly（https://www.wordly.ai/）</p>
+<ul>
+<li>会场调音台音频输入</li>
+<li>JotMe（https://www.jotme.io/）或 Akkadu（https://www.akkadu.ai/）</li>
+<li>讯飞同传（https://tongchuan.iflyrec.com/）</li>
+<li>DJI Mic 2（https://www.dji.com/mic-2）或 RØDE Wireless Micro（https://rode.com/en-us/products/wireless-micro）</li>
+<li>PLAUD Note Pro（https://www.plaud.ai/products/plaud-note-pro）。**</li>
+</ul>
+<hr>
+<h2 id="一对一外宾沟通组合"><a class="header" href="#一对一外宾沟通组合">一对一外宾沟通组合</a></h2>
+<p>**Timekettle W4 Pro（https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds-2026）
+或 iFLYTEK AI Translation Earbuds（https://www.iflytek.com/en/products/ai-wearables/ai-translation-earbuds.html）</p>
+<ul>
+<li>Microsoft Translator（https://www.microsoft.com/en-us/translator/apps/）</li>
+<li>Google Translate（https://translate.google.com/about/）。**</li>
+</ul>
+<hr>
+<h2 id="眼前字幕体验组合"><a class="header" href="#眼前字幕体验组合">眼前字幕体验组合</a></h2>
+<p>**Even Realities G1/G2（https://www.evenrealities.com/g1）</p>
+<ul>
+<li>JotMe（https://www.jotme.io/）或 Akkadu（https://www.akkadu.ai/）</li>
+<li>讯飞同传（https://tongchuan.iflyrec.com/）。**</li>
+</ul>
+<hr>
+<p>我的最终建议仍然是：</p>
+<p><strong>先别急着买 AI 耳机或 AI 眼镜。先把 JotMe/Akkadu + 讯飞同传 + 清晰音频输入 + 有线耳机这套跑通。</strong>
+当这套流程稳定之后，再根据你的真实痛点决定是否加 PLAUD、DJI/RØDE 麦克风、Timekettle 翻译耳机或 Even Realities 智能眼镜。</p>
+<hr>
+<h2 id="附录使用说明"><a class="header" href="#附录使用说明">附录使用说明</a></h2>
+<h3 id="这些素材的价值"><a class="header" href="#这些素材的价值">这些素材的价值</a></h3>
+<ol>
+<li><strong>追溯本书硬件篇内容来源</strong>:让读者了解每个推荐的依据</li>
+<li><strong>保留完整调研</strong>:不在本书章节中删减的细节也能查到</li>
+<li><strong>二次研究参考</strong>:读者可以基于这些素材进一步研究</li>
+<li><strong>对比验证</strong>:验证本书内容的准确性</li>
+</ol>
+<h3 id="素材的局限性"><a class="header" href="#素材的局限性">素材的局限性</a></h3>
+<p>⚠️ <strong>重要提示</strong>:</p>
+<ul>
+<li>这些素材<strong>反映创作时的状况</strong></li>
+<li>硬件功能、价格、可用性可能随时间变化</li>
+<li>部分链接可能失效</li>
+<li>建议结合本书正文章节阅读</li>
+</ul>
+<h3 id="持续更新"><a class="header" href="#持续更新">持续更新</a></h3>
+<p>如果你发现:</p>
+<ul>
+<li>链接失效</li>
+<li>信息过时</li>
+<li>有更新的内容</li>
+</ul>
+<p>加微信 15600871059,加入【专业译员工具社群】,共同维护这份资料的准确性。</p>
+<hr>
+<blockquote>
+<p>💬 加微信 15600871059,加入【专业译员工具社群】,享每月软硬件评测、AI 同传企业培训、AI 工具选型咨询、共享术语表与配置文件、会员互测口音识别效果等福利。</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../appendix/original-research.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../changelog.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../appendix/original-research.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../changelog.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

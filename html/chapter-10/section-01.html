@@ -1,0 +1,594 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>10.1 术语表的建立与使用 - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/chapter-10/section-01.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="101-术语表的建立与使用"><a class="header" href="#101-术语表的建立与使用">10.1 术语表的建立与使用</a></h1>
+<p>术语表是提升同传质量的<strong>最有效手段</strong>之一,本节讲解如何建立和使用。</p>
+<h2 id="为什么术语表如此重要"><a class="header" href="#为什么术语表如此重要">为什么术语表如此重要</a></h2>
+<h3 id="案例对比"><a class="header" href="#案例对比">案例对比</a></h3>
+<h4 id="不用术语表"><a class="header" href="#不用术语表">不用术语表</a></h4>
+<pre><code>原: Sam Altman, CEO of OpenAI, discusses GPT-5.
+错识别: Sam Old Man, CEO of OpenAI, discusses GBT-5.
+错翻译: 萨姆·老人,OpenAI 的 CEO,讨论 GBT-5。
+</code></pre>
+<h4 id="用术语表"><a class="header" href="#用术语表">用术语表</a></h4>
+<pre><code>术语表:
+- Sam Altman
+- OpenAI
+- GPT-5
+
+正识别: Sam Altman, CEO of OpenAI, discusses GPT-5.
+正翻译: 萨姆·奥特曼,OpenAI 的 CEO,讨论 GPT-5。
+</code></pre>
+<p>差距明显。</p>
+<h2 id="术语表的核心价值"><a class="header" href="#术语表的核心价值">术语表的核心价值</a></h2>
+<ol>
+<li><strong>提升识别准确率</strong>: 5-15% 提升</li>
+<li><strong>统一术语翻译</strong>: 避免同一术语多种翻译</li>
+<li><strong>节省时间</strong>: 不用每次手动校对</li>
+<li><strong>提升专业度</strong>: 翻译听起来更专业</li>
+</ol>
+<h2 id="术语表内容"><a class="header" href="#术语表内容">术语表内容</a></h2>
+<h3 id="应该包括"><a class="header" href="#应该包括">应该包括</a></h3>
+<h4 id="1-人名"><a class="header" href="#1-人名">1. 人名</a></h4>
+<pre><code>- Sam Altman → 萨姆·奥特曼
+- Geoffrey Hinton → 杰弗里·辛顿
+- Sundar Pichai → 桑达尔·皮查伊
+</code></pre>
+<h4 id="2-公司机构名"><a class="header" href="#2-公司机构名">2. 公司/机构名</a></h4>
+<pre><code>- OpenAI → OpenAI(保持)
+- Anthropic → Anthropic(保持)
+- 中国科学院 → Chinese Academy of Sciences
+</code></pre>
+<h4 id="3-产品名"><a class="header" href="#3-产品名">3. 产品名</a></h4>
+<pre><code>- ChatGPT → ChatGPT
+- Claude → Claude
+- Gemini → Gemini
+</code></pre>
+<h4 id="4-专业术语"><a class="header" href="#4-专业术语">4. 专业术语</a></h4>
+<pre><code>- machine learning → 机器学习
+- deep learning → 深度学习
+- transformer → Transformer架构
+- attention mechanism → 注意力机制
+</code></pre>
+<h4 id="5-缩写"><a class="header" href="#5-缩写">5. 缩写</a></h4>
+<pre><code>- LLM → 大语言模型
+- GPT → GPT(保持)
+- API → API(保持)
+- SaaS → 软件即服务
+</code></pre>
+<h4 id="6-行业特定词汇"><a class="header" href="#6-行业特定词汇">6. 行业特定词汇</a></h4>
+<p>医疗:</p>
+<pre><code>- aneurysm → 动脉瘤
+- hypertension → 高血压
+</code></pre>
+<p>法律:</p>
+<pre><code>- jurisdiction → 管辖权
+- liability → 法律责任
+</code></pre>
+<p>金融:</p>
+<pre><code>- ROI → 投资回报率
+- IPO → 首次公开募股
+</code></pre>
+<h4 id="7-项目代号"><a class="header" href="#7-项目代号">7. 项目代号</a></h4>
+<pre><code>- Project Apollo → 阿波罗项目
+- Operation X → X 行动
+</code></pre>
+<h2 id="术语表格式"><a class="header" href="#术语表格式">术语表格式</a></h2>
+<h3 id="推荐格式-json"><a class="header" href="#推荐格式-json">推荐格式: JSON</a></h3>
+<pre><code class="language-json">{
+  "terms": [
+    {
+      "source": "Sam Altman",
+      "target": "萨姆·奥特曼",
+      "category": "person",
+      "context": "OpenAI CEO"
+    },
+    {
+      "source": "OpenAI",
+      "target": "OpenAI",
+      "category": "company"
+    },
+    {
+      "source": "GPT-5",
+      "target": "GPT-5",
+      "category": "product"
+    },
+    {
+      "source": "machine learning",
+      "target": "机器学习",
+      "category": "term"
+    }
+  ]
+}
+</code></pre>
+<h3 id="简单格式-tsv"><a class="header" href="#简单格式-tsv">简单格式: TSV</a></h3>
+<pre><code>Sam Altman	萨姆·奥特曼	person
+OpenAI	OpenAI	company
+GPT-5	GPT-5	product
+machine learning	机器学习	term
+</code></pre>
+<h3 id="excelsheet-格式"><a class="header" href="#excelsheet-格式">Excel/Sheet 格式</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Source (英文)</th><th>Target (中文)</th><th>Category</th></tr>
+</thead>
+<tbody>
+<tr><td>Sam Altman</td><td>萨姆·奥特曼</td><td>person</td></tr>
+<tr><td>OpenAI</td><td>OpenAI</td><td>company</td></tr>
+<tr><td>GPT-5</td><td>GPT-5</td><td>product</td></tr>
+<tr><td>machine learning</td><td>机器学习</td><td>term</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="各工具的术语表导入"><a class="header" href="#各工具的术语表导入">各工具的术语表导入</a></h2>
+<h3 id="讯飞同传"><a class="header" href="#讯飞同传">讯飞同传</a></h3>
+<h4 id="导入热词"><a class="header" href="#导入热词">导入热词</a></h4>
+<ol>
+<li>主界面 → 效果优化(或热词管理)</li>
+<li>添加热词</li>
+<li>输入术语 + 权重(默认 5)</li>
+<li>保存</li>
+</ol>
+<h4 id="高级批量导入"><a class="header" href="#高级批量导入">高级:批量导入</a></h4>
+<ol>
+<li>准备 TXT 文件,每行一个术语</li>
+<li>批量导入功能</li>
+<li>一次导入数百个</li>
+</ol>
+<h4 id="限制"><a class="header" href="#限制">限制</a></h4>
+<ul>
+<li>单个用户热词数量有限制(通常 200-500)</li>
+<li>企业版可更多</li>
+</ul>
+<h3 id="macwhisper"><a class="header" href="#macwhisper">MacWhisper</a></h3>
+<h4 id="custom-vocabulary"><a class="header" href="#custom-vocabulary">Custom Vocabulary</a></h4>
+<ol>
+<li>Settings → Vocabulary</li>
+<li>添加术语</li>
+<li>提示模型优先使用</li>
+</ol>
+<h3 id="buzz"><a class="header" href="#buzz">Buzz</a></h3>
+<h4 id="通过翻译-api-的-system-prompt"><a class="header" href="#通过翻译-api-的-system-prompt">通过翻译 API 的 system prompt</a></h4>
+<pre><code>You are a translator. Use the following terminology:
+- Sam Altman → 萨姆·奥特曼
+- OpenAI → OpenAI
+- GPT-5 → GPT-5
+- machine learning → 机器学习
+...
+
+Translate the following text from English to Simplified Chinese.
+</code></pre>
+<h3 id="沉浸式翻译"><a class="header" href="#沉浸式翻译">沉浸式翻译</a></h3>
+<h4 id="自定义术语表"><a class="header" href="#自定义术语表">自定义术语表</a></h4>
+<ol>
+<li>设置 → 术语表</li>
+<li>添加术语对</li>
+<li>翻译时自动应用</li>
+</ol>
+<h3 id="kudowordly"><a class="header" href="#kudowordly">KUDO/Wordly</a></h3>
+<p>企业级方案通常有完善的术语管理:</p>
+<ul>
+<li>上传术语表</li>
+<li>团队共享</li>
+<li>多场景管理</li>
+</ul>
+<h2 id="术语表的来源"><a class="header" href="#术语表的来源">术语表的来源</a></h2>
+<h3 id="如何收集术语"><a class="header" href="#如何收集术语">如何收集术语</a></h3>
+<h4 id="1-提前阅读材料"><a class="header" href="#1-提前阅读材料">1. 提前阅读材料</a></h4>
+<ul>
+<li>演讲 PPT</li>
+<li>论文摘要</li>
+<li>公司介绍</li>
+<li>项目文档</li>
+</ul>
+<h4 id="2-调研讲者"><a class="header" href="#2-调研讲者">2. 调研讲者</a></h4>
+<ul>
+<li>Google Scholar 搜索</li>
+<li>讲者过往演讲</li>
+<li>研究方向</li>
+</ul>
+<h4 id="3-行业标准"><a class="header" href="#3-行业标准">3. 行业标准</a></h4>
+<ul>
+<li>行业术语表(网上很多)</li>
+<li>国家/国际标准</li>
+<li>学术词典</li>
+</ul>
+<h4 id="4-ai-辅助生成"><a class="header" href="#4-ai-辅助生成">4. AI 辅助生成</a></h4>
+<p>让 ChatGPT/Claude 生成:</p>
+<pre><code>Prompt:
+请生成一份关于人工智能领域的核心术语表,
+包含 50 个最常用的术语,英文+中文翻译。
+要求:
+- 每行一个术语
+- 格式: 英文术语\t中文翻译
+</code></pre>
+<h2 id="术语表的维护"><a class="header" href="#术语表的维护">术语表的维护</a></h2>
+<h3 id="持续更新"><a class="header" href="#持续更新">持续更新</a></h3>
+<p>每次会议/讲座后:</p>
+<ol>
+<li>整理本次的新术语</li>
+<li>加入主术语表</li>
+<li>标记常用术语</li>
+</ol>
+<h3 id="分类管理"><a class="header" href="#分类管理">分类管理</a></h3>
+<p>按领域分类:</p>
+<pre><code>术语表/
+├── general.json         通用术语
+├── ai_ml.json          AI/机器学习
+├── medical.json        医学
+├── finance.json        金融
+├── legal.json          法律
+├── company_xxx.json    公司专属
+└── speaker_xxx.json    讲者专属
+</code></pre>
+<h3 id="版本控制"><a class="header" href="#版本控制">版本控制</a></h3>
+<p>用 Git 管理:</p>
+<pre><code class="language-bash">git init terminology
+git add *.json
+git commit -m "Initial glossary"
+</code></pre>
+<p>每次更新提交,保留历史。</p>
+<h3 id="团队共享"><a class="header" href="#团队共享">团队共享</a></h3>
+<p>公司团队:</p>
+<ul>
+<li>中央术语库</li>
+<li>团队成员共享</li>
+<li>协作维护</li>
+</ul>
+<h2 id="术语表的高级用法"><a class="header" href="#术语表的高级用法">术语表的高级用法</a></h2>
+<h3 id="1-上下文相关术语"><a class="header" href="#1-上下文相关术语">1. 上下文相关术语</a></h3>
+<p>同一个词在不同上下文有不同翻译:</p>
+<pre><code>{
+  "source": "interest",
+  "translations": [
+    {
+      "context": "finance",
+      "target": "利息"
+    },
+    {
+      "context": "general",
+      "target": "兴趣"
+    }
+  ]
+}
+</code></pre>
+<h3 id="2-模糊匹配"><a class="header" href="#2-模糊匹配">2. 模糊匹配</a></h3>
+<p>部分工具支持模糊匹配:</p>
+<pre><code>源: "GPT-4o"
+术语表条目: "GPT-4"
+依然能匹配
+</code></pre>
+<h3 id="3-优先级"><a class="header" href="#3-优先级">3. 优先级</a></h3>
+<p>术语之间可以设置优先级:</p>
+<pre><code>高优先级: 项目代号、专属人名
+中优先级: 行业术语
+低优先级: 通用词汇
+</code></pre>
+<h3 id="4-ai-prompt-集成"><a class="header" href="#4-ai-prompt-集成">4. AI Prompt 集成</a></h3>
+<p>把术语表融入 LLM Prompt:</p>
+<pre><code>System Prompt:
+You are a professional translator. 
+ALWAYS use these specific translations:
+[术语表内容]
+
+Translate the following text accurately and naturally.
+</code></pre>
+<h2 id="实战案例-ai-学术讲座术语表"><a class="header" href="#实战案例-ai-学术讲座术语表">实战案例: AI 学术讲座术语表</a></h2>
+<h3 id="完整术语表示例"><a class="header" href="#完整术语表示例">完整术语表示例</a></h3>
+<pre><code class="language-json">{
+  "people": [
+    {"source": "Sam Altman", "target": "萨姆·奥特曼"},
+    {"source": "Geoffrey Hinton", "target": "杰弗里·辛顿"},
+    {"source": "Yoshua Bengio", "target": "约书亚·本吉奥"},
+    {"source": "Andrew Ng", "target": "吴恩达"},
+    {"source": "Yann LeCun", "target": "杨立昆"},
+    {"source": "Demis Hassabis", "target": "戴米斯·哈萨比斯"}
+  ],
+  
+  "companies": [
+    {"source": "OpenAI", "target": "OpenAI"},
+    {"source": "Anthropic", "target": "Anthropic"},
+    {"source": "DeepMind", "target": "DeepMind"},
+    {"source": "Google AI", "target": "Google AI"},
+    {"source": "Meta AI", "target": "Meta AI"}
+  ],
+  
+  "products": [
+    {"source": "ChatGPT", "target": "ChatGPT"},
+    {"source": "Claude", "target": "Claude"},
+    {"source": "Gemini", "target": "Gemini"},
+    {"source": "GPT-4", "target": "GPT-4"},
+    {"source": "GPT-5", "target": "GPT-5"}
+  ],
+  
+  "terms": [
+    {"source": "machine learning", "target": "机器学习"},
+    {"source": "deep learning", "target": "深度学习"},
+    {"source": "neural network", "target": "神经网络"},
+    {"source": "transformer", "target": "Transformer 架构"},
+    {"source": "attention mechanism", "target": "注意力机制"},
+    {"source": "self-attention", "target": "自注意力"},
+    {"source": "embeddings", "target": "嵌入"},
+    {"source": "fine-tuning", "target": "微调"},
+    {"source": "prompt engineering", "target": "提示工程"},
+    {"source": "RAG", "target": "检索增强生成"},
+    {"source": "RLHF", "target": "基于人类反馈的强化学习"},
+    {"source": "AGI", "target": "通用人工智能"},
+    {"source": "alignment", "target": "对齐"},
+    {"source": "hallucination", "target": "幻觉(模型)"},
+    {"source": "few-shot learning", "target": "少样本学习"},
+    {"source": "zero-shot", "target": "零样本"},
+    {"source": "chain-of-thought", "target": "思维链"},
+    {"source": "emergent abilities", "target": "涌现能力"}
+  ],
+  
+  "abbreviations": [
+    {"source": "LLM", "target": "大语言模型"},
+    {"source": "API", "target": "API"},
+    {"source": "GPU", "target": "GPU"},
+    {"source": "TPU", "target": "TPU"},
+    {"source": "NLP", "target": "自然语言处理"},
+    {"source": "CV", "target": "计算机视觉"},
+    {"source": "RL", "target": "强化学习"},
+    {"source": "SFT", "target": "监督微调"}
+  ]
+}
+</code></pre>
+<h3 id="使用效果"><a class="header" href="#使用效果">使用效果</a></h3>
+<ul>
+<li>识别准确率提升 10-15%</li>
+<li>翻译一致性显著改善</li>
+<li>重要名词不再出错</li>
+</ul>
+<h2 id="本节小结"><a class="header" href="#本节小结">本节小结</a></h2>
+<ul>
+<li>✅ 术语表是提升同传质量的<strong>最有效手段</strong></li>
+<li>✅ 涵盖人名、公司、产品、术语、缩写</li>
+<li>✅ 每个工具都有自己的导入方式</li>
+<li>✅ 持续维护和更新</li>
+<li>✅ 分类管理,团队共享</li>
+</ul>
+<h2 id="下一步"><a class="header" href="#下一步">下一步</a></h2>
+<p><a href="./section-02.html">10.2 双屏/多屏布置</a></p>
+<hr>
+<blockquote>
+<p>💬 <strong>术语表分享</strong>: 加微信 15600871059(【专业译员工具社群】) 获取常见领域的现成术语表。</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapter-10/index.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapter-10/section-02.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapter-10/index.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapter-10/section-02.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

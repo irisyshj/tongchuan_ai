@@ -1,0 +1,901 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>3.3 Buzz (Windows/Linux) - 2026 实时翻译 AI 工具全攻略: 软件和智能硬件</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-2459343d.css">
+        <link rel="stylesheet" href="../css/chrome-ae938929.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-61439c4d.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-95a77806.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">2026 实时翻译 AI 工具全攻略: 软件和智能硬件</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/irisyshj/tongchuan_ai/edit/main/src/chapter-03/section-03.md" title="Suggest an edit" aria-label="Suggest an edit" rel="edit">
+                            <span class=fa-svg id="git-edit-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M421.7 220.3l-11.3 11.3-22.6 22.6-205 205c-6.6 6.6-14.8 11.5-23.8 14.1L30.8 511c-8.4 2.5-17.5 .2-23.7-6.1S-1.5 489.7 1 481.2L38.7 353.1c2.6-9 7.5-17.2 14.1-23.8l205-205 22.6-22.6 11.3-11.3 33.9 33.9 62.1 62.1 33.9 33.9zM96 353.9l-9.3 9.3c-.9 .9-1.6 2.1-2 3.4l-25.3 86 86-25.3c1.3-.4 2.5-1.1 3.4-2l9.3-9.3H112c-8.8 0-16-7.2-16-16V353.9zM453.3 19.3l39.4 39.4c25 25 25 65.5 0 90.5l-14.5 14.5-22.6 22.6-11.3 11.3-33.9-33.9-62.1-62.1L314.3 67.7l11.3-11.3 22.6-22.6 14.5-14.5c25-25 65.5-25 90.5 0z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="33-buzzwindowslinux"><a class="header" href="#33-buzzwindowslinux">3.3 Buzz(Windows/Linux)</a></h1>
+<p>Buzz 是 Windows/Linux 平台上<strong>最适合普通用户</strong>的开源 Whisper 工具。如果你是 Windows 用户,这是免费方案的首选。</p>
+<h2 id="快速概览"><a class="header" href="#快速概览">快速概览</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>信息</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>官方网址</strong></td><td>https://buzzcaptions.com</td></tr>
+<tr><td><strong>GitHub</strong></td><td>https://github.com/chidiwilliams/buzz</td></tr>
+<tr><td><strong>下载页</strong></td><td>https://github.com/chidiwilliams/buzz/releases</td></tr>
+<tr><td><strong>支持平台</strong></td><td>Windows / macOS / Linux</td></tr>
+<tr><td><strong>价格</strong></td><td><strong>完全免费开源</strong></td></tr>
+<tr><td><strong>支持语言</strong></td><td>99+ 语言(Whisper 模型)</td></tr>
+<tr><td><strong>延迟</strong></td><td>取决于硬件,1-5 秒</td></tr>
+<tr><td><strong>隐私</strong></td><td>⭐⭐⭐⭐⭐ 完全本地</td></tr>
+<tr><td><strong>难度</strong></td><td>⭐⭐⭐(中等)</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="为什么选-buzz"><a class="header" href="#为什么选-buzz">为什么选 Buzz</a></h2>
+<h3 id="优势"><a class="header" href="#优势">优势</a></h3>
+<h4 id="1-完全免费开源"><a class="header" href="#1-完全免费开源">1. 完全免费开源</a></h4>
+<ul>
+<li>没有任何付费墙</li>
+<li>源代码在 GitHub</li>
+<li>持续维护更新</li>
+<li>社区活跃</li>
+</ul>
+<h4 id="2-强大的-whisper-引擎"><a class="header" href="#2-强大的-whisper-引擎">2. 强大的 Whisper 引擎</a></h4>
+<ul>
+<li>支持所有 Whisper 模型</li>
+<li>Faster-Whisper 后端(快 2-3 倍)</li>
+<li>支持 GPU 加速(NVIDIA CUDA / Apple Metal)</li>
+<li>支持 OpenVINO(Intel)</li>
+</ul>
+<h4 id="3-跨平台"><a class="header" href="#3-跨平台">3. 跨平台</a></h4>
+<ul>
+<li>Windows 7+</li>
+<li>macOS 10.15+</li>
+<li>Linux(多个发行版)</li>
+<li>同一界面,体验一致</li>
+</ul>
+<h4 id="4-多种功能"><a class="header" href="#4-多种功能">4. 多种功能</a></h4>
+<ul>
+<li>实时麦克风转写</li>
+<li>文件批量转写</li>
+<li>实时翻译(配合 LLM API)</li>
+<li>多种字幕格式导出</li>
+</ul>
+<h4 id="5-隐私至上"><a class="header" href="#5-隐私至上">5. 隐私至上</a></h4>
+<ul>
+<li>完全本地处理</li>
+<li>数据不上传</li>
+<li>适合涉密场合</li>
+<li>可断网使用</li>
+</ul>
+<h3 id="局限"><a class="header" href="#局限">局限</a></h3>
+<h4 id="1-需要硬件支持"><a class="header" href="#1-需要硬件支持">1. 需要硬件支持</a></h4>
+<ul>
+<li>大模型需要独立显卡或苹果芯片</li>
+<li>CPU 模式较慢</li>
+<li>至少 5GB 显存推荐</li>
+</ul>
+<h4 id="2-配置稍复杂"><a class="header" href="#2-配置稍复杂">2. 配置稍复杂</a></h4>
+<ul>
+<li>需要选择模型</li>
+<li>需要配置后端</li>
+<li>需要管理依赖</li>
+</ul>
+<h4 id="3-中文翻译需要-api"><a class="header" href="#3-中文翻译需要-api">3. 中文翻译需要 API</a></h4>
+<ul>
+<li>Whisper 原生不支持中文翻译</li>
+<li>需要配合 OpenAI/DeepSeek 等 API</li>
+<li>增加配置步骤</li>
+</ul>
+<h4 id="4-数字签名问题"><a class="header" href="#4-数字签名问题">4. 数字签名问题</a></h4>
+<ul>
+<li>Windows 上无签名,会弹警告</li>
+<li>需要手动允许运行</li>
+</ul>
+<h2 id="下载与安装"><a class="header" href="#下载与安装">下载与安装</a></h2>
+<h3 id="windows-安装"><a class="header" href="#windows-安装">Windows 安装</a></h3>
+<h4 id="步骤-1-下载安装包"><a class="header" href="#步骤-1-下载安装包">步骤 1: 下载安装包</a></h4>
+<p>访问 GitHub Releases:</p>
+<pre><code>https://github.com/chidiwilliams/buzz/releases
+</code></pre>
+<p>找到最新版本的 Windows 安装包:</p>
+<ul>
+<li><code>Buzz-x.x.x-windows.exe</code>(推荐)</li>
+<li>或 <code>Buzz-x.x.x.zip</code>(便携版)</li>
+</ul>
+<p>文件大小: 约 200-300 MB</p>
+<h4 id="步骤-2-处理未知发布者警告"><a class="header" href="#步骤-2-处理未知发布者警告">步骤 2: 处理“未知发布者“警告</a></h4>
+<p>由于 Buzz 是开源项目,没有微软的数字签名,Windows 会弹出警告。</p>
+<p><strong>操作步骤</strong>:</p>
+<ol>
+<li>双击 <code>Buzz-x.x.x.exe</code></li>
+<li>弹出 “Windows 已保护你的电脑” 警告</li>
+<li>点击 <strong>“更多信息”</strong></li>
+<li>看到 “应用: Buzz” 等信息</li>
+<li>点击 <strong>“仍要运行”</strong></li>
+<li>进入安装向导</li>
+</ol>
+<p>⚠️ <strong>安全提示</strong>: 只从官方 GitHub Releases 下载,不要从第三方下载站。</p>
+<h4 id="步骤-3-完成安装"><a class="header" href="#步骤-3-完成安装">步骤 3: 完成安装</a></h4>
+<ol>
+<li>选择安装路径(默认即可)</li>
+<li>选择是否创建桌面快捷方式</li>
+<li>点击 “Install”</li>
+<li>等待安装完成</li>
+<li>启动 Buzz</li>
+</ol>
+<h3 id="macos-安装"><a class="header" href="#macos-安装">macOS 安装</a></h3>
+<p>虽然 macOS 用户更推荐 MacWhisper,但 Buzz 也是免费选项。</p>
+<h4 id="步骤-1-下载"><a class="header" href="#步骤-1-下载">步骤 1: 下载</a></h4>
+<p>下载 <code>Buzz-x.x.x.dmg</code></p>
+<h4 id="步骤-2-安装"><a class="header" href="#步骤-2-安装">步骤 2: 安装</a></h4>
+<ol>
+<li>双击 <code>.dmg</code></li>
+<li>拖到“应用程序“</li>
+<li>第一次打开:
+<ul>
+<li>系统设置 → 隐私与安全性</li>
+<li>允许“仍要打开“</li>
+</ul>
+</li>
+</ol>
+<h3 id="linux-安装"><a class="header" href="#linux-安装">Linux 安装</a></h3>
+<h4 id="ubuntudebian"><a class="header" href="#ubuntudebian">Ubuntu/Debian</a></h4>
+<pre><code class="language-bash"># 下载 .deb 包
+wget https://github.com/chidiwilliams/buzz/releases/latest/download/buzz_x.x.x_amd64.deb
+
+# 安装
+sudo dpkg -i buzz_x.x.x_amd64.deb
+
+# 解决依赖
+sudo apt-get install -f
+</code></pre>
+<h4 id="其他-linux-发行版"><a class="header" href="#其他-linux-发行版">其他 Linux 发行版</a></h4>
+<p>从 GitHub Releases 下载 AppImage 文件,赋予执行权限:</p>
+<pre><code class="language-bash">chmod +x Buzz-x.x.x.AppImage
+./Buzz-x.x.x.AppImage
+</code></pre>
+<h2 id="首次配置"><a class="header" href="#首次配置">首次配置</a></h2>
+<h3 id="步骤-1-启动-buzz"><a class="header" href="#步骤-1-启动-buzz">步骤 1: 启动 Buzz</a></h3>
+<p>启动后会看到主界面,有几个主要功能:</p>
+<ul>
+<li><strong>Live Recording</strong>: 实时录音转写</li>
+<li><strong>File Transcription</strong>: 文件转写</li>
+<li><strong>Settings</strong>: 设置</li>
+</ul>
+<h3 id="步骤-2-进入设置"><a class="header" href="#步骤-2-进入设置">步骤 2: 进入设置</a></h3>
+<p>点击右上角的 <strong>设置图标</strong>(齿轮),进入设置界面。</p>
+<h3 id="步骤-3-配置模型"><a class="header" href="#步骤-3-配置模型">步骤 3: 配置模型</a></h3>
+<p>在 <strong>Models</strong> 标签页:</p>
+<h4 id="选择模型类型"><a class="header" href="#选择模型类型">选择模型类型</a></h4>
+<p>Buzz 支持多种 Whisper 实现:</p>
+<ol>
+<li><strong>OpenAI Whisper</strong>(原版,慢)</li>
+<li><strong>Faster Whisper</strong>(推荐,快 2-3 倍)</li>
+<li><strong>Whisper.cpp</strong>(快,精度略低)</li>
+<li><strong>OpenAI API</strong>(云端,需 Key)</li>
+</ol>
+<p><strong>推荐选择</strong>: <strong>Faster Whisper</strong></p>
+<h4 id="选择模型大小"><a class="header" href="#选择模型大小">选择模型大小</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>模型</th><th>文件大小</th><th>显存</th><th>速度</th><th>精度</th></tr>
+</thead>
+<tbody>
+<tr><td>tiny</td><td>75 MB</td><td>1 GB</td><td>极快</td><td>低</td></tr>
+<tr><td>base</td><td>150 MB</td><td>1 GB</td><td>快</td><td>中低</td></tr>
+<tr><td>small</td><td>500 MB</td><td>2 GB</td><td>较快</td><td>中</td></tr>
+<tr><td>medium</td><td>1.5 GB</td><td>5 GB</td><td>中</td><td>高</td></tr>
+<tr><td><strong>large-v3</strong></td><td><strong>3 GB</strong></td><td><strong>10 GB</strong></td><td><strong>慢</strong></td><td><strong>极高</strong></td></tr>
+<tr><td><strong>large-v3-turbo</strong></td><td><strong>1.5 GB</strong></td><td><strong>6 GB</strong></td><td><strong>较快</strong></td><td><strong>接近 v3</strong></td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="推荐模型"><a class="header" href="#推荐模型">推荐模型</a></h4>
+<ul>
+<li><strong>新手/低配电脑</strong>: small 或 medium</li>
+<li><strong>中配电脑(GTX 1660 / RTX 3050)</strong>: medium</li>
+<li><strong>高配电脑(RTX 3060+)</strong>: large-v3-turbo</li>
+<li><strong>顶配电脑(RTX 4070+)</strong>: large-v3</li>
+</ul>
+<h4 id="下载模型"><a class="header" href="#下载模型">下载模型</a></h4>
+<ol>
+<li>选择模型</li>
+<li>点击 “Download”</li>
+<li>等待下载(几百 MB 到几 GB)</li>
+<li>国内用户可能需要代理</li>
+</ol>
+<h3 id="步骤-4-配置硬件加速"><a class="header" href="#步骤-4-配置硬件加速">步骤 4: 配置硬件加速</a></h3>
+<h4 id="nvidia-gpu-用户推荐"><a class="header" href="#nvidia-gpu-用户推荐">NVIDIA GPU 用户(推荐)</a></h4>
+<ol>
+<li>安装 CUDA Toolkit(NVIDIA 官网)</li>
+<li>Buzz 设置中选择 “CUDA” 后端</li>
+<li>速度可提升 3-5 倍</li>
+</ol>
+<h4 id="amd-gpu-用户"><a class="header" href="#amd-gpu-用户">AMD GPU 用户</a></h4>
+<ol>
+<li>选择 “DirectML” 后端(Windows)</li>
+<li>速度提升 2 倍左右</li>
+</ol>
+<h4 id="cpu-用户"><a class="header" href="#cpu-用户">CPU 用户</a></h4>
+<ol>
+<li>选择 “CPU” 后端</li>
+<li>速度较慢,建议用 small 模型</li>
+</ol>
+<h3 id="步骤-5-配置音频源"><a class="header" href="#步骤-5-配置音频源">步骤 5: 配置音频源</a></h3>
+<p>在 <strong>Live Recording</strong> 界面:</p>
+<h4 id="输入设备选择"><a class="header" href="#输入设备选择">输入设备选择</a></h4>
+<ol>
+<li>点击 “Input Source”</li>
+<li>选择对应的虚拟声卡:
+<ul>
+<li><strong>CABLE Output (VB-Audio Virtual Cable)</strong>(VB-CABLE 用户)</li>
+<li><strong>Stereo Mix(立体声混音)</strong>(系统自带用户)</li>
+</ul>
+</li>
+<li>测试音量条是否跳动</li>
+</ol>
+<p>如果没有这些选项,<strong>回顾<a href="../chapter-01/README.html">第一章</a>的虚拟声卡配置</strong>。</p>
+<h2 id="实时转写使用"><a class="header" href="#实时转写使用">实时转写使用</a></h2>
+<h3 id="基础流程"><a class="header" href="#基础流程">基础流程</a></h3>
+<h4 id="步骤-1-进入-live-recording"><a class="header" href="#步骤-1-进入-live-recording">步骤 1: 进入 Live Recording</a></h4>
+<p>主界面点击 <strong>“Live Recording”</strong> 按钮。</p>
+<h4 id="步骤-2-配置参数"><a class="header" href="#步骤-2-配置参数">步骤 2: 配置参数</a></h4>
+<ul>
+<li><strong>Source Language</strong>: English(或锁定其他语言)</li>
+<li><strong>Task</strong>:
+<ul>
+<li><strong>Transcribe</strong>: 转写为原语言</li>
+<li><strong>Translate</strong>: 翻译为英文(Whisper 原生只支持英文)</li>
+</ul>
+</li>
+<li><strong>Model</strong>: 选择已下载的模型</li>
+</ul>
+<h4 id="步骤-3-开始录制"><a class="header" href="#步骤-3-开始录制">步骤 3: 开始录制</a></h4>
+<ol>
+<li>点击 <strong>“Record”</strong> 按钮</li>
+<li>在另一个 App 播放视频或讲话</li>
+<li>字幕会实时出现</li>
+<li>你会看到:
+<ul>
+<li>实时转写文本</li>
+<li>时间戳</li>
+<li>置信度(部分模型)</li>
+</ul>
+</li>
+</ol>
+<h4 id="步骤-4-演示窗口模式"><a class="header" href="#步骤-4-演示窗口模式">步骤 4: 演示窗口模式</a></h4>
+<p>Buzz 有一个特别功能: <strong>Presentation Window</strong>(演示窗口)。</p>
+<p>适合译员/讲座使用:</p>
+<ol>
+<li>启动后点击 “Presentation Window” 按钮</li>
+<li>弹出全屏字幕窗口</li>
+<li>字幕大字号显示</li>
+<li>适合给观众看</li>
+</ol>
+<h4 id="步骤-5-结束录制"><a class="header" href="#步骤-5-结束录制">步骤 5: 结束录制</a></h4>
+<ol>
+<li>点击 “Stop”</li>
+<li>选择保存格式:
+<ul>
+<li><strong>TXT</strong>: 纯文本</li>
+<li><strong>SRT</strong>: 字幕文件</li>
+<li><strong>VTT</strong>: Web 字幕</li>
+<li><strong>JSON</strong>: 含时间戳的结构化数据</li>
+</ul>
+</li>
+<li>选择保存位置</li>
+</ol>
+<h2 id="实现中文翻译"><a class="header" href="#实现中文翻译">实现中文翻译</a></h2>
+<p>Whisper 原生<strong>只能转写或翻译成英文</strong>,要中文翻译需要额外配置。</p>
+<h3 id="方案-1-buzz-内置-llm-翻译推荐"><a class="header" href="#方案-1-buzz-内置-llm-翻译推荐">方案 1: Buzz 内置 LLM 翻译(推荐)</a></h3>
+<p>Buzz 1.3+ 版本支持 OpenAI 兼容 API。</p>
+<h4 id="配置步骤"><a class="header" href="#配置步骤">配置步骤</a></h4>
+<ol>
+<li>进入 Settings → AI Translation</li>
+<li>启用 “Realtime translation with OpenAI compatible AI”</li>
+<li>配置参数:
+<ul>
+<li><strong>Base URL</strong>: 选择服务商 API 地址</li>
+<li><strong>API Key</strong>: 输入你的 Key</li>
+<li><strong>Model</strong>: 选择模型</li>
+<li><strong>Target Language</strong>: Chinese(中文)</li>
+</ul>
+</li>
+</ol>
+<h4 id="推荐-api-服务"><a class="header" href="#推荐-api-服务">推荐 API 服务</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>服务商</th><th>价格</th><th>质量</th><th>速度</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>DeepSeek</strong></td><td>极便宜(几块钱/月)</td><td>高</td><td>快</td></tr>
+<tr><td>OpenAI(GPT-4o-mini)</td><td>便宜</td><td>高</td><td>快</td></tr>
+<tr><td>OpenAI(GPT-4)</td><td>贵</td><td>极高</td><td>中</td></tr>
+<tr><td>Claude(API)</td><td>中</td><td>极高</td><td>中</td></tr>
+<tr><td>智谱(GLM-4)</td><td>便宜</td><td>高</td><td>快</td></tr>
+<tr><td>月之暗面(Moonshot)</td><td>中</td><td>高</td><td>中</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="deepseek-配置示例"><a class="header" href="#deepseek-配置示例">DeepSeek 配置示例</a></h4>
+<p>DeepSeek 是国产高性价比选择:</p>
+<ol>
+<li>注册 https://platform.deepseek.com/</li>
+<li>充值(¥10 可用很久)</li>
+<li>创建 API Key</li>
+<li>Buzz 中配置:
+<pre><code>Base URL: https://api.deepseek.com/v1
+API Key: sk-xxx(你的 Key)
+Model: deepseek-chat
+Target Language: Chinese
+</code></pre>
+</li>
+</ol>
+<h3 id="方案-2-手动配合其他翻译工具"><a class="header" href="#方案-2-手动配合其他翻译工具">方案 2: 手动配合其他翻译工具</a></h3>
+<p>如果不想配 API:</p>
+<ol>
+<li>Buzz 转写英文</li>
+<li>复制英文到 DeepL/Claude/Google 翻译</li>
+<li>得到中文</li>
+</ol>
+<p>适合<strong>偶尔使用</strong>,不适合实时场景。</p>
+<h3 id="方案-3-配合本地大模型"><a class="header" href="#方案-3-配合本地大模型">方案 3: 配合本地大模型</a></h3>
+<p>完全离线的方案:</p>
+<ol>
+<li>安装 Ollama: https://ollama.ai/</li>
+<li>下载本地模型(如 Qwen2.5)</li>
+<li>Buzz 配置 Ollama 的 API:
+<pre><code>Base URL: http://localhost:11434/v1
+API Key: ollama(任意值)
+Model: qwen2.5
+</code></pre>
+</li>
+</ol>
+<p><strong>优势</strong>: 完全离线,极致隐私<br><strong>劣势</strong>: 需要好硬件,速度较慢</p>
+<h2 id="文件批量转写"><a class="header" href="#文件批量转写">文件批量转写</a></h2>
+<p>Buzz 不仅能实时转写,还能处理已有音视频文件。</p>
+<h3 id="单个文件转写"><a class="header" href="#单个文件转写">单个文件转写</a></h3>
+<h4 id="步骤-1-进入-file-transcription"><a class="header" href="#步骤-1-进入-file-transcription">步骤 1: 进入 File Transcription</a></h4>
+<p>主界面点击 “File Transcription”</p>
+<h4 id="步骤-2-选择文件"><a class="header" href="#步骤-2-选择文件">步骤 2: 选择文件</a></h4>
+<p>支持的格式:</p>
+<ul>
+<li><strong>音频</strong>: MP3, WAV, M4A, FLAC, OGG</li>
+<li><strong>视频</strong>: MP4, MOV, MKV, AVI, WebM</li>
+</ul>
+<p>拖入或点击选择文件。</p>
+<h4 id="步骤-3-配置参数"><a class="header" href="#步骤-3-配置参数">步骤 3: 配置参数</a></h4>
+<ul>
+<li>模型选择</li>
+<li>源语言</li>
+<li>任务(Transcribe/Translate)</li>
+<li>输出格式</li>
+</ul>
+<h4 id="步骤-4-开始转写"><a class="header" href="#步骤-4-开始转写">步骤 4: 开始转写</a></h4>
+<ol>
+<li>点击 “Transcribe”</li>
+<li>等待处理完成(取决于文件长度和模型)</li>
+<li>进度条显示当前进度</li>
+</ol>
+<h4 id="步骤-5-查看和导出"><a class="header" href="#步骤-5-查看和导出">步骤 5: 查看和导出</a></h4>
+<ul>
+<li>转写完成后会显示文本</li>
+<li>可以编辑修改</li>
+<li>导出为多种格式</li>
+</ul>
+<h3 id="批量文件处理"><a class="header" href="#批量文件处理">批量文件处理</a></h3>
+<p>可以一次性转写多个文件。</p>
+<h4 id="步骤"><a class="header" href="#步骤">步骤</a></h4>
+<ol>
+<li>File Transcription → “Add Files”</li>
+<li>选择多个文件(可拖拽)</li>
+<li>配置统一参数</li>
+<li>点击 “Start Batch”</li>
+<li>后台逐个处理</li>
+</ol>
+<p>适合:</p>
+<ul>
+<li>大量讲座录音</li>
+<li>视频字幕生成</li>
+<li>历史会议存档</li>
+</ul>
+<h2 id="高级功能"><a class="header" href="#高级功能">高级功能</a></h2>
+<h3 id="1-字幕导出"><a class="header" href="#1-字幕导出">1. 字幕导出</a></h3>
+<p>Buzz 支持多种字幕格式,适合不同用途:</p>
+<h4 id="srt-格式"><a class="header" href="#srt-格式">SRT 格式</a></h4>
+<p>最通用的字幕格式:</p>
+<pre><code class="language-srt">1
+00:00:00,000 --&gt; 00:00:05,000
+Hello, welcome to today's lecture.
+
+2
+00:00:05,000 --&gt; 00:00:10,000
+Today we'll discuss artificial intelligence.
+</code></pre>
+<p>适用: VLC、PotPlayer、剪映、Premiere 等</p>
+<h4 id="vtt-格式"><a class="header" href="#vtt-格式">VTT 格式</a></h4>
+<p>Web 视频字幕:</p>
+<pre><code class="language-vtt">WEBVTT
+
+00:00:00.000 --&gt; 00:00:05.000
+Hello, welcome to today's lecture.
+</code></pre>
+<p>适用: HTML5 视频、YouTube 上传</p>
+<h4 id="json-格式"><a class="header" href="#json-格式">JSON 格式</a></h4>
+<p>包含详细时间戳和元数据:</p>
+<pre><code class="language-json">{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Hello, welcome to today's lecture.",
+      "tokens": [...],
+      "temperature": 0.0
+    }
+  ]
+}
+</code></pre>
+<p>适用: 二次开发、数据分析</p>
+<h3 id="2-多语言切换"><a class="header" href="#2-多语言切换">2. 多语言切换</a></h3>
+<p>Buzz 支持运行时切换语言。</p>
+<h4 id="使用场景"><a class="header" href="#使用场景">使用场景</a></h4>
+<ul>
+<li>多语言会议</li>
+<li>中英混说讲座</li>
+<li>国际研讨会</li>
+</ul>
+<h4 id="操作"><a class="header" href="#操作">操作</a></h4>
+<ol>
+<li>实时录制时,菜单选择新语言</li>
+<li>模型会重新加载</li>
+<li>新语言生效</li>
+</ol>
+<h3 id="3-gpu-加速优化"><a class="header" href="#3-gpu-加速优化">3. GPU 加速优化</a></h3>
+<p>如果你有 NVIDIA GPU,深度优化可大幅提速。</p>
+<h4 id="cuda-安装"><a class="header" href="#cuda-安装">CUDA 安装</a></h4>
+<ol>
+<li>检查 GPU 型号(必须是 NVIDIA)</li>
+<li>下载 CUDA Toolkit:https://developer.nvidia.com/cuda-toolkit</li>
+<li>安装后重启</li>
+<li>Buzz 设置中选择 CUDA 后端</li>
+</ol>
+<h4 id="tensorrt-加速高级"><a class="header" href="#tensorrt-加速高级">TensorRT 加速(高级)</a></h4>
+<p>更激进的加速方式:</p>
+<ol>
+<li>安装 TensorRT</li>
+<li>转换 Whisper 模型为 TensorRT 格式</li>
+<li>速度可提升 5-10 倍</li>
+</ol>
+<p>⚠️ 配置复杂,适合技术用户。</p>
+<h3 id="4-演示窗口presentation-window"><a class="header" href="#4-演示窗口presentation-window">4. 演示窗口(Presentation Window)</a></h3>
+<p>Buzz 的特色功能,非常适合译员。</p>
+<h4 id="启动"><a class="header" href="#启动">启动</a></h4>
+<ol>
+<li>实时录制时,点击 “Presentation Window”</li>
+<li>弹出全屏字幕窗口</li>
+</ol>
+<h4 id="配置"><a class="header" href="#配置">配置</a></h4>
+<ul>
+<li>字号: 36-72 pt</li>
+<li>颜色: 白色字 + 黑色背景</li>
+<li>字幕条数: 显示最近 2-3 行</li>
+<li>透明度: 70%(可选半透明)</li>
+</ul>
+<h4 id="使用场景-1"><a class="header" href="#使用场景-1">使用场景</a></h4>
+<ul>
+<li>给观众看的字幕投屏</li>
+<li>译员盯屏幕</li>
+<li>讲座辅助</li>
+</ul>
+<h2 id="实战配置示例"><a class="header" href="#实战配置示例">实战配置示例</a></h2>
+<h3 id="配置-1-个人英文学习零成本"><a class="header" href="#配置-1-个人英文学习零成本">配置 1: 个人英文学习(零成本)</a></h3>
+<pre><code>模型: Faster Whisper, Small
+后端: CPU(普通电脑) / CUDA(有 GPU)
+源语言: English
+任务: Transcribe
+翻译: 不需要(或后期手动翻译)
+</code></pre>
+<p>成本: 0 元</p>
+<h3 id="配置-2-译员日常辅助低成本"><a class="header" href="#配置-2-译员日常辅助低成本">配置 2: 译员日常辅助(低成本)</a></h3>
+<pre><code>模型: Faster Whisper, Large v3 Turbo
+后端: CUDA(GPU)
+源语言: English
+任务: Transcribe
+翻译: DeepSeek API (Chinese)
+</code></pre>
+<p>成本: &lt; ¥30/月</p>
+<h3 id="配置-3-专业同传辅助中成本"><a class="header" href="#配置-3-专业同传辅助中成本">配置 3: 专业同传辅助(中成本)</a></h3>
+<pre><code>模型: Faster Whisper, Large v3
+后端: CUDA(GPU)
+源语言: English
+任务: Transcribe
+翻译: Claude API(Chinese)
+术语表: 已配置
+演示窗口: 已启用
+</code></pre>
+<p>成本: ¥100-300/月(取决于使用量)</p>
+<h3 id="配置-4-涉密会议完全本地"><a class="header" href="#配置-4-涉密会议完全本地">配置 4: 涉密会议(完全本地)</a></h3>
+<pre><code>模型: Faster Whisper, Large v3
+后端: CUDA / CPU
+源语言: English
+任务: Transcribe
+翻译: 本地 Ollama + Qwen2.5
+存储: 完全本地
+</code></pre>
+<p>成本: 一次性硬件投入</p>
+<h2 id="常见问题"><a class="header" href="#常见问题">常见问题</a></h2>
+<h3 id="问题-1-模型下载失败"><a class="header" href="#问题-1-模型下载失败">问题 1: 模型下载失败</a></h3>
+<p><strong>原因</strong>: 网络问题或 Hugging Face 访问受限</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li><strong>方法 A</strong>: 使用代理</li>
+<li><strong>方法 B</strong>: 手动下载模型
+<ul>
+<li>Hugging Face 镜像: https://hf-mirror.com/</li>
+<li>下载对应模型文件</li>
+<li>放到 Buzz 模型目录:
+<ul>
+<li>Windows: <code>C:\Users\&lt;你&gt;\AppData\Local\Buzz\models\</code></li>
+<li>Linux: <code>~/.cache/whisper/</code></li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<h3 id="问题-2-转写速度极慢"><a class="header" href="#问题-2-转写速度极慢">问题 2: 转写速度极慢</a></h3>
+<p><strong>原因</strong>: CPU 模式或模型太大</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>安装并启用 CUDA(NVIDIA GPU 用户)</li>
+<li>切换到 Faster Whisper 后端</li>
+<li>降低模型大小(Large → Medium)</li>
+<li>使用 large-v3-turbo 替代 large-v3</li>
+</ol>
+<h3 id="问题-3-转写出现乱码"><a class="header" href="#问题-3-转写出现乱码">问题 3: 转写出现乱码</a></h3>
+<p><strong>原因</strong>: 编码问题或模型异常</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>重启 Buzz</li>
+<li>重新下载模型</li>
+<li>切换其他模型测试</li>
+</ol>
+<h3 id="问题-4-出现-cuda-错误"><a class="header" href="#问题-4-出现-cuda-错误">问题 4: 出现 CUDA 错误</a></h3>
+<p><strong>原因</strong>: CUDA 版本不匹配</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>检查 CUDA 版本(命令行: <code>nvcc --version</code>)</li>
+<li>确保 CUDA 11.8 或 12.x</li>
+<li>重新安装 CUDA Toolkit</li>
+<li>重启电脑</li>
+</ol>
+<h3 id="问题-5-录制声音是静音"><a class="header" href="#问题-5-录制声音是静音">问题 5: 录制声音是静音</a></h3>
+<p><strong>原因</strong>: 虚拟声卡未配置或音量为 0</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>回顾第一章虚拟声卡配置</li>
+<li>确认 VB-CABLE 或立体声混音正常工作</li>
+<li>检查音量级别</li>
+</ol>
+<h3 id="问题-6-翻译-api-报错"><a class="header" href="#问题-6-翻译-api-报错">问题 6: 翻译 API 报错</a></h3>
+<p><strong>原因</strong>: API Key 错误或网络问题</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>检查 API Key 是否正确</li>
+<li>确认账户余额</li>
+<li>测试 API 是否可达</li>
+<li>切换其他 API 服务商</li>
+</ol>
+<h3 id="问题-7-buzz-启动崩溃"><a class="header" href="#问题-7-buzz-启动崩溃">问题 7: Buzz 启动崩溃</a></h3>
+<p><strong>原因</strong>: 安装文件损坏或依赖问题</p>
+<p><strong>解决</strong>:</p>
+<ol>
+<li>卸载 Buzz</li>
+<li>删除配置文件:
+<ul>
+<li>Windows: <code>C:\Users\&lt;你&gt;\AppData\Local\Buzz\</code></li>
+<li>Linux: <code>~/.config/Buzz/</code></li>
+</ul>
+</li>
+<li>重新下载安装</li>
+<li>如仍崩溃,GitHub 提交 Issue</li>
+</ol>
+<h2 id="与-macwhisper-对比"><a class="header" href="#与-macwhisper-对比">与 MacWhisper 对比</a></h2>
+<p>很多人问: Buzz vs MacWhisper,哪个好?</p>
+<h3 id="对比表"><a class="header" href="#对比表">对比表</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>维度</th><th>Buzz</th><th>MacWhisper</th></tr>
+</thead>
+<tbody>
+<tr><td>平台</td><td>Win/Mac/Linux</td><td>仅 Mac</td></tr>
+<tr><td>价格</td><td>完全免费</td><td>€19-59</td></tr>
+<tr><td>易用性</td><td>⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td>功能丰富度</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td>Mac 集成</td><td>⭐⭐</td><td>⭐⭐⭐⭐⭐</td></tr>
+<tr><td>自动会议捕获</td><td>否</td><td>是(Pro 版)</td></tr>
+<tr><td>演示窗口</td><td>是</td><td>是</td></tr>
+<tr><td>API 翻译集成</td><td>是</td><td>是</td></tr>
+<tr><td>开发者支持</td><td>GitHub</td><td>邮件/Discord</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="选择建议"><a class="header" href="#选择建议">选择建议</a></h3>
+<ul>
+<li><strong>Mac 用户</strong>: 如果预算允许,MacWhisper Pro 体验更好</li>
+<li><strong>Windows 用户</strong>: Buzz 是首选(MacWhisper 不支持 Windows)</li>
+<li><strong>零预算</strong>: Buzz 是唯一选择</li>
+<li><strong>跨平台</strong>: Buzz(Linux 用户必选)</li>
+</ul>
+<h2 id="我的使用心得"><a class="header" href="#我的使用心得">我的使用心得</a></h2>
+<p>作为 Buzz 多年用户:</p>
+<h3 id="最大优点"><a class="header" href="#最大优点">最大优点</a></h3>
+<ul>
+<li><strong>完全免费</strong>: 无任何付费墙</li>
+<li><strong>持续更新</strong>: GitHub 项目活跃</li>
+<li><strong>跨平台</strong>: 一个工具,多个系统</li>
+<li><strong>隐私好</strong>: 完全本地</li>
+</ul>
+<h3 id="最大痛点"><a class="header" href="#最大痛点">最大痛点</a></h3>
+<ul>
+<li><strong>首次配置稍复杂</strong>: 模型下载、CUDA 安装等</li>
+<li><strong>没有自动会议捕获</strong>: 需要手动配置虚拟声卡</li>
+<li><strong>中文翻译要 API</strong>: 增加配置步骤</li>
+<li><strong>Windows 上没数字签名</strong>: 弹警告</li>
+</ul>
+<h3 id="最佳配置"><a class="header" href="#最佳配置">最佳配置</a></h3>
+<p>我自己的 Windows 配置:</p>
+<pre><code>GPU: NVIDIA RTX 3060(12GB 显存)
+模型: Faster Whisper, large-v3-turbo
+后端: CUDA
+翻译: DeepSeek API
+术语表: 自定义
+演示窗口: 启用
+</code></pre>
+<p>实测: 实时延迟 1-2 秒,精度接近讯飞同传英文识别。</p>
+<h2 id="本节小结"><a class="header" href="#本节小结">本节小结</a></h2>
+<ul>
+<li>✅ Buzz 是 Windows 平台<strong>最优秀的免费</strong>同传工具</li>
+<li>✅ 基于 Whisper 模型,口音处理强</li>
+<li>✅ 配合 DeepSeek 等便宜 API 实现中文翻译</li>
+<li>✅ 完全本地,适合涉密场合</li>
+<li>⚠️ 需要 GPU 才能流畅运行大模型</li>
+<li>⚠️ 配置稍复杂,但一次配置长期受益</li>
+</ul>
+<h2 id="下一步"><a class="header" href="#下一步">下一步</a></h2>
+<p>继续阅读 <a href="./section-04.html">3.4 沉浸式翻译插件</a>,学习浏览器和会议软件的字幕方案。</p>
+<hr>
+<blockquote>
+<p>💬 <strong>Buzz 高级用法</strong>:加微信 15600871059,加入【专业译员工具社群】,享每月软硬件评测、AI 同传企业培训、AI 工具选型咨询、共享术语表与配置文件、会员互测口音识别效果等福利。可分享 GPU 优化、API 配置等详细教程。</p>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapter-03/section-02.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapter-03/section-04.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapter-03/section-02.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapter-03/section-04.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-c2a407aa.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
