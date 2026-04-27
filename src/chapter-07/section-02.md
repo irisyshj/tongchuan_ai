@@ -286,4 +286,4 @@ https://github.com/ggml-org/whisper.cpp/issues
 
 ---
 
-> 💬 **技术咨询**: 联系作者 QQ: 83402718 获取 Whisper.cpp 集成的实战经验。
+> 💬 **技术咨询**: 加微信 15600871059(【专业译员工具社群】) 获取 Whisper.cpp 集成的实战经验。

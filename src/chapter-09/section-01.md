@@ -136,7 +136,7 @@ MacWhisper 挂了 → 立即开 Windows/macOS Live Captions
 
 - 软件官方客服
 - GitHub Issues
-- 联系作者(QQ: 83402718)
+- 加微信 15600871059(【专业译员工具社群】)
 
 ## 防患未然
 
@@ -186,4 +186,4 @@ MacWhisper 挂了 → 立即开 Windows/macOS Live Captions
 
 ---
 
-> 💬 联系作者 QQ: 83402718 获取一对一故障诊断。
+> 💬 加微信 15600871059,加入【专业译员工具社群】 获取一对一故障诊断。

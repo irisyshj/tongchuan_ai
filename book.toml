@@ -1,8 +1,7 @@
 [book]
-title = "同声传译软件实用指南"
+title = "2026 实时翻译 AI 工具全攻略: 软件和智能硬件"
 authors = ["同传软件深度用户"]
 language = "zh-CN"
-multilingual = false
 src = "src"
 description = "从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验"
 
@@ -13,9 +12,9 @@ create-missing = true
 [output.html]
 default-theme = "light"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/yourusername/simultaneous-interpretation-tools"
-edit-url-template = "https://github.com/yourusername/simultaneous-interpretation-tools/edit/main/{path}"
-site-url = "/simultaneous-interpretation-tools/"
+git-repository-url = "https://github.com/irisyshj/tongchuan_ai"
+edit-url-template = "https://github.com/irisyshj/tongchuan_ai/edit/main/{path}"
+site-url = "/tongchuan_ai/"
 cname = ""
 input-404 = "404.md"
 
@@ -40,4 +39,5 @@ enable = true
 [preprocessor.links]
 
 [output.pdf]
-# PDF 输出配置 (需要安装 mdbook-pdf)
+# PDF 输出配置 (需要安装 mdbook-pdf,未安装时跳过)
+optional = true

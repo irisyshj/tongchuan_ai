@@ -257,6 +257,98 @@ https://huggingface.co/ggerganov/whisper.cpp
 - Anthropic API: https://docs.anthropic.com/
 - DeepL API: https://www.deepl.com/docs-api
 
+---
+
+## 硬件官方链接(硬件篇 11-16 章)
+
+### AI 翻译耳机
+
+| 型号 | 官方/旗舰链接 | 章节 |
+|------|---------------|------|
+| 时空壶 Timekettle W4 Pro | https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds-2026 | [12.2](../chapter-12/section-02.md) |
+| 时空壶 W4 / WT2 Edge / M3 / X1 Hub | https://www.timekettle.com/zh-cn | [12.2](../chapter-12/section-02.md) |
+| 讯飞 iFLYBUDS Pro 3 / Pro 2 | https://www.iflybuds.com/ | [12.3](../chapter-12/section-03.md) |
+| 讯飞 AI 翻译耳机 | https://www.iflytek.com/en/products/ai-wearables/ai-translation-earbuds.html | [12.3](../chapter-12/section-03.md) |
+| 华为 FreeBuds Pro 4 | https://consumer.huawei.com/cn/audio/ | [12.4](../chapter-12/section-04.md) |
+| 声阔 SoundCore | https://www.soundcore.com/ | [12.4](../chapter-12/section-04.md) |
+
+### AI 录音笔与录音设备
+
+| 型号 | 官方链接 | 章节 |
+|------|---------|------|
+| PLAUD NotePin / Note / Note Pro | https://www.plaud.ai/ | [13.2](../chapter-13/section-02.md) |
+| PLAUD NotePin | https://www.plaud.ai/products/notepin | [13.2](../chapter-13/section-02.md) |
+| PLAUD Note Pro | https://www.plaud.ai/products/plaud-note-pro | [13.2](../chapter-13/section-02.md) |
+| 讯飞 SR702 / SR502 录音笔 | https://www.iflyrec.com/voicepen | [13.3](../chapter-13/section-03.md) |
+| 讯飞双屏翻译机 | https://www.iflyrec.com/translator | [13.4](../chapter-13/section-04.md) |
+| iFLYTEK AI Recorder S6 | https://store.iflytek.com/products/iflytek-ai-recorder-s6 | [13.4](../chapter-13/section-04.md) |
+
+### AI 智能眼镜
+
+| 型号 | 官方链接 | 章节 |
+|------|---------|------|
+| Halliday Glasses | https://hallidayglobal.com/ | [14.2](../chapter-14/section-02.md) |
+| Even Realities G1 / G2 | https://www.evenrealities.com/ | [14.3](../chapter-14/section-03.md) |
+| Rokid Glasses | https://www.rokid.com/ | [14.4](../chapter-14/section-04.md) |
+| 雷鸟 RayNeo X3 Pro | https://www.rayneo.com/ | [14.4](../chapter-14/section-04.md) |
+| 小米 AI 眼镜 | https://www.mi.com/ | [14.4](../chapter-14/section-04.md) |
+| 亮亮视野 Leion Hey2 | https://www.llvision.com/ | [14.4](../chapter-14/section-04.md) |
+| INMO 眼镜 | https://www.inmoglass.com/ | [14.4](../chapter-14/section-04.md) |
+| XREAL One Pro | https://www.xreal.com/ | [14.5](../chapter-14/section-05.md) |
+| VITURE Luma XR | https://www.viture.com/ | [14.5](../chapter-14/section-05.md) |
+
+### 麦克风与音频接口
+
+| 型号 | 官方/购买链接 | 章节 |
+|------|---------------|------|
+| BOYA BY-M1 领夹麦 | 京东/天猫 BOYA 旗舰店 | [15.1](../chapter-15/section-01.md) |
+| 罗德 Rode 麦克风 | https://rode.com/zh-cn | [15.1](../chapter-15/section-01.md) |
+| 罗德 Rode VideoMic Go II | https://rode.com/en-us/microphones/on-camera/videomicgoii | [15.1](../chapter-15/section-01.md) |
+| 舒尔 Shure MV7+ | https://www.shure.com/ | [15.1](../chapter-15/section-01.md) |
+| Blue Yeti / Yeti X | https://www.bluemic.com/ | [15.1](../chapter-15/section-01.md) |
+| DJI Mic 2 | https://www.dji.com/mic-2 | [15.2](../chapter-15/section-02.md) |
+| RØDE Wireless Micro | https://rode.com/en-us/products/wireless-micro | [15.2](../chapter-15/section-02.md) |
+| RØDE Wireless GO II | https://rode.com/en-us/microphones/wireless/wirelessgoii | [15.2](../chapter-15/section-02.md) |
+| RØDE Wireless PRO | https://rode.com/en-us/microphones/wireless/wirelesspro | [15.2](../chapter-15/section-02.md) |
+
+### 监听耳机
+
+| 型号 | 官方链接 | 章节 |
+|------|---------|------|
+| 铁三角 ATH-M 系列(M20x/M40x/M50x) | https://www.audio-technica.com.cn/ | [15.3](../chapter-15/section-03.md) |
+| 森海塞尔 HD 25 / HD 280 Pro | https://www.sennheiser.com/zh-cn/ | [15.3](../chapter-15/section-03.md) |
+| 索尼 MDR-7506 | https://www.sony.com/ | [15.3](../chapter-15/section-03.md) |
+
+### USB 声卡与音频接口
+
+| 型号 | 官方链接 | 章节 |
+|------|---------|------|
+| Behringer UCA222 | https://www.behringer.com/ | [15.4](../chapter-15/section-04.md) |
+| Focusrite Scarlett Solo / 2i2 | https://focusrite.com/ | [15.4](../chapter-15/section-04.md) |
+| Yamaha MG06 混音台 | https://www.yamaha.com/ | [15.4](../chapter-15/section-04.md) |
+
+### 第三方评测引用
+
+#### Halliday/Even/Rokid 评测
+
+- Engadget G1 Review: https://www.engadget.com/wearables/even-realities-g1-review-limited-but-effective-smart-glasses-140059586.html
+- Wired G1 Review: https://www.wired.com/review/review-even-realities-g1-smart-glasses
+- SoundGuys 翻译耳机推荐榜: https://www.soundguys.com/best-translation-earbuds-2-152438/
+
+#### 时空壶/讯飞 评测
+
+- Timekettle 官方场景介绍: https://www.timekettle.co/
+
+### 软件工具(硬件篇相关)
+
+| 工具 | 平台 | 链接 |
+|------|------|------|
+| VB-CABLE | Windows | https://vb-audio.com/Cable/ |
+| VoiceMeeter Banana | Windows | https://vb-audio.com/Voicemeeter/banana.htm |
+| BlackHole 2ch | macOS | https://existential.audio/blackhole/ |
+| Loopback | macOS(付费)| https://rogueamoeba.com/loopback/ |
+| Spacedesk(平板做副屏)| Win + Android | https://www.spacedesk.net/ |
+
 ## 链接维护说明
 
 ⚠️ **重要提示**:
@@ -270,10 +362,10 @@ https://huggingface.co/ggerganov/whisper.cpp
 
 发现链接失效或想推荐新链接?
 
-**QQ: 83402718**
+**微信: 15600871059**
 
 我会持续维护本附录,确保所有链接的有效性。
 
 ---
 
-> 💬 联系作者 QQ: 83402718
+> 💬 加微信 15600871059,加入【专业译员工具社群】,享每月软硬件评测、AI 同传企业培训、AI 工具选型咨询、共享术语表与配置文件、会员互测口音识别效果等福利。

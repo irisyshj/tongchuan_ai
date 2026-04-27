@@ -439,4 +439,4 @@ Translate the following text accurately and naturally.
 
 ---
 
-> 💬 **术语表分享**: 联系作者 QQ: 83402718 获取常见领域的现成术语表。
+> 💬 **术语表分享**: 加微信 15600871059(【专业译员工具社群】) 获取常见领域的现成术语表。

@@ -80,14 +80,52 @@ pandoc ^
     src\chapter-10\section-03.md ^
     src\chapter-10\section-04.md ^
     src\chapter-10\section-05.md ^
+    src\chapter-11\README.md ^
+    src\chapter-11\section-01.md ^
+    src\chapter-11\section-02.md ^
+    src\chapter-11\section-03.md ^
+    src\chapter-11\section-04.md ^
+    src\chapter-12\README.md ^
+    src\chapter-12\section-01.md ^
+    src\chapter-12\section-02.md ^
+    src\chapter-12\section-03.md ^
+    src\chapter-12\section-04.md ^
+    src\chapter-12\section-05.md ^
+    src\chapter-13\README.md ^
+    src\chapter-13\section-01.md ^
+    src\chapter-13\section-02.md ^
+    src\chapter-13\section-03.md ^
+    src\chapter-13\section-04.md ^
+    src\chapter-13\section-05.md ^
+    src\chapter-14\README.md ^
+    src\chapter-14\section-01.md ^
+    src\chapter-14\section-02.md ^
+    src\chapter-14\section-03.md ^
+    src\chapter-14\section-04.md ^
+    src\chapter-14\section-05.md ^
+    src\chapter-14\section-06.md ^
+    src\chapter-15\README.md ^
+    src\chapter-15\section-01.md ^
+    src\chapter-15\section-02.md ^
+    src\chapter-15\section-03.md ^
+    src\chapter-15\section-04.md ^
+    src\chapter-15\section-05.md ^
+    src\chapter-16\README.md ^
+    src\chapter-16\section-01.md ^
+    src\chapter-16\section-02.md ^
+    src\chapter-16\section-03.md ^
+    src\chapter-16\section-04.md ^
+    src\chapter-16\section-05.md ^
+    src\chapter-16\section-06.md ^
     src\appendix\links.md ^
     src\appendix\virtual-audio.md ^
     src\appendix\glossary-template.md ^
     src\appendix\recommended-setups.md ^
     src\appendix\contact.md ^
     src\appendix\original-research.md ^
+    src\appendix\original-research-hardware.md ^
     src\changelog.md ^
-    -o "output\同声传译软件实用指南.pdf" ^
+    -o "output\2026 实时翻译 AI 工具全攻略: 软件和智能硬件.pdf" ^
     --pdf-engine=xelatex ^
     --toc ^
     --toc-depth=2 ^
@@ -95,13 +133,13 @@ pandoc ^
     -V mainfont="SimSun" ^
     -V geometry:a4paper ^
     -V geometry:margin=2cm ^
-    -V title="同声传译软件实用指南" ^
-    -V author="同传行业深度用户(QQ: 83402718)"
+    -V title="2026 实时翻译 AI 工具全攻略: 软件和智能硬件" ^
+    -V author="同传行业深度用户(微信:15600871059)"
 
-if exist "output\同声传译软件实用指南.pdf" (
+if exist "output\2026 实时翻译 AI 工具全攻略: 软件和智能硬件.pdf" (
     echo.
     echo === PDF 生成成功 ===
-    echo 文件位置: output\同声传译软件实用指南.pdf
+    echo 文件位置: output\2026 实时翻译 AI 工具全攻略: 软件和智能硬件.pdf
 ) else (
     echo PDF 生成失败,请检查 Pandoc 和 LaTeX 安装
 )

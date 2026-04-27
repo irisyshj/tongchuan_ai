@@ -4,7 +4,7 @@
 
 ---
 
-# 准备篇
+# 第一部分: 准备篇
 
 - [第一章: 准备工作 - 必须先做的事](./chapter-01/README.md)
   - [1.1 为什么需要虚拟声卡](./chapter-01/section-01.md)
@@ -22,7 +22,7 @@
 
 ---
 
-# 工具详解篇
+# 第二部分: 软件篇
 
 - [第三章: 第一梯队 - 必装主力](./chapter-03/README.md)
   - [3.1 讯飞同传桌面客户端](./chapter-03/section-01.md)
@@ -57,7 +57,54 @@
 
 ---
 
-# 实战篇
+# 第三部分: 硬件篇
+
+- [第十一章: 信号链思维 - 同传是一条链路](./chapter-11/README.md)
+  - [11.1 理解整条信号链](./chapter-11/section-01.md)
+  - [11.2 链路上最容易升级的环节](./chapter-11/section-02.md)
+  - [11.3 译员 vs 普通用户的不同需求](./chapter-11/section-03.md)
+  - [11.4 硬件投资优先级与决策框架](./chapter-11/section-04.md)
+
+- [第十二章: AI 翻译耳机](./chapter-12/README.md)
+  - [12.1 翻译耳机的应用场景与局限](./chapter-12/section-01.md)
+  - [12.2 时空壶 Timekettle 系列](./chapter-12/section-02.md)
+  - [12.3 讯飞 iFLYBUDS 与翻译耳机](./chapter-12/section-03.md)
+  - [12.4 其他翻译耳机(华为/声阔/AirPods)](./chapter-12/section-04.md)
+  - [12.5 翻译耳机选型与试用流程](./chapter-12/section-05.md)
+
+- [第十三章: AI 录音笔与录音设备](./chapter-13/README.md)
+  - [13.1 录音笔在同传中的角色](./chapter-13/section-01.md)
+  - [13.2 PLAUD 系列(NotePin/Note/Note Pro)](./chapter-13/section-02.md)
+  - [13.3 讯飞 SR702 / SR502 星火版](./chapter-13/section-03.md)
+  - [13.4 其他录音设备(TicNote/双屏翻译机)](./chapter-13/section-04.md)
+  - [13.5 录音设备试用流程](./chapter-13/section-05.md)
+
+- [第十四章: AI 智能眼镜](./chapter-14/README.md)
+  - [14.1 AI 眼镜对译员的价值与局限](./chapter-14/section-01.md)
+  - [14.2 Halliday Glasses](./chapter-14/section-02.md)
+  - [14.3 Even Realities G1 / G2](./chapter-14/section-03.md)
+  - [14.4 国产 AI 眼镜(Rokid/雷鸟/小米/亮亮/INMO)](./chapter-14/section-04.md)
+  - [14.5 AR 大屏字幕(XREAL One Pro)](./chapter-14/section-05.md)
+  - [14.6 智能眼镜选型与试用流程](./chapter-14/section-06.md)
+
+- [第十五章: 麦克风、监听耳机与音频接口](./chapter-15/README.md)
+  - [15.1 麦克风种类与选型](./chapter-15/section-01.md)
+  - [15.2 无线麦克风(DJI Mic 2 / RØDE)](./chapter-15/section-02.md)
+  - [15.3 监听耳机(铁三角/森海塞尔/索尼)](./chapter-15/section-03.md)
+  - [15.4 USB 声卡与音频接口](./chapter-15/section-04.md)
+  - [15.5 第二屏与显示设备](./chapter-15/section-05.md)
+
+- [第十六章: 软硬一体方案](./chapter-16/README.md)
+  - [16.1 三档预算软硬一体方案](./chapter-16/section-01.md)
+  - [16.2 不同场景的硬件配置](./chapter-16/section-02.md)
+  - [16.3 典型现场配置示例](./chapter-16/section-03.md)
+  - [16.4 硬件采购优先级](./chapter-16/section-04.md)
+  - [16.5 硬件采购避坑清单](./chapter-16/section-05.md)
+  - [16.6 4 个周末渐进试用法](./chapter-16/section-06.md)
+
+---
+
+# 第四部分: 实战篇
 
 - [第八章: 实战案例与经验分享](./chapter-08/README.md)
   - [8.1 学术讲座同传实战](./chapter-08/section-01.md)
@@ -90,7 +137,8 @@
 - [附录 C: 术语表模板](./appendix/glossary-template.md)
 - [附录 D: 推荐配置组合](./appendix/recommended-setups.md)
 - [附录 E: 联系作者与社区](./appendix/contact.md)
-- [附录 F: 原始素材与完整调研报告](./appendix/original-research.md)
+- [附录 F: 原始素材与完整调研报告(软件篇)](./appendix/original-research.md)
+- [附录 G: 原始素材与完整调研报告(硬件篇)](./appendix/original-research-hardware.md)
 
 ---
 

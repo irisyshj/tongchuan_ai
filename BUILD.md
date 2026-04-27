@@ -67,7 +67,7 @@ bash scripts/build-pdf.sh
 scripts\build-pdf.bat
 ```
 
-输出到 `output/同声传译软件实用指南.pdf`。
+输出到 `output/2026 实时翻译 AI 工具全攻略: 软件和智能硬件.pdf`。
 
 ## GitHub Actions 自动构建
 
