@@ -1,0 +1,26 @@
+# mdBook output
+book/
+
+# PDF output
+output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary
+*.tmp
+*.bak
+*~
+
+# Build artifacts
+*.aux
+*.log
+*.out
+*.toc

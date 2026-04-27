@@ -1,0 +1,43 @@
+[book]
+title = "同声传译软件实用指南"
+authors = ["同传软件深度用户"]
+language = "zh-CN"
+multilingual = false
+src = "src"
+description = "从零开始的同声传译软件保姆级教程,涵盖20+款实用工具的选型、试用与实战经验"
+
+[build]
+build-dir = "book"
+create-missing = true
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/yourusername/simultaneous-interpretation-tools"
+edit-url-template = "https://github.com/yourusername/simultaneous-interpretation-tools/edit/main/{path}"
+site-url = "/simultaneous-interpretation-tools/"
+cname = ""
+input-404 = "404.md"
+
+[output.html.search]
+enable = true
+limit-results = 30
+teaser-word-count = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.print]
+enable = true
+
+[preprocessor.links]
+
+[output.pdf]
+# PDF 输出配置 (需要安装 mdbook-pdf)

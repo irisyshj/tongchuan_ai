@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'feat: 初始版本 - 同声传译软件实用指南 v1.0.0 *)"
+    ]
+  }
+}
