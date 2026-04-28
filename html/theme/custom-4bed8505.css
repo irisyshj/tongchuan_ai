@@ -358,14 +358,91 @@ body::after {
 }
 
 /* ============================================================
-   PRINT · 打印优化
+   PRINT · 打印 / PDF 优化
    ============================================================ */
 @media print {
-    .menu-bar, #mdbook-sidebar, .nav-chapters { display: none; }
-    .content main {
-        font-size: 1.5rem;
-        line-height: 1.75;
+    /* 强制亮色模式 — 深色背景不适合纸张和 PDF */
+    :root,
+    .navy, .coal, .ayu, .rust,
+    html.navy, html.coal, html.ayu {
+        --bg:                 #FFFFFF !important;
+        --fg:                 #1A1816 !important;
+        --sidebar-bg:         #F5F2EC !important;
+        --sidebar-fg:         #3A3830 !important;
+        --sidebar-active:     #8B5A10 !important;
+        --links:              #7A4A08 !important;
+        --inline-code-color:  #8B5A10 !important;
+        --quote-bg:           #F9F5ED !important;
+        --quote-border:       #C4913A !important;
+        --table-border-color: #DEDACC !important;
+        --table-header-bg:    #EDE8DC !important;
+        --table-alternate-bg: #F7F4EE !important;
+        color-scheme:         light !important;
     }
+
+    /* 隐藏所有导航 UI */
+    .menu-bar,
+    #mdbook-sidebar,
+    .nav-chapters,
+    #mdbook-sidebar-resize-handle,
+    #mdbook-menu-bar-hover-placeholder,
+    .mobile-nav-chapters { display: none !important; }
+
+    /* 正文排版 */
+    html {
+        font-family: var(--custom-serif) !important;
+        font-size: 62.5%;
+    }
+
+    .content main {
+        font-size: 1.45rem !important;
+        line-height: 1.78 !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* 代码块 */
+    pre {
+        background-color: #F0EDE5 !important;
+        border: 1px solid #DEDACC !important;
+        border-radius: 4px !important;
+        font-size: 0.82em !important;
+        page-break-inside: avoid;
+    }
+
+    code:not(pre code) {
+        background-color: #EDE8DC !important;
+        color: #8B5A10 !important;
+    }
+
+    /* 标题分页控制 */
+    h1, h2 { page-break-before: auto; page-break-after: avoid; }
+    h3, h4, h5 { page-break-after: avoid; }
+
+    /* 表格 */
+    table { page-break-inside: avoid; box-shadow: none !important; }
+
+    /* 引用块 */
+    blockquote {
+        background-color: #F9F5ED !important;
+        border-left-color: #C4913A !important;
+    }
+
+    /* 水印 — 打印时保留，颜色改为深棕 */
+    body::after {
+        position: fixed !important;
+        bottom: 8mm !important;
+        right: 10mm !important;
+        font-size: 8.5px !important;
+        color: #9A7040 !important;
+        opacity: 0.7 !important;
+    }
+
+    /* 页边距由 Chrome --print-to-pdf 控制，这里重置 body margin */
+    body { margin: 0 !important; background: white !important; }
+    .page-wrapper { margin: 0 !important; }
+    .content { padding: 0 !important; }
 }
 
 /* ============================================================
