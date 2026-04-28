@@ -53,7 +53,7 @@ set "OUTPUT=%CD%\output\book.pdf"
 set "INPUT=file:///%CD:\=/%/book/html/print.html"
 
 echo Step 2/2: Chrome headless --print-to-pdf
-"%BROWSER%" --headless --disable-gpu --no-pdf-header-footer --print-to-pdf-no-header --print-to-pdf="%OUTPUT%" "%INPUT%"
+"%BROWSER%" --headless --disable-gpu --no-pdf-header-footer --print-to-pdf-no-header --print-background --virtual-time-budget=8000 --print-to-pdf="%OUTPUT%" "%INPUT%"
 
 if exist "%OUTPUT%" (
     echo.

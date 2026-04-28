@@ -91,6 +91,8 @@ echo "步骤 2/2: Chrome headless --print-to-pdf"
     --disable-gpu \
     --no-pdf-header-footer \
     --print-to-pdf-no-header \
+    --print-background \
+    --virtual-time-budget=8000 \
     --print-to-pdf="$OUTPUT" \
     "$INPUT"
 
